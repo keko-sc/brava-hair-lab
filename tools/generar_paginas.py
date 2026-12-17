@@ -981,18 +981,20 @@ def pagina_servicios(protos):
 # ── /resultados/ ────────────────────────────────────────────────────────────
 # Ocho tarjetas con los huecos que antes ocupaba la galería de la portada:
 # FOTO-G01 a FOTO-G08. No se inventan códigos nuevos, esta página es su sitio.
+# Los nombres son de protocolos que existen hoy (book de dic 2026). Cuando
+# lleguen las fotos reales, cada caso debe llevar el protocolo que se le hizo.
 # El pie tiene dos líneas: el protocolo, que sí es un dato real del catálogo, y
 # qué se hizo, que va marcado como pendiente porque contar el resultado de una
 # clienta concreta sin tener el caso delante sería inventárselo.
 RESULTADOS = [
-    dict(cod="FOTO-G01", protocolo="SilkFusion",        video=False),
+    dict(cod="FOTO-G01", protocolo="Balance",           video=False),
     dict(cod="FOTO-G02", protocolo="Velvet",            video=True),
-    dict(cod="FOTO-G03", protocolo="Ultra Resolute",    video=False),
+    dict(cod="FOTO-G03", protocolo="Reset",             video=False),
     dict(cod="FOTO-G04", protocolo="Crystal",           video=False),
-    dict(cod="FOTO-G05", protocolo="(Re)-Connect Head Spa", video=True),
-    dict(cod="FOTO-G06", protocolo="Bio-Cellular",      video=False),
+    dict(cod="FOTO-G05", protocolo="(Re)Connect Head Spa", video=True),
+    dict(cod="FOTO-G06", protocolo="Vita Flow",         video=False),
     dict(cod="FOTO-G07", protocolo="Genesis",           video=True),
-    dict(cod="FOTO-G08", protocolo="Sleek Control",     video=False),
+    dict(cod="FOTO-G08", protocolo="Bravatox Crespos y Rizados", video=False),
 ]
 
 
