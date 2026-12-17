@@ -101,11 +101,6 @@
   },
   "reglas_extra": [
     {
-      "id": "shield_con_alineacion",
-      "descripcion": "Si el resultado incluye cualquier alineación molecular, añadir Shield como complemento obligatorio, explicando las dos sesiones.",
-      "texto": "Recomendamos dos sesiones de Shield: la primera entre 7 y 15 días antes de la alineación y la segunda el día 15 después. Antes prepara y refuerza los puentes internos de la fibra; después suelda los enlaces inestables y prolonga la vida de tu liso."
-    },
-    {
       "id": "diagnostico_siempre",
       "descripcion": "Ofrecer siempre el Diagnóstico Capilar con IA como punto de partida, y como única salida cuando no haya ninguna coincidencia.",
       "texto": "Todo empieza por entender tu cabello. El Diagnóstico Capilar con IA es la puerta de entrada al Lab."
@@ -113,33 +108,35 @@
     {
       "id": "oiling_incompatible",
       "descripcion": "Si el resultado incluye una alineación o Detox 360, y también Oiling, avisar de la incompatibilidad el mismo día.",
-      "texto": "El Oiling no puede hacerse el mismo día que una alineación molecular ni que Detox 360: se agendan por separado."
+      "texto": "El Oiling no puede hacerse el mismo día que una alineación molecular, Scrub Me ni Detox 360: se agendan por separado."
     }
   ],
   "protocolos": [
     {
-      "id": "silkfusion",
-      "nombre": "SilkFusion",
+      "id": "balance",
+      "nombre": "Balance",
       "familia": "fiber-alineacion",
       "foto": "FOTO-F01",
-      "subtitulo": "Alineación avanzada de alto brillo",
-      "descripcion": "Protocolo de alto rendimiento a base de aminoácidos esenciales, queratina vegetal, aceite de coco y aceite de jojoba. Diseñado para transformar la arquitectura de la fibra, logrando un liso perfecto, fluidez, cero frizz y un brillo espejo de larga duración.",
+      "sinFicha": true,
+      "subtitulo": "Cabello normal, sano, virgen",
+      "descripcion": "Alineación molecular para cabello normal, sano, virgen.",
       "datos": {
-        "Tipología": "Cabellos naturales o procesados, ondulados, rizados y rebeldes (Patrones 2A a 3B/C).",
-        "Textura": "Hebras finas, medianas y gruesas.",
-        "Estado de la fibra": "Sana, resistente y con su estructura interna óptima.",
-        "Coloración": "Compatible con tonos oscuros, castaños, tintes globales y rubios estables.",
-        "Nivel de alineación": "≈ 85 a 90 %",
-        "Duración estimada": "4 a 5 meses*"
+        "Aplicación global": "Primera vez o retoque (cada 1 a 2 años).",
+        "Técnica mixta": "Aplicación o retoque en la zona de crecimiento + mascarilla hidrolipídica reparadora en medios y puntas."
       },
       "precio": null,
+      "sellos": [
+        "No apto en embarazo y lactancia",
+        "No apto para menores de edad"
+      ],
       "reglas": {
         "objetivo": [
           "alisar"
         ],
         "patron": [
           "ondulado",
-          "rizado"
+          "rizado",
+          "afro"
         ],
         "estado": [
           "sana"
@@ -149,174 +146,83 @@
           "menor"
         ]
       },
-      "sellos": [
-        "Vegano",
-        "Apto para rubios/decolorados"
-      ]
+      "nota": "Única fórmula no apta para menores de edad, embarazadas o lactantes."
     },
     {
-      "id": "ultra-resolute",
-      "nombre": "Ultra Resolute",
+      "id": "smooth",
+      "nombre": "Smooth",
       "familia": "fiber-alineacion",
       "foto": "FOTO-F02",
-      "subtitulo": "Alineación lipídica de máxima intensidad",
-      "descripcion": "Protocolo de máxima potencia a base de ácidos orgánicos de alta pureza y lípidos botánicos, como el aceite de baobab y la manteca de karité. Diseñado para transformar las texturas más resistentes, densas y compactas, mientras realiza una reposición lipídica intensiva que aporta suavidad absoluta y brillo.",
+      "sinFicha": true,
+      "subtitulo": "Cabello seco, rígido",
+      "descripcion": "Alineación molecular para cabello seco, rígido.",
       "datos": {
-        "Tipología": "Cabellos naturales o procesados, crespos, muy rizados, apretados y afro (Patrones 3C a 4C).",
-        "Textura": "Hebras medianas a gruesas.",
-        "Estado de la fibra": "Sana, levemente reseca o áspera, resistente y con su estructura interna óptima. Presenta una densidad alta y un volumen rebelde o difícil de disciplinar.",
-        "Coloración": "Compatible con tonos oscuros, castaños y tintes globales estables.",
-        "Nivel de alineación": "Hasta un 99 %",
-        "Duración estimada": "5 a 6 meses*"
+        "Aplicación global": "Primera vez o retoque (cada 1 a 2 años).",
+        "Técnica mixta": "Aplicación o retoque en la zona de crecimiento + mascarilla hidrolipídica reparadora en medios y puntas."
       },
       "precio": null,
-      "reglas": {
-        "objetivo": [
-          "alisar"
-        ],
-        "patron": [
-          "rizado",
-          "afro"
-        ],
-        "estado": [
-          "sana"
-        ],
-        "excluye": [
-          "embarazo",
-          "menor",
-          "rubia"
-        ]
-      },
-      "sellos": [
-        "Vegano"
-      ]
-    },
-    {
-      "id": "bio-cellular",
-      "nombre": "Bio-Cellular",
-      "familia": "fiber-alineacion",
-      "foto": "FOTO-F03",
-      "subtitulo": "Alineación biotecnológica regenerativa",
-      "descripcion": "Protocolo de ciencia celular a base de células madre vegetales y ácidos frutales. Diseñado para restaurar y cuidar al máximo cabellos sensibilizados, frágiles o delicados, devolviéndoles una apariencia rejuvenecida, saludable, ultraligera y con movimiento natural.",
-      "datos": {
-        "Tipología": "Cabellos naturales o procesados, ondulados y rizados que buscan máxima seguridad (Patrones 2A a 3A).",
-        "Textura": "Hebras finas a medianas.",
-        "Estado de la fibra": "Sensibilizada, frágil o que ha experimentado pérdida de densidad con el tiempo. Conserva su estructura interna básica, aunque presenta una apariencia opaca o con daño leve a moderado en la cutícula.",
-        "Coloración": "Compatible con tonos oscuros, castaños, tintes globales y rubios estables.",
-        "Nivel de alineación": "≈ 80-85 %",
-        "Duración estimada": "4 a 5 meses*"
-      },
-      "precio": null,
+      "sellos": [],
       "reglas": {
         "objetivo": [
           "alisar"
         ],
         "patron": [
           "ondulado",
-          "rizado"
+          "rizado",
+          "afro"
+        ],
+        "estado": [
+          "leve"
+        ],
+        "excluye": []
+      }
+    },
+    {
+      "id": "reset",
+      "nombre": "Reset",
+      "familia": "fiber-alineacion",
+      "foto": "FOTO-F03",
+      "sinFicha": true,
+      "subtitulo": "Cabello poroso, sensibilizado, afinado",
+      "descripcion": "Alineación molecular para cabello poroso, sensibilizado, afinado.",
+      "datos": {
+        "Aplicación global": "Primera vez o retoque (cada 1 a 2 años).",
+        "Técnica mixta": "Aplicación o retoque en la zona de crecimiento + mascarilla hidrolipídica reparadora en medios y puntas."
+      },
+      "precio": null,
+      "sellos": [],
+      "reglas": {
+        "objetivo": [
+          "alisar"
+        ],
+        "patron": [
+          "ondulado",
+          "rizado",
+          "afro"
         ],
         "estado": [
           "leve",
           "danada"
         ],
         "excluye": []
-      },
-      "sellos": [
-        "Vegano",
-        "Apto para rubios/decolorados",
-        "Apto para embarazadas/lactantes",
-        "Apto para menores de edad (+12)"
-      ]
-    },
-    {
-      "id": "hydro-botanic",
-      "nombre": "Hydro-Botanic",
-      "familia": "fiber-alineacion",
-      "foto": "FOTO-F04",
-      "subtitulo": "Alineación natural hidrolipídica",
-      "descripcion": "Protocolo botánico a base de aceite extra virgen, leche, pulpa y agua de coco, que alisa y trata la fibra de forma simultánea. Diseñado para devolver la masa lipídica a melenas gruesas, rígidas o muy deshidratadas, proporcionando suavidad extrema y brillo instantáneo.",
-      "datos": {
-        "Tipología": "Cabellos naturales o procesados, ondulados, rebeldes y rizados que sufren de resequedad (Patrones 2B a 3B).",
-        "Textura": "Hebras medianas a gruesas.",
-        "Estado de la fibra": "Altamente deshidratada, rígida, áspera u opaca, y con su estructura interna óptima. Presenta una deficiencia notable de lípidos esenciales, lo que genera falta de flexibilidad y un volumen difícil de controlar.",
-        "Coloración": "Compatible con tonos oscuros, castaños, tintes globales y rubios estables.",
-        "Nivel de alineación": "≈ 75 a 80 %",
-        "Duración estimada": "3 a 4 meses*"
-      },
-      "precio": null,
-      "reglas": {
-        "objetivo": [
-          "alisar",
-          "nutrir"
-        ],
-        "patron": [
-          "ondulado",
-          "rizado"
-        ],
-        "estado": [
-          "sana",
-          "leve"
-        ],
-        "excluye": []
-      },
-      "sellos": [
-        "Vegano",
-        "Apto para rubios/decolorados",
-        "Apto para embarazadas/lactantes",
-        "Apto para menores de edad (+12)"
-      ]
-    },
-    {
-      "id": "sleek-control",
-      "nombre": "Sleek Control",
-      "familia": "fiber-alineacion",
-      "foto": "FOTO-F05",
-      "subtitulo": "Terapia anti-frizz",
-      "descripcion": "Tratamiento disciplinante e hidrofóbico de alta ingeniería capilar a base de aceite de cannabis, aceite de oliva, aminoácidos y extractos botánicos. Diseñado exclusivamente para relajar la onda, devolver la hidratación y blindar el cabello contra el frizz por humedad, sin alterar la estructura interna de la hebra ni sacrificar su movimiento natural.",
-      "datos": {
-        "Tipología": "Cabellos naturales o procesados, lisos o con ondas suaves que buscan mayor control y manejabilidad (Patrones 1A a 2C).",
-        "Textura": "Hebras finas a medianas.",
-        "Estado de la fibra": "Sana en su estructura interna, pero deshidratada, rígida o seca. Presenta frizz por estática o ante cambios climáticos.",
-        "Coloración": "Compatible con tonos oscuros, castaños, tintes globales y rubios estables.",
-        "Nivel de alineación": "0 % (hasta 60 % de relajación visual de la onda)",
-        "Duración estimada": "2 a 3 meses*"
-      },
-      "precio": null,
-      "reglas": {
-        "objetivo": [
-          "frizz"
-        ],
-        "patron": [
-          "liso",
-          "ondulado"
-        ],
-        "estado": [
-          "sana",
-          "leve"
-        ],
-        "excluye": []
-      },
-      "sellos": [
-        "Vegano",
-        "Apto para rubios/decolorados",
-        "Apto para embarazadas/lactantes",
-        "Apto para menores de edad (+12)"
-      ]
+      }
     },
     {
       "id": "vita-flow",
       "nombre": "Vita Flow",
-      "familia": "fiber-alineacion",
+      "familia": "fiber-aminoacidos",
       "foto": "FOTO-F06",
-      "subtitulo": "Reposición de aminoácidos",
+      "subtitulo": "Reposición de aminoácidos · Terapia disciplinante",
       "descripcion": "Terapia hidrolipídica y de reposición proteica a base de óleo de macadamia, chía y aminoácidos puros. Devuelve materia a la fibra capilar, aportando un peso cosmético inteligente que rellena las grietas de la hebra y genera una suavidad extrema al tacto. Diseñada exclusivamente para suavizar la onda, eliminando el encrespamiento constante sin alterar la estructura interna de la hebra ni sacrificar su movimiento natural.",
       "datos": {
         "Tipología": "Cabellos ondulados y rizados que requieren suavidad, control y manejabilidad (Patrones 2A a 3B).",
-        "Textura": "Hebras medianas a gruesas.",
+        "Textura": "Hebras normales a gruesas (alta carga lipídica y proteica).",
         "Estado de la fibra": "Sana, seca, deshidratada, rígida, áspera y con estructura interna óptima. Sufre de encrespamiento y enredo constante.",
         "Coloración": "Compatible con tonos oscuros, castaños, tintes globales y rubios estables.",
         "Nivel de alineación": "0 % (hasta 60 % de relajación visual de la onda)",
-        "Duración estimada": "2 a 3 meses*"
+        "Efecto": "Relajamiento de la onda, control del encrespamiento (antifrizz) y suavidad.",
+        "Aplicación": "Global, cada 2 a 3 meses.",
+        "Duración estimada": "Alrededor de 1,5 a 2 meses (se va absorbiendo con los lavados)*"
       },
       "precio": null,
       "reglas": {
@@ -340,52 +246,146 @@
         "Apto para rubios/decolorados",
         "Apto para embarazadas/lactantes",
         "Apto para menores de edad (+12)"
+      ],
+      "bloques": [
+        {
+          "titulo": "¿Reposición de aminoácidos o alineación molecular?",
+          "intro": "La elección no se trata de cuidar el pelo o dañarlo, sino de si quieres conservar tu onda natural o cambiar la forma a liso. Ambos nutren y reparan la fibra capilar.",
+          "items": [
+            "¿Cambia la onda? Vita Flow no: respeta tu rizo u onda natural y solo la relaja un poco por el peso de la hidratación. La alineación sí: reacomoda los puentes internos para alisar de forma progresiva.",
+            "Uso de calor. Vita Flow lleva un sellado térmico suave, sin exigir la fibra al límite. La alineación requiere planchado intensivo a alta temperatura para fijar la nueva forma.",
+            "Duración. Vita Flow, alrededor de 1,5 a 2 meses: se va absorbiendo con los lavados. La alineación, de 3 a 6 meses: crece con la raíz, no se deslava."
+          ]
+        },
+        {
+          "titulo": "¿Cuál es para ti?",
+          "items": [
+            "Vita Flow es ideal si amas tus ondas o rizos y solo quieres quitar el esponjado, si vienes de recuperar un cabello muy poroso o elástico (que no necesita un planchado fuerte), o si quieres suavizar la onda y controlar el frizz entre retoques de un alisado previo.",
+            "La alineación molecular es la opción si buscas despertar con el pelo liso natural sin depender del secador, sabiendo que su fórmula orgánica cuida la hebra mientras tu cabello tenga la resistencia suficiente para soportar el sellado con plancha."
+          ]
+        }
       ]
     },
     {
-      "id": "liso-lock",
-      "nombre": "Liso Lock",
-      "familia": "fiber-alineacion",
-      "foto": "FOTO-F07",
-      "subtitulo": "Prolongador del alisado",
-      "descripcion": "Protocolo termo-activo diseñado para blindar, fijar y prolongar los resultados de tu Alineación Molecular. A partir del segundo mes, cuando la onda nueva y el frizz comienzan a asomarse, esta terapia molecular de acción rápida relaja mecánicamente el crecimiento y reactiva la memoria técnica del liso original, extendiendo su durabilidad estética de 4 a 6 semanas adicionales*. El secreto profesional para mantener un cabello impecable, más manejable y blindado contra la humedad entre tus sesiones de alisado completo.",
+      "id": "bravatox-lisos",
+      "nombre": "Bravatox Lisos y Ondas",
+      "familia": "fiber-bravatox",
+      "foto": "FOTO-T01",
+      "subtitulo": "Modalidad A · Lisos, ondas suaves y afinados",
+      "descripcion": "Terapia profesional de rejuvenecimiento, relleno estructural y control antifrizz a base de péptidos botulínicos vegetales (extraídos del trigo), lípidos y aminoácidos. Rellena las grietas y fisuras internas del daño acumulado en la hebra y repone la masa perdida por el desgaste diario, para que recupere su diámetro saludable y se sienta más gruesa, firme y con peso al tacto y a la vista.",
+      "idealPara": "Cabello sano o con desgaste leve por tintes o calor, envejecido, afinado, opaco o con frizz.",
       "datos": {
-        "Frecuencia recomendada": "Sesión de mantenimiento mensual, a partir de la semana 6-8 post alisado."
+        "Activación": "Sellado con plancha.",
+        "Duración estimada": "10 a 12 semanas*"
       },
       "precio": null,
       "reglas": {
         "objetivo": [
-          "alisar",
-          "frizz"
+          "grosor",
+          "frizz",
+          "nutrir"
         ],
         "patron": [
-          "ondulado",
-          "rizado"
+          "liso",
+          "ondulado"
         ],
         "estado": [
           "sana",
           "leve"
         ],
-        "excluye": []
+        "excluye": [
+          "embarazo",
+          "menor"
+        ]
       },
       "sellos": [
-        "Vegano",
-        "Apto para rubios/decolorados",
-        "Apto para embarazadas/lactantes",
-        "Apto para menores de edad (+12)"
-      ]
+        "No apto en embarazo y lactancia",
+        "No apto para menores de edad"
+      ],
+      "bloques": [
+        {
+          "titulo": "Beneficios",
+          "items": [
+            "Relleno y grosor (efecto plumping): iguala el espesor de la hebra desde la raíz hasta las puntas y elimina el aspecto pobre o afinado en puntas.",
+            "Rejuvenecimiento antiedad: combate los signos del envejecimiento capilar, como la porosidad, la aspereza, la opacidad y la pérdida de movimiento.",
+            "Control total del frizz: sella la cutícula levantada para que el cabello no absorba humedad ni se esponje.",
+            "Nutrición e hidratación balanceada: su función estrella es reponer masa proteica, y aporta la nutrición lipídica justa para dejar el pelo sedoso y brillante, sin grasa ni peso.",
+            "Respeto por la textura natural: mantiene intacta la identidad de cada melena, lisa, ondulada o rizada."
+          ]
+        },
+        {
+          "titulo": "Para quién es",
+          "items": [
+            "Cabellos finos o afinados por procesos químicos.",
+            "Cabellos con envejecimiento o desgaste acumulado por químicos y factores ambientales.",
+            "Ondas ligeras pero con esponjamiento.",
+            "Mantenimiento preventivo en cabellos jóvenes."
+          ]
+        }
+      ],
+      "avisoEspecial": "Si el cabello está muy poroso, seco o rígido, primero se repara con nuestros rituales."
+    },
+    {
+      "id": "bravatox-rizos",
+      "nombre": "Bravatox Crespos y Rizados",
+      "familia": "fiber-bravatox",
+      "foto": "FOTO-T02",
+      "subtitulo": "Modalidad B · Terapia antifrizz y de peso",
+      "descripcion": "Terapia profesional de rejuvenecimiento, relleno estructural y control antifrizz a base de péptidos botulínicos vegetales (extraídos del trigo), lípidos y aminoácidos. Rellena las grietas y fisuras internas del daño acumulado en la hebra y repone la masa perdida por el desgaste diario, para que recupere su diámetro saludable y se sienta más gruesa, firme y con peso al tacto y a la vista. En crespos y rizados no estira ni cambia el patrón del rizo: al rellenar la fibra y sellar la humedad, elimina el esponjamiento, nutre y deja que el rizo natural caiga con más definición y brillo.",
+      "idealPara": "Rizo sano o con desgaste leve, con frizz.",
+      "datos": {
+        "Activación": "Sellado con difusor.",
+        "Duración estimada": "6 a 8 semanas*"
+      },
+      "precio": null,
+      "reglas": {
+        "objetivo": [
+          "frizz",
+          "grosor",
+          "nutrir"
+        ],
+        "patron": [
+          "rizado",
+          "afro"
+        ],
+        "estado": [
+          "sana",
+          "leve"
+        ],
+        "excluye": [
+          "embarazo",
+          "menor"
+        ]
+      },
+      "sellos": [
+        "No apto en embarazo y lactancia",
+        "No apto para menores de edad"
+      ],
+      "bloques": [
+        {
+          "titulo": "Beneficios",
+          "items": [
+            "Relleno y grosor (efecto plumping): iguala el espesor de la hebra desde la raíz hasta las puntas y elimina el aspecto pobre o afinado en puntas.",
+            "Rejuvenecimiento antiedad: combate los signos del envejecimiento capilar, como la porosidad, la aspereza, la opacidad y la pérdida de movimiento.",
+            "Control total del frizz: sella la cutícula levantada para que el cabello no absorba humedad ni se esponje.",
+            "Nutrición e hidratación balanceada: su función estrella es reponer masa proteica, y aporta la nutrición lipídica justa para dejar el pelo sedoso y brillante, sin grasa ni peso.",
+            "Respeto por la textura natural: mantiene intacta la identidad de cada melena, lisa, ondulada o rizada."
+          ]
+        }
+      ],
+      "avisoEspecial": "No es una definición técnica de rizos."
     },
     {
       "id": "aqua",
       "nombre": "Aqua",
       "familia": "fiber-ritual",
       "foto": "FOTO-R10",
-      "subtitulo": "The Intensive Hydration Ritual · Hidratación Molecular · Regulación del pH",
-      "descripcion": "¿Cabello altamente deshidratado tras una sesión química o post vacaciones? Hidratación intensiva que ayuda a recuperar el equilibrio hídrico de la fibra. Su fórmula con ácido hialurónico y biotina aporta flexibilidad y confort, regula el pH y mantiene la cutícula sellada.",
-      "resultado": "Cabello completamente rehidratado desde el núcleo, sin frizz, con máxima ligereza y brillo.",
-      "idealPara": "Hebras muy deshidratadas, opacas o expuestas a herramientas de calor y procesos químicos.",
+      "subtitulo": "The Antioxidant Hydration Ritual · Humedad · Control pH · Antifrizz",
+      "descripcion": "¿Cabello deshidratado u opaco por procesos químicos? Ritual de hidratación profunda que penetra hasta el interior de la fibra para retener la humedad, equilibrar el pH y sellar la cutícula. Enriquecido con extracto de açaí, ácidos frutales y humectantes activos, revitaliza las fibras desgastadas por exceso de calor, cloro, tintes o alisados, eliminando la resequedad, la porosidad y el frizz al instante.",
+      "resultado": "Fibra profundamente hidratada, cutícula sellada, cero frizz y brillo espejo.",
+      "idealPara": "Cabellos deshidratados y con encrespamiento post vacaciones o tratados químicamente.",
       "datos": {
-        "Frecuencia recomendada": "Según necesidad de tu cabello. Ideal al día 7 post-alineación molecular."
+        "Frecuencia recomendada": "1 a 2 sesiones el primer mes post-química. Mantenimiento cada 3 a 4 semanas."
       },
       "precio": null,
       "reglas": {
@@ -411,19 +411,26 @@
         "Apto desde los 12 años",
         "Apto para rubios y decolorados"
       ],
-      "firma": "Quench your hair's deepest thirst with AQUA."
+      "firma": "Quench your hair's deepest thirst with AQUA.",
+      "bloques": [
+        {
+          "titulo": "Lo que hay que saber",
+          "intro": "Hidratar el cabello no es lo mismo que nutrirlo: después de la exposición al calor, cloro o químicos, aplicar aceites pesados solo crea una capa externa sobre una hebra que sigue seca. En un cabello rígido, primero se debe reponer el agua y la elasticidad usando activos humectantes (como ácido hialurónico, pantenol, aloe vera o glicerina vegetal), y luego sellar esa humedad con nutrición, reparando y reforzando la fibra si lo necesita.",
+          "items": []
+        }
+      ]
     },
     {
       "id": "velvet",
       "nombre": "Velvet",
       "familia": "fiber-ritual",
       "foto": "FOTO-R01",
-      "subtitulo": "The Hydro-Lipid Ritual · Hidratación · Nutrición · Suavidad",
-      "descripcion": "¿Cabello seco, rígido y sin movimiento? Un ritual para devolverle al cabello esa sensación de suavidad que perdió. VELVET restaura intensivamente la hidratación y nutrición de cabellos rígidos, ásperos y debilitados por el desgaste diario. Su fórmula, enriquecida con manteca de murumuru, aloe vera y aceites naturales, penetra la fibra capilar para mejorar su flexibilidad, tacto y movimiento.",
-      "resultado": "Una fibra profundamente nutrida, más suave, brillante y manejable.",
-      "idealPara": "Hebras finas a medianas, ásperas y opacas que necesitan hidratación, lípidos y suavidad, manteniendo una sensación ligera y libre de pesadez.",
+      "subtitulo": "The Hydro-Lipid Ritual · Nutrición · Suavidad · Ligereza",
+      "descripcion": "¿Cabello fino, opaco y sin vitalidad? Ritual creado para devolver la suavidad y el brillo natural a cabellos delgados, frágiles y deshidratados sin apelmazar ni dejar sensación grasosa. Su fórmula, enriquecida con manteca de murumuru y proteína de trigo, penetra en la fibra capilar para nutrir profundamente, suavizar y dar movimiento natural al cabello.",
+      "resultado": "Fibra profundamente nutrida, sedosa, brillante y con movimiento.",
+      "idealPara": "Cabellos finos, delgados o frágiles que necesitan nutrición real sin perder volumen ni ligereza.",
       "datos": {
-        "Frecuencia recomendada": "Cada 3-4 semanas."
+        "Frecuencia recomendada": "Cada 3 a 4 semanas."
       },
       "precio": null,
       "reglas": {
@@ -447,7 +454,14 @@
         "Apto desde los 12 años",
         "Apto para rubios y decolorados"
       ],
-      "firma": "Your hair deserves a VELVET moment."
+      "firma": "Your hair deserves a VELVET moment.",
+      "bloques": [
+        {
+          "titulo": "Lo que hay que saber",
+          "intro": "Es un mito que la nutrición sea solo para cabellos gruesos y la hidratación para los finos: las hebras delgadas también necesitan nutrirse, pero con la fórmula adecuada, de bajo peso molecular y aceites ligeros que aporten brillo y suavidad sin saturar ni quitar movimiento. VELVET, además, incluye extracto de Capsicum para estimular la microcirculación del cuero cabelludo y frenar la caída desde el bulbo, mientras refuerza la fibra para evitar el quiebre.",
+          "items": []
+        }
+      ]
     },
     {
       "id": "crystal",
@@ -455,11 +469,11 @@
       "familia": "fiber-ritual",
       "foto": "FOTO-R02",
       "subtitulo": "The Color & Shine Ritual · Protección Color · Brillo Espejo",
-      "descripcion": "¿Cabello teñido, con mechas o decolorado que perdió su brillo? Un ritual para proteger la belleza del color y devolverle la luminosidad. CRYSTAL combina tecnología de vanguardia a base de iones y exosomas para crear una película protectora natural alrededor de la cutícula, ayudando a mantener la fibra nutrida y sellada frente a los lavados frecuentes, el calor y la contaminación. Preserva los pigmentos de la coloración, impidiendo que se desvanezcan rápidamente, y prolongando la intensidad y el aspecto vibrante del color.",
-      "resultado": "Brillo espejo, fibra más protegida y un color visualmente más luminoso y duradero.",
-      "idealPara": "Hebras sanas teñidas o decoloradas que necesitan mantenimiento de brillo y protección.",
+      "descripcion": "¿Cabello teñido, con mechas o decolorado que perdió su brillo? Ritual que ayuda a preservar el color, mantiene la hidratación y nutrición interna, y da un brillo espejo tridimensional. Su fórmula ácida con 7 aceites orgánicos regula el pH, crea una película protectora natural alrededor de la hebra y sella la cutícula de manera inmediata, protegiéndola de los lavados frecuentes, el calor y la contaminación.",
+      "resultado": "Fibra sin frizz, sedosa y con un color visualmente más luminoso, vibrante y duradero.",
+      "idealPara": "Cabellos sanos teñidos, decolorados o alisados que necesitan mantenimiento de brillo y protección.",
       "datos": {
-        "Frecuencia recomendada": "Ideal desde los primeros días posteriores a una coloración (4 a 7 días) y como mantenimiento cada 3-4 semanas."
+        "Frecuencia recomendada": "A partir del día 7 a 10 post proceso químico, y como mantenimiento cada 3 a 4 semanas."
       },
       "precio": null,
       "reglas": {
@@ -482,7 +496,14 @@
         "Apto desde los 12 años",
         "Apto para rubios y decolorados"
       ],
-      "firma": "Your color. CRYSTAL clear."
+      "firma": "Your color, CRYSTAL clear.",
+      "bloques": [
+        {
+          "titulo": "Lo que hay que saber",
+          "intro": "Un cabello con el pH balanceado (entre 4.5 y 5.5) es sinónimo real de salud capilar. Este equilibrio mantiene la fibra en una porosidad media ideal, sin daño por apertura ni rigidez, logrando que las escamas de la cutícula se mantengan planas y perfectamente alineadas. Al estar sellada la superficie, se bloquea la humedad ambiental para un efecto antifrizz natural y la luz rebota de manera uniforme, creando un brillo espejo auténtico.",
+          "items": []
+        }
+      ]
     },
     {
       "id": "bounce",
@@ -490,11 +511,11 @@
       "familia": "fiber-ritual",
       "foto": "FOTO-R03",
       "subtitulo": "The Deep Lipid Infusion Ritual · Reposición Lipídica · Flexibilidad Interna",
-      "descripcion": "¿Cabello grueso o muy crespo, críticamente seco y desnutrido? Un ritual de choque diseñado exclusivamente para alimentar las estructuras capilares más sedientas. BOUNCE es una infusión lipídica ultra concentrada a base de pulpa, mantequilla y aceites puros de coco, que rellena la fibra desde el interior. Devuelve de forma inmediata la elasticidad y el movimiento que el cabello grueso, rizado, afro o extremadamente seco pierde debido a la desnutrición química o natural. Control del encrespamiento y vitalidad.",
-      "resultado": "Una melena con cuerpo, caída perfecta, flexibilidad profunda y un brillo espejo imponente.",
-      "idealPara": "Hebras gruesas, rizadas y muy crespas que buscan una nutrición especializada y elasticidad.",
+      "descripcion": "¿Cabello grueso, crespo, rígido o extremadamente seco? Ritual intensivo diseñado para nutrir las estructuras capilares más exigentes. Una infusión concentrada de lípidos que devuelve de inmediato la suavidad, flexibilidad y movimiento que el cabello grueso o rizado pierde por resequedad o procesos químicos. A base de óleos amazónicos, manteca de karité, ceramidas y aminoácidos ligeros, sella la cutícula y repone el cemento lipídico para suavizar la fibra sin endurecerla.",
+      "resultado": "Fibra profundamente nutrida, ultra suave, sin frizz y con movimiento natural.",
+      "idealPara": "Cabellos gruesos, crespos, ásperos o rígidos que buscan nutrición intensa, flexibilidad y control.",
       "datos": {
-        "Frecuencia recomendada": "Cada 3-4 semanas."
+        "Frecuencia recomendada": "Cada 3 a 4 semanas."
       },
       "precio": null,
       "reglas": {
@@ -516,19 +537,26 @@
         "Apto desde los 12 años",
         "Apto para rubios y decolorados"
       ],
-      "firma": "Feed your curls. Feel the BOUNCE."
+      "firma": "Feed your curls. Feel the BOUNCE.",
+      "bloques": [
+        {
+          "titulo": "Lo que hay que saber",
+          "intro": "Los cabellos densos, ondulados o crespos no necesitan acumulación de aceites pesados que aplastan la fibra, sino fórmulas con el peso cosmético justo para mantener la definición, el movimiento y la hidratación. Más allá de los lípidos que sellan y suavizan, los rizos requieren un equilibrio preciso de aminoácidos y proteínas para fortalecer sus puntos de torsión y dar estructura, evitando siempre el exceso en hebras rígidas para no endurecer aún más el cabello.",
+          "items": []
+        }
+      ]
     },
     {
       "id": "detox-360",
       "nombre": "Detox 360",
       "familia": "fiber-ritual",
       "foto": "FOTO-R04",
-      "subtitulo": "The Scalp & Fiber Detox Ritual · Purificación · Renovación · Claridad",
-      "descripcion": "¿Cabello saturado, pesado y con build-up? DETOX 360 es un ritual purificante de 2 fases basado en la tecnología de adsorción del carbón activado, que actúa como un imán para eliminar toxinas, excesos y residuos de la raíz a las puntas. Detox 1 · Scalp: exfoliación capilar profunda que elimina sebo, sudor y células muertas, mientras sus aceites orgánicos nutren y suavizan la raíz. Detox 2 · Fiber: mascarilla nutritiva que purifica la hebra desde el núcleo de la contaminación y el exceso de productos, al tiempo que suaviza la cutícula para devolver ligereza y frescura total.",
-      "resultado": "Un cabello más limpio, fresco y renovado, libre de la sensación de saturación y «reseteado».",
-      "idealPara": "Todo tipo de hebra sobrecargada o con tendencia grasa que requiera una desintoxicación.",
+      "subtitulo": "The Scalp & Fiber Detox Ritual · Purificación · Renovación",
+      "descripcion": "¿Cabello saturado, pesado y con build-up? Ritual purificante de dos fases basado en la tecnología de adsorción del carbón activado, que actúa como un imán para eliminar toxinas, excesos y residuos de la raíz a las puntas. Detox 1 · Scalp: exfoliación capilar que elimina sebo, sudor y acumulación, mientras sus aceites orgánicos equilibran y suavizan la raíz. Detox 2 · Fiber: mascarilla que purifica la hebra desde el interior, al tiempo que suaviza la cutícula para devolverle ligereza y frescura total.",
+      "resultado": "Cabello ultra limpio, ligero, suave y renovado desde adentro.",
+      "idealPara": "Todo tipo de cabello que se sienta pesado, grasoso o que tienda a acumular capas de producto.",
       "datos": {
-        "Frecuencia recomendada": "Cada 3-4 semanas."
+        "Frecuencia recomendada": "Cada 3 a 4 semanas."
       },
       "precio": null,
       "reglas": {
@@ -554,94 +582,26 @@
         "Apto desde los 12 años",
         "Apto para rubios y decolorados"
       ],
-      "firma": "Your hair needs a DETOX, too."
-    },
-    {
-      "id": "bloom",
-      "nombre": "Bloom",
-      "familia": "fiber-ritual",
-      "foto": "FOTO-R05",
-      "subtitulo": "The Fiber Plumping Ritual · Engrosamiento · Cuerpo · Densidad Visual",
-      "descripcion": "¿Cabello débil, sin cuerpo y con puntas afinadas? BLOOM es un ritual de rejuvenecimiento y relleno molecular que aporta grosor, masa y densidad a hebras que se han afinado o debilitado. Realiza una inyección profunda de toxina botulínica vegetal y péptidos avanzados directamente en el interior del córtex. Sus activos moleculares rellenan las fisuras de la fibra y expanden su masa interna, compactando la cutícula para devolver un peso corporal saludable, flexibilidad y una presencia renovada a los cabellos finos.",
-      "resultado": "Una fibra notablemente más gruesa, compacta y con mayor cuerpo. Recupera densidad, una apariencia más llena, uniforme y rejuvenecida.",
-      "idealPara": "Hebras finas, lánguidas, débiles o con puntas visiblemente afinadas que han perdido espesor.",
-      "datos": {
-        "Frecuencia recomendada": "Protocolo inicial de 3 sesiones (una cada 15 días). Fase de mantenimiento cada 1-2 meses."
-      },
-      "precio": null,
-      "reglas": {
-        "objetivo": [
-          "grosor"
-        ],
-        "patron": [
-          "liso",
-          "ondulado",
-          "rizado",
-          "afro"
-        ],
-        "estado": [
-          "sana",
-          "leve",
-          "danada"
-        ],
-        "excluye": []
-      },
-      "sellos": [
-        "Apto en embarazo y lactancia",
-        "Apto desde los 12 años",
-        "Apto para rubios y decolorados"
-      ],
-      "firma": "BLOOM into your fullest hair."
-    },
-    {
-      "id": "shield",
-      "nombre": "Shield",
-      "familia": "fiber-ritual",
-      "foto": "FOTO-R06",
-      "subtitulo": "The Professional Plex Ritual · Protección Estructural · Resistencia · Seguridad Química",
-      "descripcion": "¿Piensas someter el cabello a un proceso químico? Un ritual diseñado para proteger la resistencia de la fibra durante el estrés químico. SHIELD utiliza tecnología Plex para ayudar a mantener la integridad estructural del cabello frente a la agresión de procesos como decoloración, alisado, color y otros servicios químicos. Reconecta enlaces, fortalece y previene el daño, garantizando resistencia y restauración de la hebra antes y después de la sesión.",
-      "resultado": "Un cabello mejor preparado para afrontar el proceso químico, ayudando a conservar su resistencia, elasticidad y condición estructural.",
-      "idealPara": "Todo tipo de hebra que vaya a someterse a un proceso químico, siempre que conserve su estructura interna básica/óptima (no estado «S.O.S»).",
-      "datos": {
-        "Frecuencia recomendada": "2 sesiones por ciclo químico (PRE: 7 a 15 días antes. POST: 7 a 15 días después)."
-      },
-      "precio": null,
-      "esComplemento": true,
-      "reglas": {
-        "objetivo": [
-          "reparar"
-        ],
-        "patron": [
-          "liso",
-          "ondulado",
-          "rizado",
-          "afro"
-        ],
-        "estado": [
-          "sana",
-          "leve",
-          "danada"
-        ],
-        "excluye": []
-      },
-      "sellos": [
-        "Apto en embarazo y lactancia",
-        "Apto desde los 12 años",
-        "Apto para rubios y decolorados"
-      ],
-      "firma": "Before the chemistry, build the SHIELD."
+      "firma": "Your hair needs a DETOX, too.",
+      "bloques": [
+        {
+          "titulo": "Lo que hay que saber",
+          "intro": "El champú diario solo limpia la grasa superficial, pero no logra disolver la acumulación pesada de siliconas, minerales del agua, polución y restos de productos que forman una capa impermeable sobre el cabello. Al menos 2 veces al año es preciso desnudar la hebra y dejarla libre de bloqueos para que tratamientos futuros puedan penetrar de verdad y no se queden en la superficie.",
+          "items": []
+        }
+      ]
     },
     {
       "id": "reforce",
       "nombre": "Re:Force",
       "familia": "fiber-ritual",
       "foto": "FOTO-R07",
-      "subtitulo": "The Bioactive Strength Ritual · Regeneración · Fuerza · Antiquiebre",
-      "descripcion": "¿Quieres recuperar o potenciar la fuerza de tu cabello? Un ritual que revitaliza y fortalece el cabello desde el interior, logrando mayor resistencia y una mejora en su estructura. A base de exosomas de células madre vegetales, aminoácidos de seda y aceites orgánicos, RE:FORCE activa la regeneración capilar profunda, restaura la matriz proteica y contrae la cutícula, aportando flexibilidad y acción antiquiebre.",
-      "resultado": "Una fibra regenerada desde el interior, fortalecida, resistente a agresiones externas, con brillo espejo y suavidad profesional.",
-      "idealPara": "Hebras sanas a levemente sensibilizadas o quebradizas que buscan blindar su fuerza y prevenir el quiebre.",
+      "subtitulo": "The Bioactive Strength Ritual · Fuerza · Antiquiebre",
+      "descripcion": "¿Quieres recuperar o potenciar la fuerza de tu cabello? Ritual que blinda la fibra frente a las agresiones del día a día, sellando microfisuras y reponiendo la masa cuticular para mantener el cabello firme y resistente al quiebre. Mediante una fórmula enriquecida con biotina y extracto de algas rojas, crea una película protectora de alta absorción que aporta densidad, cuerpo y luminosidad sin saturar la hebra.",
+      "resultado": "Fibra blindada, con mayor densidad, elasticidad y brillo saludable.",
+      "idealPara": "Cabellos sanos o con desgaste leve por el día a día que buscan prevención y un extra de fuerza.",
       "datos": {
-        "Frecuencia recomendada": "Cada 3-4 semanas."
+        "Frecuencia recomendada": "Cada 3 a 4 semanas."
       },
       "precio": null,
       "reglas": {
@@ -666,19 +626,26 @@
         "Apto desde los 12 años",
         "Apto para rubios y decolorados"
       ],
-      "firma": "RE:SET. RE:CODE. RE:FORCE."
+      "firma": "RE:SET. RE:CODE. RE:FORCE.",
+      "bloques": [
+        {
+          "titulo": "Lo que hay que saber",
+          "intro": "RE:FORCE es un 3 en 1: equilibra hidratación, nutrición y reparación en un solo paso, y cuenta con un innovador efecto telaraña. Polímeros elásticos que crean hilos finos al activarse, permitiendo que el tratamiento envuelva cada hebra de manera uniforme, rellene las fisuras del cabello dañado y devuelva suavidad y fuerza de raíz a puntas.",
+          "items": []
+        }
+      ]
     },
     {
       "id": "core",
       "nombre": "Core",
       "familia": "fiber-ritual",
       "foto": "FOTO-R08",
-      "subtitulo": "The Hair Repair Ritual · Reparación · Reposición · Restauración",
-      "descripcion": "¿Fibra porosa, sensibilizada o con frizz constante? Recupérala. CORE es un ritual de restauración intensiva que devuelve materia a cabellos porosos. Su tecnología repara el CMC (Complejo de la Membrana Celular) inyectando aminoácidos estructurales que rellenan la fibra (ladrillos) y lípidos que sellan la cutícula (cemento). Es la elección definitiva para aportar cuerpo y fuerza a la hebra antes de llegar al punto de quiebre.",
-      "resultado": "Una fibra que recupera su masa, elasticidad, suavidad y flexibilidad natural, con un aspecto completamente sano y brillante.",
-      "idealPara": "Hebras con daño moderado (sin llegar a un estado crítico o S.O.S). Porosas, ásperas o fatigadas por químicos y calor.",
+      "subtitulo": "The Hair Repair Ritual · Restauración · Reparación",
+      "descripcion": "¿Fibra porosa, sensibilizada o afinada? Ritual de restauración capilar que penetra en la estructura interna de la hebra para rellenar fisuras, sellar la cutícula y devolverle su vitalidad. Mediante su fórmula con tecnología PLEX, ceramidas y proteínas, identifica y corrige las áreas debilitadas, dándole suavidad, elasticidad y sellado a la fibra sin apelmazar.",
+      "resultado": "Fibra firme, resistente y con cuerpo, pero manteniendo una flexibilidad y suavidad natural.",
+      "idealPara": "Cabellos maltratados, porosos o con daño moderado por procesos químicos y calor.",
       "datos": {
-        "Frecuencia recomendada": "Protocolo inicial de 3 sesiones (una cada 15 días). Fase de mantenimiento cada 3-4 semanas."
+        "Frecuencia recomendada": "Protocolo de 2 a 3 sesiones (cada 10 a 15 días). Mantenimiento cada 3 a 4 semanas. Apóyalo en casa con nuestro cronograma para cabello poroso."
       },
       "precio": null,
       "reglas": {
@@ -703,19 +670,26 @@
         "Apto desde los 12 años",
         "Apto para rubios y decolorados"
       ],
-      "firma": "Heal to the CORE."
+      "firma": "Heal to the CORE.",
+      "bloques": [
+        {
+          "titulo": "Lo que hay que saber",
+          "intro": "No todos los cabellos maltratados necesitan lo mismo: aplicar un tratamiento demasiado fuerte cuando no hace falta puede dejarlo rígido, y aplicar solo hidratación se queda corto. Cuando hay daño moderado, al mojarse el cabello se seca rápidamente, se siente un poco blando, con frizz y con más elasticidad de lo normal, pero al estirarlo suavemente regresa a su forma y no se rompe. Aquí la estructura está debilitada, pero aún se puede estabilizar a tiempo.",
+          "items": []
+        }
+      ]
     },
     {
       "id": "genesis",
       "nombre": "Genesis",
       "familia": "fiber-ritual",
       "foto": "FOTO-R09",
-      "subtitulo": "The Inner Reconstruction Ritual · Reconstrucción · Reestructuración · Rescate",
-      "descripcion": "¿Cabello en estado SOS? Un ritual de reconstrucción celular profunda que actúa como una cirugía interna para cabellos que superaron su límite físico. GENESIS clona la composición de una hebra virgen e inyecta CHONS (Carbono, Hidrógeno, Oxígeno, Nitrógeno y Azufre), aminoácidos, proteínas y lípidos directo al corazón de la fibra. Reconecta y regenera los puentes estructurales, devuelve masa biológica y blinda el cabello cuando ya no solo busca reparación, sino volver a la vida.",
-      "resultado": "Una fibra que recupera su estructura, flexibilidad y cohesión molecular sin rigidez sintética, acompañada de soltura, ligereza y rebote natural.",
-      "idealPara": "Hebras con daño crítico o severo. Cabellos elásticos, gomosos (efecto chicle), extremadamente porosos y quebradizos.",
+      "subtitulo": "The Inner Reconstruction Ritual · Reestructuración · Rescate",
+      "descripcion": "¿Cabello en estado SOS o al límite tras procesos químicos? Ritual de reconstrucción profunda en frío que clona el ADN de la hebra en estado virgen. Actúa como una cirugía interna cuando la fibra ha perdido su estructura. Repone lípidos, aminoácidos y los 5 elementos esenciales de la queratina capilar (CHONS: carbono, hidrógeno, oxígeno, nitrógeno y azufre) para blindar y reconectar los enlaces internos y devolverle al cabello su resistencia original.",
+      "resultado": "Estructura interna restaurada, firmeza, resistencia y elasticidad natural sin rigidez.",
+      "idealPara": "Daño crítico o severo: hebras gomosas (efecto chicle), extremadamente porosas o quebradizas.",
       "datos": {
-        "Frecuencia recomendada": "Protocolo de 3 sesiones (una cada 15 días). *Sujeto a diagnóstico previo."
+        "Frecuencia recomendada": "Protocolo de 2 a 3 sesiones (cada 10 a 15 días). Apóyalo con una mascarilla nutritiva una vez por semana y retoma la mascarilla reparadora solo 15 días después de terminar el protocolo."
       },
       "precio": null,
       "avisoEspecial": "Nota de rigor técnico. GENESIS es un protocolo de alta prescripción. No está indicado para cabellos sanos o con daño leve a moderado; su aplicación es exclusiva para fibras críticamente deterioradas o sensibilizadas por procesos químicos continuos.",
@@ -741,22 +715,29 @@
         "Apto desde los 12 años",
         "Apto para rubios y decolorados"
       ],
-      "firma": "Back to Genesis."
+      "firma": "Back to GENESIS.",
+      "bloques": [
+        {
+          "titulo": "Lo que hay que saber",
+          "intro": "GENESIS, además de ser una reconstrucción profunda (transfusión de córtex), sirve como escudo preventivo o post-químico inmediato. Toda decoloración rompe enlaces internos y extrae queratina, melanina, aceites, minerales y agua: una sesión 15 días antes del proceso y otra en las primeras horas o días posteriores repone al instante la estructura perdida, blinda la fibra para evitar que se vuelva quebradiza a futuro y sella la cutícula sin necesidad de plancha, manteniendo intacto el matiz del color.",
+          "items": []
+        }
+      ]
     },
     {
       "id": "oiling",
       "nombre": "Oiling",
       "familia": "addon",
       "foto": "FOTO-A01",
-      "subtitulo": "Pre-acondicionamiento en seco con nuestro blend a base de 9 aceites orgánicos",
-      "descripcion": "Nutre, lubrica y protege la fibra a profundidad antes del lavado. El oiling no sustituye un ritual; lo complementa. Actúa antes del shampoo para crear una película lubricante natural en todo el cabello que ayuda a reducir la fricción durante la limpieza, mejorar la manejabilidad y preservar la suavidad de cabellos secos, porosos o sensibilizados, dejando la fibra más flexible, sedosa y luminosa.",
-      "idealPara": "Todo tipo de cabellos, especialmente secos, gruesos o abundantes que se enredan fácilmente, sufren de encrespamiento y/o que están expuestos a daño químico, térmico o mecánico.",
+      "subtitulo": "Pre-acondicionamiento con nuestro blend de +9 aceites y activos botánicos",
+      "descripcion": "La aplicación de aceite capilar en la fibra (y en el cuero cabelludo) antes del lavado. Nutre y repara el cabello a profundidad, previene la resequedad, fortalece la hebra, reduce el frizz, la protege de la fricción del lavado y recupera el brillo.",
+      "idealPara": "Cabellos muy secos o porosos.",
       "datos": {
-        "Frecuencia recomendada": "1 sesión cada 8 a 15 días."
+        "Frecuencia recomendada": "Una sesión concentrada en BRAVA Hair Lab cada 15 días (en cuero cabelludo graso o cabello fino, cada 30 días)."
       },
       "precio": null,
       "esComplemento": true,
-      "avisoEspecial": "Nota de seguridad. Servicio no compatible el mismo día de Alineación Molecular, Terapias Disciplinantes y ritual Detox 360.",
+      "avisoEspecial": "Nota de seguridad. No es compatible el mismo día de Alineación Molecular, Scrub Me ni Detox 360.",
       "reglas": {
         "objetivo": [
           "nutrir"
@@ -773,7 +754,19 @@
           "danada"
         ],
         "excluye": []
-      }
+      },
+      "bloques": [
+        {
+          "titulo": "Algunos activos de nuestro blend",
+          "items": [
+            "Aceite de romero",
+            "Aceite de coco",
+            "Aceite de argán",
+            "Aceite de café",
+            "Aceite de hoja de té verde"
+          ]
+        }
+      ]
     },
     {
       "id": "split-ends",
@@ -821,7 +814,7 @@
       "familia": "addon",
       "foto": "FOTO-A03",
       "subtitulo": "Secado profesional",
-      "descripcion": "Incluye doble lavado con línea profesional: shampoo y acondicionador hidrolipídicos, enfocados en sedosidad y reposición lipídica profunda. Escudo protector nutritivo antifrizz y serum ligero finalizador para puntas.",
+      "descripcion": "Incluye doble lavado con línea profesional, escudo protector y serum ligero finalizador para puntas.",
       "datos": {},
       "precio": null,
       "esComplemento": true,
@@ -844,11 +837,11 @@
     },
     {
       "id": "lab-shots",
-      "nombre": "Lab Shots",
+      "nombre": "Lab Shot",
       "familia": "addon",
       "foto": "FOTO-A05",
-      "subtitulo": "Sistema mensual capilar express",
-      "descripcion": "Un sistema mensual capilar express de cócteles concentrados, frescos e intensivos, preparados al instante en nuestro lab. No requiere un diagnóstico previo porque está diseñado como un cronograma universal apto para todo tipo de hebra, con su estructura interna óptima. Cada semana inyectamos una dosis diferente de activos específicos que van rotando para darle un cuidado integral a tu pelo.",
+      "subtitulo": "Shot capilar concentrado · 4 beneficios en 1",
+      "descripcion": "Shot capilar concentrado e intensivo, con macadamia, aloe vera y colágeno, preparado de inmediato en el laboratorio.",
       "datos": {},
       "precio": null,
       "reglas": {
@@ -868,31 +861,16 @@
         "excluye": []
       },
       "sellos": [],
-      "avisoEspecial": "Los shots no sustituyen nuestros rituales, que requieren diagnóstico y funcionan como una cirugía capilar profunda. Su objetivo no es transformar la estructura interna ni solucionar necesidades profundas, sino aportar un shock inmediato de brillo espejo, suavidad extrema y control de frizz para que tu brushing dure más tiempo y tu cabello luzca impecable, suelto y ligero.",
+      "avisoEspecial": "No sustituye nuestros rituales; los complementa. Aporta una dosis semanal o quincenal express de múltiples activos que revitalizan y prolongan los resultados en una hebra sana.",
       "esComplemento": true,
       "bloques": [
         {
-          "titulo": "Por qué sumarlo a tu rutina",
+          "titulo": "4 beneficios en 1",
           "items": [
-            "El aliado de tu brushing. Es el complemento perfecto para elevar tu sesión de lavado y cepillado semanal.",
-            "Mantenimiento inteligente. Funciona como el blindaje ideal para prolongar los efectos de tus rituales profundos entre una cita y otra.",
-            "Alquimia en movimiento. Es la oportunidad perfecta para jugar, variar componentes y darle a tu melena una inyección pura de activos frescos en cada visita."
-          ]
-        },
-        {
-          "titulo": "Cronograma capilar, los 4 pilares",
-          "items": [
-            "Semana 1: Hidratación y Flexibilidad",
-            "Semana 2: Nutrición y Antienvejecimiento",
-            "Semana 3: Reparación y Fuerza",
-            "Semana 4: Brillo y Control del frizz"
-          ]
-        },
-        {
-          "titulo": "Membresía mensual",
-          "items": [
-            "Pack de 4 sesiones: un shot semanal combinado con tu cepillado.",
-            "Suscripción prepagada. El pago va por adelantado al inicio del mes, para asegurar tus fórmulas frescas en el lab."
+            "Hidratación intensa: flexibilidad y docilidad.",
+            "Nutrición: reparación y suavidad.",
+            "Rescate: fuerza preventiva y elasticidad.",
+            "Brillo espejo: cutícula sellada y cero frizz."
           ]
         }
       ]
@@ -936,8 +914,36 @@
       "esComplemento": true
     },
     {
+      "id": "signature-waves",
+      "nombre": "Signature Waves",
+      "familia": "addon",
+      "foto": "FOTO-A07",
+      "subtitulo": "Ondas profesionales",
+      "descripcion": "Servicio de ondas profesionales: amplias y naturales, o más marcadas y definidas.",
+      "datos": {},
+      "precio": null,
+      "esComplemento": true,
+      "sellos": [],
+      "avisoEspecial": "No es compatible el mismo día de Alineación Molecular ni de las terapias disciplinantes (Bravatox).",
+      "reglas": {
+        "objetivo": [],
+        "patron": [
+          "liso",
+          "ondulado",
+          "rizado",
+          "afro"
+        ],
+        "estado": [
+          "sana",
+          "leve",
+          "danada"
+        ],
+        "excluye": []
+      }
+    },
+    {
       "id": "reconnect",
-      "nombre": "(Re)-Connect Head Spa",
+      "nombre": "(Re)Connect Head Spa",
       "familia": "scalp-experiencia",
       "foto": "FOTO-S01",
       "subtitulo": "Sensory Head Spa & Soul Reset · Servicio premium de 90 minutos",
@@ -969,16 +975,31 @@
         {
           "titulo": "La experiencia, paso a paso",
           "items": [
-            "Experiencia sensorial y sonoterapia",
-            "Ritual facial purificante y masaje de relajación",
-            "Higiene profunda y estimulación capilar activa",
-            "Infusión capilar molecular",
+            "Experiencia sensorial & sonoterapia",
+            "Ritual facial purificante & masaje de relajación",
+            "Higiene profunda & reflexología craneal",
             "Vaporización con ozonoterapia",
             "Masaje corporal multizona",
-            "Hidroterapia coreana (arco de agua)",
-            "Bebida de especialidad y snack",
-            "Secado de confort (rápido)"
+            "Hidroterapia coreana (arco de agua) + baño herbal",
+            "Secado de confort (rápido)",
+            "Bebida de especialidad & snack",
+            "Infusión de activos biotecnológicos"
           ]
+        },
+        {
+          "titulo": "5 beneficios",
+          "items": [
+            "Desconexión absoluta & alivio del estrés",
+            "Bioestimulación capilar avanzada",
+            "Alivio de migrañas & tensión craneal",
+            "Oxigenación & detox del cuero cabelludo",
+            "Fuerza, nutrición & escudo antiquiebre"
+          ]
+        },
+        {
+          "titulo": "Herbal Hair Rinse",
+          "intro": "Un baño herbal capilar es una infusión botánica concentrada que se aplica sobre el cuero cabelludo y el cabello después del lavado, como un ritual ancestral para restaurar la salud capilar sin saturar la fibra con siliconas ni químicos pesados. Hidrata con total ligereza, refresca el cuero cabelludo, alivia irritaciones leves, alinea la cutícula, regula el pH y aporta antioxidantes, minerales y vitaminas botánicas que refuerzan la resistencia de la hebra.",
+          "items": []
         }
       ]
     },
@@ -987,10 +1008,10 @@
       "nombre": "Deep Care",
       "familia": "scalp-experiencia",
       "foto": "FOTO-S02",
-      "subtitulo": "Scalp Detox & Cleanse · Servicio premium de 90 minutos",
-      "descripcion": "¿Cuándo fue la última vez que limpiaste tu cuero cabelludo a profundidad? Si notas que tu cabello no crece o se siente estancado, la verdadera razón suele estar oculta bajo la superficie. Una experiencia de relajación, limpieza y renovación celular profunda diseñada minuciosamente para liberar tu cuero cabelludo de la asfixia folicular. Fusiona aparatología avanzada con activos biotecnológicos de laboratorio para desintoxicar, estimular y nutrir la piel capilar a profundidad. Su objetivo es eliminar por completo los residuos acumulados, regenerar el tejido y desinflamar el ecosistema capilar, fomentando el entorno biológico ideal para un crecimiento folicular fuerte, saludable y con máxima vitalidad.",
+      "subtitulo": "Scalp Facial · +18 pasos",
+      "descripcion": "¿Cuándo fue la última vez que limpiaste tu cuero cabelludo a profundidad? Si notas que tu cabello no crece o se siente estancado, la verdadera razón suele estar oculta bajo la superficie. Limpieza y renovación celular profunda diseñada para liberar tu cuero cabelludo de la asfixia folicular. Combina aparatología avanzada con activos para oxigenar, desinflamar y nutrir el folículo hasta el bulbo piloso, logrando un cabello fuerte y saludable, libre de metales pesados, tóxicos y acumulación.",
       "datos": {
-        "Duración": "90 minutos"
+        "Frecuencia recomendada": "Cuero cabelludo graso: cada 1 a 2 meses. Normal a seco: cada 3 a 4 meses."
       },
       "precio": null,
       "reglas": {
@@ -1009,40 +1030,131 @@
           "danada",
           "sos"
         ],
-        "excluye": []
+        "excluye": [
+          "embarazo",
+          "menor"
+        ]
       },
       "bloques": [
         {
-          "titulo": "La experiencia, paso a paso",
+          "titulo": "+18 Step Scalp Facial",
           "items": [
-            "Diagnóstico digital capilar",
-            "Experiencia sensorial",
-            "Limpieza facial profunda",
-            "Higiene profunda y estimulación capilar activa",
-            "Desincrustación y vaporización con ozonoterapia",
-            "Infusión multipasos biotecnológica de crecimiento",
-            "Tecnología capilar: corriente galvánica iónica, ultrasonido, alta frecuencia, hidrosucción, fotobioestimulación y más",
-            "Hidroterapia coreana (arco de agua)",
-            "Bebida de especialidad y snack",
-            "Secado de confort (rápido)"
+            "Scalp Analysis. Diagnóstico express con cámara de aumento para observar acumulación de residuos, el estado general de la piel y los folículos.",
+            "Quick Oiling. Preacondicionamiento y nutrición en seco con nuestro blend de 9 aceites orgánicos.",
+            "Meridian Physiotherapy Brush. Microestimulación y acupuntura eléctrica, termoterapia y fototerapia.",
+            "Charcoal Scrub. Pre limpieza profunda del cuero cabelludo con carbón activado: exfolia sin resecar la raíz.",
+            "Therapeutic Steam Mist. Ozonoterapia que relaja, potencia la absorción de los activos, hidrata y oxigena el cabello.",
+            "Relaxing Massage. Masaje rápido en cuello y espalda alta para relajar los músculos.",
+            "Scalp Bubble Detox. Limpieza con espuma y tensioactivos profesionales suaves, según el tipo de cuero cabelludo.",
+            "Galvanic Stick. Iontoforesis y desincrustación: dilata ligeramente los poros y activa la microcirculación.",
+            "Ultrasonic Scrubber. Extracción profunda e indolora; microvibraciones que activan la circulación y el drenaje linfático.",
+            "Hydropeeling. Succión suave para soltar grasa y residuos acumulados, como una vacuumterapia muy ligera.",
+            "Scalp Ampoule. Ampolla ligera que fortalece la raíz, estimula el cuero cabelludo y ayuda a reducir la caída.",
+            "Fiber Mask. Mascarilla hidrolipídica ligera o profunda, según el tipo de hebra.",
+            "Blue Light & Vibration Therapy. Pulverizador de luz azul y nanopartículas para una absorción completa de activos.",
+            "Spa Bed Relaxation. Experiencia sensorial en nuestra cama de masaje, con enjuague con arco de agua.",
+            "Red High Frequency. Desinfecta, activa la circulación y deja los folículos listos para absorber el tónico.",
+            "Ultrasonic Device. Energía de ondas acústicas y un ligero choque térmico que promueve la absorción.",
+            "Hair Growth Tonic. Tónico anticaída a base de biotina y algas marinas, aplicado con aerógrafo.",
+            "Scalp Re-diagnosis. Reevaluación del cuero cabelludo después del tratamiento."
           ]
         }
-      ]
+      ],
+      "sellos": [
+        "No apto en embarazo y lactancia",
+        "No apto para menores de 18 años"
+      ],
+      "avisoEspecial": "La aparatología y la luz están contraindicadas en epilepsia, fotosensibilidad, afecciones cardíacas, procesos oncológicos activos, marcapasos o implantes metálicos craneofaciales. No se realiza con heridas abiertas, infecciones, caída activa en parches, enfermedades inflamatorias o cicatrizales, injertos recientes (menos de 6 meses) ni con extensiones desde la raíz."
+    },
+    {
+      "id": "cryobalance",
+      "nombre": "CryoBalance",
+      "familia": "scalp-experiencia",
+      "foto": "FOTO-S07",
+      "subtitulo": "Advanced Scalp Cooling Therapy",
+      "descripcion": "Terapia de frío para el cuero cabelludo, con dos protocolos según su tipo: uno calmante y reparador para el cuero cabelludo seco o sensible, y otro seborregulador para el cuero cabelludo graso.",
+      "datos": {
+        "Modalidad": "Sesión individual o pack de 4 sesiones.",
+        "Fase 1 · Activación": "4 sesiones (1 por semana).",
+        "Fase 2 · Mantenimiento": "1 sesión cada 15 a 30 días."
+      },
+      "precio": null,
+      "sellos": [
+        "No apto en embarazo y lactancia",
+        "No apto para menores de 18 años"
+      ],
+      "avisoEspecial": "La aparatología y la luz están contraindicadas en epilepsia, fotosensibilidad, afecciones cardíacas, procesos oncológicos activos, marcapasos o implantes metálicos craneofaciales. No se realiza con heridas abiertas, infecciones, caída activa en parches, enfermedades inflamatorias o cicatrizales, injertos recientes (menos de 6 meses) ni con extensiones desde la raíz.",
+      "bloques": [
+        {
+          "titulo": "Beneficios",
+          "items": [
+            "Control de la descamación y la caspa",
+            "Hidratación activa",
+            "Purificación del cabello",
+            "Estimulación folicular",
+            "Revitalización del cabello",
+            "Equilibrio del pH",
+            "Tonificación capilar",
+            "Activación sanguínea",
+            "Aumento del brillo y la suavidad"
+          ]
+        },
+        {
+          "titulo": "A · Barrier Reset",
+          "intro": "Hidratación y confort cutáneo. Indicado para cuero cabelludo seco, deshidratado o sensible (con descamación leve por resequedad).",
+          "items": [
+            "Crioterapia localizada. El frío tiene un efecto analgésico y antiinflamatorio inmediato: alivia la comezón y la tirantez, y sella la hidratación en las capas externas de la piel.",
+            "Luz LED ámbar. Reduce la rojez, desestresa la piel reactiva y estimula la reparación de la barrera cutánea sin generar calor ni resecar.",
+            "Activos reparadores. Aloe vera, caléndula, pantenol y centella asiática que calman la irritación, regulan el pH y devuelven el agua y la flexibilidad al cuero cabelludo.",
+            "Paso a paso: higiene y preparación · gel calmante + fototerapia LED ámbar · alta frecuencia roja · loción y ampolla hidratante · crioterapia."
+          ]
+        },
+        {
+          "titulo": "B · Sebum Balance",
+          "intro": "Freno sebáceo. Indicado para cuero cabelludo graso.",
+          "items": [
+            "Crioterapia localizada. El frío actúa como un astringente natural que contrae los poros dilatados y frena la glándula sebácea, sin alterar el pH ni provocar efecto rebote.",
+            "Exfoliación química y alta frecuencia. Peeling con ácido salicílico y zinc PCA que disuelve el tapón de grasa, mientras la alta frecuencia violeta desinfecta, controla la caspa y oxigena el folículo.",
+            "Activos seborreguladores. Fórmula dermocosmética para pieles grasas, a base de hamamelis y extracto de limón.",
+            "Paso a paso: peeling capilar · higiene y preparación · alta frecuencia violeta · loción y ampolla seborreguladora · crioterapia."
+          ]
+        }
+      ],
+      "reglas": {
+        "objetivo": [
+          "scalp"
+        ],
+        "patron": [
+          "liso",
+          "ondulado",
+          "rizado",
+          "afro"
+        ],
+        "estado": [
+          "sana",
+          "leve",
+          "danada",
+          "sos"
+        ],
+        "excluye": [
+          "embarazo",
+          "menor"
+        ]
+      }
     },
     {
       "id": "root-awakening",
-      "nombre": "The Root Awakening Ritual",
+      "nombre": "Root Awakening",
       "familia": "scalp-experiencia",
       "foto": "FOTO-S06",
-      "subtitulo": "Ritual de prevención y anticaída del cuero cabelludo",
-      "descripcion": "Ritual pensado para regular el microambiente de la raíz, fortalecer el anclaje del cabello y despertar el cabello debilitado por el estrés diario o por el quiebre. Fusiona la línea profesional de BRAVA a base de aceite de romero y extractos botánicos con estimulación capilar avanzada.",
+      "subtitulo": "Prevención anticaída",
+      "descripcion": "Terapia que combina nuestra línea botánica, estimulación manual y tecnología avanzada para limpiar, oxigenar y fortalecer el folículo desde la raíz.",
       "resultado": "Un ecosistema capilar en equilibrio, con la raíz más fuerte y el cabello con más vitalidad.",
-      "idealPara": "Quien quiere trabajar la prevención desde la raíz, a lo largo de varios meses.",
+      "idealPara": "Prevenir o frenar la caída leve por estrés o procesos químicos, y revitalizar el cuero cabelludo.",
       "datos": {
-        "Cómo se vende": "Por programa de tres fases, no por sesión suelta",
-        "Fase 1 · mes 1": "Cuatro sesiones de activación profunda, una por semana",
-        "Fase 2 · mes 2": "Transición y estabilización, una sesión cada quince días",
-        "Fase 3 · mantenimiento": "Una sesión cada tres o cuatro semanas"
+        "Modalidad": "Sesión individual o pack de 4 sesiones.",
+        "Fase 1 · Activación": "6 a 8 sesiones (1 por semana).",
+        "Fase 2 · Mantenimiento": "1 sesión cada 3 a 4 semanas."
       },
       "precio": null,
       "reglas": {
@@ -1060,10 +1172,16 @@
           "leve",
           "danada"
         ],
-        "excluye": []
+        "excluye": [
+          "embarazo",
+          "menor"
+        ]
       },
-      "sellos": [],
-      "porQue": "Es un programa de meses, no una cita: la prevención en la raíz se trabaja con constancia."
+      "sellos": [
+        "No apto en embarazo y lactancia",
+        "No apto para menores de 18 años"
+      ],
+      "avisoEspecial": "La aparatología y la luz están contraindicadas en epilepsia, fotosensibilidad, afecciones cardíacas, procesos oncológicos activos, marcapasos o implantes metálicos craneofaciales. No se realiza con heridas abiertas, infecciones, caída activa en parches, enfermedades inflamatorias o cicatrizales, injertos recientes (menos de 6 meses) ni con extensiones desde la raíz."
     },
     {
       "id": "diagnostico-ia",
@@ -1102,71 +1220,108 @@
       }
     },
     {
-      "id": "biostim",
-      "nombre": "Biostim",
-      "familia": "scalp-rootlounge",
-      "foto": "FOTO-S03",
-      "subtitulo": "Regeneración tisular y bioestimulación capilar · Microneedling · Alta frecuencia · Fotobiomodulación LED",
-      "descripcion": "Protocolo diseñado para despertar la raíz, activar los procesos naturales de renovación de la piel y crear el ecosistema ideal para un crecimiento denso, fuerte y constante.",
+      "id": "boosters",
+      "nombre": "Boosters",
+      "familia": "scalp-experiencia",
+      "foto": "FOTO-S08",
+      "subtitulo": "Scalp-on · Nutrición instantánea del cuero cabelludo",
+      "descripcion": "Tratamiento de nutrición instantánea que entrega activos concentrados directamente en el cuero cabelludo según las necesidades específicas de tu piel.",
       "datos": {
-        "Descanso obligatorio": "7 días entre Biostim y Cellular Infusion"
+        "Plan de mantenimiento": "2 sesiones por semana."
       },
       "precio": null,
-      "reglas": {
-        "objetivo": [
-          "scalp",
-          "grosor"
-        ],
-        "patron": [
-          "liso",
-          "ondulado",
-          "rizado",
-          "afro"
-        ],
-        "estado": [
-          "sana",
-          "leve",
-          "danada",
-          "sos"
-        ],
-        "excluye": [
-          "embarazo",
-          "menor"
-        ]
-      },
       "sellos": [
         "No apto en embarazo y lactancia",
-        "No apto para menores de edad"
+        "No apto para menores de 18 años"
       ],
-      "avisoEspecial": "No es apto si llevas marcapasos, desfibrilador o bomba de insulina, si tienes implantes metálicos o prótesis en cabeza o cuello, ni en caso de epilepsia, antecedentes de cáncer de piel en la zona o problemas severos de coagulación.",
+      "avisoEspecial": "La aparatología y la luz están contraindicadas en epilepsia, fotosensibilidad, afecciones cardíacas, procesos oncológicos activos, marcapasos o implantes metálicos craneofaciales. No se realiza con heridas abiertas, infecciones, caída activa en parches, enfermedades inflamatorias o cicatrizales, injertos recientes (menos de 6 meses) ni con extensiones desde la raíz.",
       "bloques": [
         {
-          "titulo": "Cómo funciona Biostim",
+          "titulo": "Cóctel de activos",
           "items": [
-            "Inducción percutánea avanzada (microneedling). Microestímulos controlados que activan las células madre del folículo, desencadenando la cascada natural de reparación de la piel y creando microcanales que elevan la absorción de nuestro activo biotecnológico hasta en un 300%.",
-            "Alta frecuencia purificante. Acción bactericida y oxigenante que equilibra el cuero cabelludo, eliminando microorganismos y preparando el tejido.",
-            "Fotobiomodulación LED dual. Sinergia de luz azul (415 a 470 nm) y roja (630 a 660 nm) que consolida la acción antiséptica. Oxigena el tejido, optimiza la circulación y acelera la cicatrización capilar, recargando el folículo con energía celular (ATP) para potenciar una división celular acelerada desde la raíz."
+            "Hidratante: anticaspa, alivio y suavidad.",
+            "Prevención antioxidante: juventud, prevención de canas y protección UV.",
+            "Fortalecedor: prevención de la caída y regeneración del tejido."
           ]
         },
         {
-          "titulo": "Cómo se vende",
+          "titulo": "Inducción con corriente galvánica y luz LED",
           "items": [
-            "Sesión individual o paquete de 6 sesiones. El paquete incluye diagnóstico capilar especializado de cuero cabelludo apoyado con inteligencia artificial.",
-            "Fase 1 · Activación. 6 sesiones, una cada 7 a 8 días.",
-            "Fase 2 · Mantenimiento. 1 sesión cada 4 a 6 semanas."
+            "Microcorrientes que estimulan el cuero cabelludo y mejoran la absorción del producto, más luz LED adaptada a tu objetivo (estimulante, calmante o regeneradora) para fijar los beneficios."
           ]
         }
-      ]
+      ],
+      "reglas": {
+        "objetivo": [
+          "scalp"
+        ],
+        "patron": [
+          "liso",
+          "ondulado",
+          "rizado",
+          "afro"
+        ],
+        "estado": [
+          "sana",
+          "leve",
+          "danada",
+          "sos"
+        ],
+        "excluye": [
+          "embarazo",
+          "menor"
+        ]
+      }
     },
     {
-      "id": "cellular-infusion",
-      "nombre": "Cellular Infusion",
-      "familia": "scalp-rootlounge",
-      "foto": "FOTO-S04",
-      "subtitulo": "Nutrición profunda y optimización del cuero cabelludo · Radiofrecuencia capilar · Electroporación / Mesoterapia virtual",
-      "descripcion": "Protocolo 100% indoloro y no invasivo, que fusiona energía térmica selectiva con mesoterapia virtual para restaurar la juventud del cuero cabelludo y potenciar la absorción transepidérmica de activos biotecnológicos directamente en el entorno celular, nutriendo y fortaleciendo el folículo piloso sin necesidad de agujas.",
+      "id": "scrub-me",
+      "nombre": "Scrub Me",
+      "familia": "scalp-experiencia",
+      "foto": "FOTO-S09",
+      "subtitulo": "Scalp-on · Peeling capilar",
+      "descripcion": "Peeling capilar que elimina células muertas, exceso de grasa y residuos acumulados que obstruyen los folículos. Purifica el cuero cabelludo, favorece su limpieza y lo prepara para recibir mejor los tratamientos posteriores. Se recomienda como paso previo a cualquier tratamiento capilar, o como complemento a Deep Care y CryoBalance.",
       "datos": {
-        "Descanso obligatorio": "7 días entre Cellular Infusion y Biostim"
+        "Cuero cabelludo graso o con tendencia a la caspa": "Cada 15 días, para controlar el exceso de sebo y evitar la saturación del folículo.",
+        "Cuero cabelludo normal": "Cada 30 días, como ritual de renovación celular y limpieza profunda rápida."
+      },
+      "precio": null,
+      "sellos": [
+        "No apto en embarazo y lactancia",
+        "No apto para menores de 18 años"
+      ],
+      "avisoEspecial": "No se recomienda en cuero cabelludo seco, tirante o sensible.",
+      "reglas": {
+        "objetivo": [
+          "scalp"
+        ],
+        "patron": [
+          "liso",
+          "ondulado",
+          "rizado",
+          "afro"
+        ],
+        "estado": [
+          "sana",
+          "leve",
+          "danada",
+          "sos"
+        ],
+        "excluye": [
+          "embarazo",
+          "menor"
+        ]
+      }
+    },
+    {
+      "id": "biostim",
+      "nombre": "BioStim",
+      "familia": "scalp-rootlounge",
+      "foto": "FOTO-S03",
+      "subtitulo": "Bioestimulación capilar & anclaje folicular",
+      "descripcion": "Protocolo 100 % indoloro y no invasivo que combina fotobioestimulación capilar, electroporación, factores de crecimiento y péptidos de cobre para frenar la caída, fomentar el crecimiento de baby hair y fortalecer el folículo desde el bulbo capilar, sin necesidad de agujas.",
+      "datos": {
+        "Fase 1 · Activación": "8 sesiones (2 bloques de 4 semanas).",
+        "Fase 2 · Mantenimiento": "1 sesión cada 15 a 30 días."
       },
       "precio": null,
       "reglas": {
@@ -1193,23 +1348,24 @@
       },
       "sellos": [
         "No apto en embarazo y lactancia",
-        "No apto para menores de edad"
+        "No apto para menores de 18 años"
       ],
-      "avisoEspecial": "No es apto si llevas marcapasos, desfibrilador o bomba de insulina, si tienes implantes metálicos o prótesis en cabeza o cuello, ni en caso de epilepsia, antecedentes de cáncer de piel en la zona o problemas severos de coagulación.",
+      "avisoEspecial": "La aparatología y la luz están contraindicadas en epilepsia, fotosensibilidad, afecciones cardíacas, procesos oncológicos activos, marcapasos o implantes metálicos craneofaciales. No se realiza con heridas abiertas, infecciones, caída activa en parches, enfermedades inflamatorias o cicatrizales, injertos recientes (menos de 6 meses) ni con extensiones desde la raíz.",
       "bloques": [
         {
-          "titulo": "Cómo funciona",
+          "titulo": "Fase 1 · Luz roja",
+          "intro": "Dispositivo lumínico de baja intensidad iRestore Pro (FDA Cleared), con una tecnología híbrida de 82 láseres médicos de diodo y 200 LEDs a una longitud de onda de 650 nm, que garantiza una cobertura total e irradiación segura y uniforme sobre todo el cuero cabelludo. La energía lumínica penetra hasta el bulbo piloso con cuatro objetivos:",
           "items": [
-            "Termofusión y drenaje sistémico (radiofrecuencia capilar). Aplicación mediante un cabezal tipo peine de calor terapéutico controlado. Favorece la circulación sanguínea local, oxigena el folículo, ablanda la fibrosis del cuero cabelludo (flexibiliza el tejido) y activa la producción de colágeno perifolicular, mejorando la calidad general de la piel.",
-            "Electroporación e infusión celular (mesoterapia virtual). Ondas electromagnéticas que abren microcanales temporales en las membranas celulares para infundir de forma pura y profunda un cóctel multivitamínico y nutritivo directamente en la raíz. Estimula el grosor de la hebra y nutre el bulbo piloso, sin agujas, sin dolor y sin tiempo de recuperación."
+            "Frenar la caída (alopecia androgenética leve, por tracción y efluvio telógeno).",
+            "Maximizar el anclaje folicular.",
+            "Extender la fase de crecimiento (anágena).",
+            "Despertar el baby hair."
           ]
         },
         {
-          "titulo": "Cómo se vende",
+          "titulo": "Fase 2 · Mesoterapia virtual",
           "items": [
-            "Sesión individual o paquete de 8 sesiones. El paquete incluye diagnóstico capilar especializado de cuero cabelludo apoyado con inteligencia artificial.",
-            "Fase 1 · Activación. 8 sesiones, una cada 7 a 8 días.",
-            "Fase 2 · Mantenimiento. 1 sesión cada 3 a 4 semanas."
+            "Electroporación con factores de crecimiento y péptidos de cobre, sin agujas."
           ]
         }
       ]
@@ -1219,14 +1375,14 @@
       "nombre": "BioLED",
       "familia": "scalp-rootlounge",
       "foto": "FOTO-S05",
-      "subtitulo": "Control anticaída y anclaje folicular",
-      "descripcion": "Protocolo lumínico de baja intensidad mediante un sistema híbrido de 82 láseres y 200 LEDs a una longitud de onda de 650 nm, que garantiza una cobertura total e irradiación segura y uniforme sobre todo el cuero cabelludo. La energía lumínica penetra directamente hasta el bulbo piloso con un triple objetivo. Al finalizar la sesión aplicamos un cóctel biotecnológico revitalizante en el cuero cabelludo, formulado con activos de alta densidad para potenciar el anclaje y frenar la caída.",
+      "subtitulo": "Control anticaída & anclaje folicular",
+      "descripcion": "Protocolo lumínico de baja intensidad iRestore Pro (FDA Cleared), con una tecnología híbrida de 82 láseres médicos de diodo y 200 LEDs a una longitud de onda de 650 nm, que garantiza una cobertura total e irradiación segura y uniforme sobre todo el cuero cabelludo.",
       "datos": {
-        "Duración": "25 minutos",
-        "Descanso obligatorio": "48 horas entre sesiones de BioLED; 24 horas respecto a otra tecnología"
+        "Modalidad": "Sesión individual o paquete de 12 sesiones.",
+        "Frecuencia recomendada": "2 sesiones por semana, ideal como complemento a Root Awakening."
       },
       "precio": null,
-      "avisoEspecial": "No es apto si llevas marcapasos, desfibrilador o bomba de insulina, si tienes implantes metálicos o prótesis en cabeza o cuello, ni en caso de epilepsia, antecedentes de cáncer de piel en la zona o problemas severos de coagulación.",
+      "avisoEspecial": "La aparatología y la luz están contraindicadas en epilepsia, fotosensibilidad, afecciones cardíacas, procesos oncológicos activos, marcapasos o implantes metálicos craneofaciales. No se realiza con heridas abiertas, infecciones, caída activa en parches, enfermedades inflamatorias o cicatrizales, injertos recientes (menos de 6 meses) ni con extensiones desde la raíz.",
       "reglas": {
         "objetivo": [
           "scalp",
@@ -1245,37 +1401,23 @@
           "sos"
         ],
         "excluye": [
+          "embarazo",
           "menor"
         ]
       },
       "sellos": [
-        "Apto en embarazo y lactancia",
-        "No apto para menores de edad"
+        "No apto en embarazo y lactancia",
+        "No apto para menores de 18 años"
       ],
       "bloques": [
         {
-          "titulo": "El triple objetivo",
+          "titulo": "Los cuatro objetivos",
+          "intro": "La energía lumínica penetra directamente hasta el bulbo piloso para:",
           "items": [
-            "Control preventivo de alopecias y efluvios. Ayuda a mitigar y frenar el proceso de miniaturización folicular (adelgazamiento de la hebra) asociado a factores genéticos, hormonales o efluvio telógeno por estrés.",
-            "Maximización del anclaje folicular. Incrementa la síntesis de ATP (energía celular) y estimula el riego sanguíneo local, fortaleciendo la fijación de la raíz en la dermis profunda para prevenir el desprendimiento prematuro.",
-            "Extensión de la fase anágena. Prolonga el ciclo de vida activo del cabello y desacelera la caída."
-          ]
-        },
-        {
-          "titulo": "Presoterapia incluida",
-          "intro": "Durante los 25 minutos de tu sesión lumínica, tu tren inferior recibe una terapia de presoterapia neumática.",
-          "items": [
-            "Eliminación de toxinas y retención de líquidos. Favorece el drenaje linfático profundo.",
-            "Alivio de piernas cansadas y recuperación muscular. Ideal para reducir la pesadez y reactivar el retorno venoso.",
-            "Mejora del tejido y elasticidad. Ayuda a suavizar la piel y reducir el aspecto de la celulitis."
-          ]
-        },
-        {
-          "titulo": "Cómo se vende",
-          "items": [
-            "Sesión individual, pack de 8 o pack de 12 sesiones.",
-            "Fase 1 · Activación (mes 1 al 4). 2 a 3 sesiones por semana.",
-            "Fase 2 · Mantenimiento (mes 5 en adelante). 1 sesión semanal o quincenal."
+            "Frenar la caída (alopecia androgenética leve, por tracción y efluvio telógeno).",
+            "Maximizar el anclaje folicular.",
+            "Extender la fase de crecimiento (anágena).",
+            "Despertar el baby hair."
           ]
         }
       ]
@@ -1292,7 +1434,7 @@
         "titulo": "Tu cabello ya es liso",
         "texto": "No necesitas una alineación molecular: alisar un cabello que ya cae liso es someterlo a un proceso que no le aporta nada. Si lo que te molesta es el frizz, el volumen que se esponja con la humedad o la falta de manejo, eso se trabaja de otra forma.",
         "sugiere": [
-          "sleek-control",
+          "bravatox-lisos",
           "vita-flow",
           "diagnostico-ia"
         ]
@@ -1306,7 +1448,7 @@
         "texto": "Una fibra que se estira como chicle y se quiebra al peinarla no está en condiciones de recibir una alineación: el proceso terminaría de romperla. En BRAVA no aplicamos ningún protocolo de alineación sobre un cabello en estado S.O.S. Primero reconstruimos, y cuando la fibra recupere su estructura, evaluamos de nuevo.",
         "sugiere": [
           "genesis",
-          "shield",
+          "core",
           "diagnostico-ia"
         ]
       },

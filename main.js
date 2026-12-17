@@ -26,12 +26,14 @@
 
   var RUTA = BASE + "assets/docs/02-CATALOGO.json";
 
-  /* Las cinco categorías de servicio. Es la misma agrupación que usa
+  /* Las categorías de servicio. Es la misma agrupación que usa
      tools/generar_paginas.py: la familia del catálogo manda y esto solo la
      traduce a la dirección. Si las dos listas se separan, los enlaces del
      buscador dejan de coincidir con las páginas generadas. */
   var CATEGORIA = {
     "fiber-alineacion": "alisados",
+    "fiber-aminoacidos": "reposicion-aminoacidos",
+    "fiber-bravatox":   "bravatox",
     "fiber-ritual":     "tratamientos",
     "scalp-experiencia": "head-spa",
     "scalp-rootlounge": "caida",
@@ -44,6 +46,9 @@
   function rutaProtocolo(p) {
     var c = CATEGORIA[p.familia];
     if (!c) return null;                       // sin categoría no hay página: no se inventa
+    // Los sistemas de alineación no tienen ficha: viven en una fila de su
+    // categoría, así que el enlace va a esa fila.
+    if (p.sinFicha) return BASE + "servicios/" + c + "/#" + (TROZO[p.id] || p.id);
     return BASE + "servicios/" + c + "/" + (TROZO[p.id] || p.id) + "/";
   }
   var CAT = null;
@@ -391,7 +396,7 @@
   });
 
   /* ═══════════ 7 · Catálogo ═══════════ */
-  var PESTANAS = { fiber: ["fiber-alineacion", "fiber-ritual"], scalp: ["scalp-experiencia", "scalp-rootlounge"], addon: ["addon"] };
+  var PESTANAS = { fiber: ["fiber-alineacion", "fiber-aminoacidos", "fiber-bravatox", "fiber-ritual"], scalp: ["scalp-experiencia", "scalp-rootlounge"], addon: ["addon"] };
   /* La proporción del hueco de foto de cada grupo. El guion de cada uno —qué
      se fotografía y con qué encuadre— vive en el documento de fotos, no aquí:
      antes viajaba en este objeto y acababa en el atributo title, o sea en un
@@ -399,13 +404,17 @@
      montarFoto. */
   var GRUPO_FOTO = {
     "fiber-alineacion":  { r: "4:5" },
+    "fiber-aminoacidos": { r: "4:5" },
+    "fiber-bravatox":    { r: "4:5" },
     "fiber-ritual":      { r: "1:1" },
     "scalp-experiencia": { r: "3:2" },
     "scalp-rootlounge":  { r: "4:5" },
     "addon":             { r: "1:1" }
   };
   var NOMBRE_GRUPO = {
-    "fiber-alineacion": "BRAVA FIBER · Alineaciones moleculares",
+    "fiber-alineacion": "BRAVA FIBER · Alineación Molecular",
+    "fiber-aminoacidos": "BRAVA FIBER · Reposición de Aminoácidos",
+    "fiber-bravatox": "BRAVA FIBER · BRAVATOX",
     "fiber-ritual": "BRAVA FIBER · The Ritual Menu",
     "scalp-experiencia": "BRAVA SCALP · Experiencias",
     "scalp-rootlounge": "BRAVA SCALP · Root Lounge",
@@ -455,7 +464,7 @@
     var capa = q("#capa-catalogo"); if (!capa || !CAT) return;
     capa.innerHTML =
       '<header class="capa-cab">' +
-        '<p class="capa-marca">El catálogo · 29 protocolos</p>' +
+        '<p class="capa-marca">El catálogo · ' + CAT.protocolos.length + ' protocolos</p>' +
         '<button class="capa-x" type="button" data-capa-cerrar aria-label="Cerrar el catálogo">' +
           '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>' +
         '</button></header>' +
@@ -604,15 +613,9 @@
     principal.sort(function (a, b) { return prec(b) - prec(a); });
     var tambien = principal.slice(4); principal = principal.slice(0, 4);
 
-    var notas = [], hayAlin = principal.some(function (p) { return p.familia === "fiber-alineacion"; });
-    if (hayAlin) {
-      var sh = protocolo("shield");
-      if (sh) {
-        descartes = descartes.filter(function (x) { return x.p.id !== "shield"; });
-        if (comple.indexOf(sh) === -1) comple.unshift(sh);
-        notas.push({ para: "shield", texto: regla("shield_con_alineacion") });
-      }
-    }
+    // Shield salió del menú (book de dic 2026), así que ya no se suma a las
+    // alineaciones. Queda la nota de Oiling, que sí sigue vigente.
+    var notas = [], hayAlin = principal.some(function (p) { return p.familia === "fiber-alineacion" || p.familia === "fiber-aminoacidos"; });
     var hayDetox = principal.some(function (p) { return p.id === "detox-360"; });
     if (comple.some(function (p) { return p.id === "oiling"; }) && (hayAlin || hayDetox)) {
       notas.push({ para: "oiling", texto: regla("oiling_incompatible") });

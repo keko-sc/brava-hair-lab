@@ -116,7 +116,7 @@ ul,ol{ margin:0; padding:0; list-style:none; }
 .seccion-cab{ max-width:46rem; margin-inline:auto; text-align:center; margin-bottom:clamp(2.75rem,6vw,4.5rem); }
 
 .eyebrow{
-  font-size:.72rem; font-weight:500; letter-spacing:.2em; text-transform:uppercase;
+  font-size:.75rem; font-weight:500; letter-spacing:.2em; text-transform:uppercase;
   color:var(--camel-texto);
   display:flex; align-items:center; gap:.7rem; justify-content:center;
   margin-bottom:1.1rem;
@@ -140,6 +140,7 @@ ul,ol{ margin:0; padding:0; list-style:none; }
 
 .parrafo{ color:var(--tinta-suave); max-width:40rem; }
 .parrafo + .parrafo{ margin-top:1.1rem; }
+.grupo-cab-izq + .parrafo{ margin-top:1.1rem; }
 .parrafo.centro{ margin-inline:auto; }
 .parrafo.destacado{ font-size:1.1em; color:var(--tinta); }
 .oscuro .parrafo{ color:var(--crema-suave); }
@@ -153,14 +154,14 @@ ul,ol{ margin:0; padding:0; list-style:none; }
 
 .nota-trabajo{
   display:inline-block; margin-top:1.25rem;
-  font-size:.73rem; letter-spacing:.1em; text-transform:uppercase;
+  font-size:.75rem; letter-spacing:.1em; text-transform:uppercase;
   color:var(--camel-texto); background:rgba(180,146,111,.12);
   border:1px solid rgba(180,146,111,.3);
   padding:.42rem .9rem; border-radius:999px;
 }
 .pendiente{
   display:inline-block;
-  font-size:.7rem; letter-spacing:.12em; text-transform:uppercase;
+  font-size:.75rem; letter-spacing:.12em; text-transform:uppercase;
   color:var(--camel-texto); background:rgba(180,146,111,.12);
   border:1px dashed rgba(180,146,111,.45);
   padding:.32rem .75rem; border-radius:999px;
@@ -330,7 +331,7 @@ ul,ol{ margin:0; padding:0; list-style:none; }
 .logo{ display:flex; align-items:center; gap:.7rem; text-decoration:none; margin-right:auto; }
 .logo img{ height:30px; width:auto; }
 .logo-txt{ display:flex; flex-direction:column; line-height:1.2; font-size:.78rem; letter-spacing:.22em; text-transform:uppercase; }
-.logo-txt em{ font-style:normal; font-size:.56rem; letter-spacing:.2em; color:var(--tinta-suave); }
+.logo-txt em{ font-style:normal; font-size:.62rem; letter-spacing:.2em; color:var(--tinta-suave); }
 .nav-links{ display:flex; gap:1.6rem; }
 .nav-links a{ position:relative; text-decoration:none; font-size:.89rem; color:var(--tinta-suave); padding-block:.35rem; transition:color .3s var(--ease); }
 .nav-links a::after{ content:""; position:absolute; left:0; right:0; bottom:0; height:1px; background:currentColor; transform:scaleX(0); transform-origin:right; transition:transform .45s var(--ease); }
@@ -586,7 +587,7 @@ h2.ban-titulo{
   font-family:var(--f-disp); font-size:1.05rem; color:var(--tinta-suave);
   font-variation-settings:"SOFT" 70,"WONK" 1;
 }
-.marquesina-pista i{ color:var(--camel); font-style:normal; font-size:.7rem; }
+.marquesina-pista i{ color:var(--camel); font-style:normal; font-size:.75rem; }
 @keyframes marq{ to{ transform:translateX(-50%); } }
 
 /* ───────────────────── Comparador antes / después ──────────────────── */
@@ -648,7 +649,7 @@ h2.ban-titulo{
   /* 1.4rem, a juego con el 1.1 de los lados. Estaban a 3.4 para dejar sitio a
      la nota que iba debajo; sin ella, ese hueco no lo justificaba nada. */
   position:absolute; bottom:1.4rem; z-index:5;
-  font-size:.62rem; letter-spacing:.18em; text-transform:uppercase;
+  font-size:.75rem; letter-spacing:.18em; text-transform:uppercase;
   padding:.28rem .7rem; border-radius:999px;
   background:rgba(29,22,14,.6); color:var(--crema-texto); border:1px solid var(--linea-o);
 }
@@ -711,7 +712,7 @@ h2.ban-titulo{
   padding:.62rem 1.25rem; font-size:.86rem; color:var(--tinta-suave); cursor:pointer;
   transition:background .3s var(--ease), color .3s var(--ease), border-color .3s var(--ease), transform .3s var(--ease);
 }
-.fam span{ font-size:.72rem; color:var(--camel-texto); background:rgba(180,146,111,.16); border-radius:999px; min-width:1.5rem; padding:.05rem .45rem; text-align:center; }
+.fam span{ font-size:.75rem; color:var(--camel-texto); background:rgba(180,146,111,.16); border-radius:999px; min-width:1.5rem; padding:.05rem .45rem; text-align:center; }
 .fam:hover{ border-color:var(--camel); color:var(--tinta); transform:translateY(-2px); }
 .fam[aria-selected="true"]{ background:var(--cafe); color:var(--crema-texto); border-color:var(--cafe); }
 .fam[aria-selected="true"] span{ background:rgba(244,238,228,.16); color:var(--camel-claro); }
@@ -725,11 +726,11 @@ h2.ban-titulo{
 .grupo-titulo{ font-size:clamp(1.5rem,1.2rem + 1.2vw,2.1rem); letter-spacing:-.025em; margin-bottom:.7rem; }
 
 .ciencia{ margin:2rem 0; }
-.ciencia-et{ font-size:.72rem; letter-spacing:.2em; text-transform:uppercase; color:var(--camel-texto); margin-bottom:1rem; }
+.ciencia-et{ font-size:.75rem; letter-spacing:.2em; text-transform:uppercase; color:var(--camel-texto); margin-bottom:1rem; }
 .ciencia-par{ display:grid; grid-template-columns:repeat(2,1fr); gap:1rem; }
 .ciencia-col{ background:var(--arena); border:1px solid var(--linea-2); border-radius:var(--r); padding:1.5rem 1.4rem; }
 .ciencia-si{ background:var(--cafe); color:var(--crema-texto); border-color:transparent; }
-.ciencia-cab{ font-size:.7rem; letter-spacing:.16em; text-transform:uppercase; color:var(--camel-texto); margin-bottom:.9rem; }
+.ciencia-cab{ font-size:.75rem; letter-spacing:.16em; text-transform:uppercase; color:var(--camel-texto); margin-bottom:.9rem; }
 .ciencia-si .ciencia-cab{ color:var(--camel-claro); }
 .ciencia-col ul{ display:grid; gap:.7rem; }
 .ciencia-col li{ font-size:.93rem; line-height:1.55; padding-left:1.1rem; position:relative; color:var(--tinta-suave); }
@@ -738,14 +739,14 @@ h2.ban-titulo{
 
 .sellos{ display:flex; flex-wrap:wrap; gap:.5rem; margin:1.8rem 0; }
 .sellos-centro{ justify-content:center; margin-top:clamp(2.5rem,5vw,3.5rem); }
-.sellos li{ padding:.42rem 1rem; font-size:.72rem; letter-spacing:.1em; text-transform:uppercase; color:var(--tinta-suave); border:1px solid var(--linea); border-radius:999px; }
+.sellos li{ padding:.42rem 1rem; font-size:.75rem; letter-spacing:.1em; text-transform:uppercase; color:var(--tinta-suave); border:1px solid var(--linea); border-radius:999px; }
 
 .avisos-par{ display:grid; grid-template-columns:repeat(2,1fr); gap:1.2rem; margin:1.8rem 0 2.4rem; }
 .aviso-nota{ padding-left:1.1rem; border-left:2px solid var(--camel); font-size:.92rem; color:var(--tinta-suave); line-height:1.65; }
 .aviso-medico{
   background:rgba(180,146,111,.1); border:1px solid rgba(180,146,111,.35);
   border-radius:var(--r); padding:1.3rem 1.5rem; margin:2rem 0;
-  font-size:.96rem; color:var(--tinta); max-width:58rem;
+  font-size:.96rem; color:var(--tinta); max-width:46rem;
 }
 
 .ideas-par{ display:grid; grid-template-columns:repeat(2,1fr); gap:1.2rem; margin:0 0 2.4rem; }
@@ -891,7 +892,7 @@ h2.ban-titulo{
 .c-card .btn:first-of-type{ margin-top:auto; }
 .c-card .btn{ justify-content:center; }
 .c-card:hover{ transform:translateY(-4px); box-shadow:var(--sombra-alta); }
-.c-et{ font-size:.7rem; letter-spacing:.18em; text-transform:uppercase; color:var(--camel-claro); margin-bottom:.55rem; }
+.c-et{ font-size:.75rem; letter-spacing:.18em; text-transform:uppercase; color:var(--camel-claro); margin-bottom:.55rem; }
 /* 0,72 dejaba el letrerito en 3,86:1 sobre el camel, por debajo del
    mínimo para texto pequeño; con 0,85 sube a 4,92:1 y sigue viéndose
    más apagado que el título. Lo mismo con el alfa del párrafo. */
@@ -926,7 +927,7 @@ h2.ban-titulo{
   transition:transform .5s var(--ease), box-shadow .5s var(--ease), border-color .3s;
 }
 .bifurca-c:hover{ transform:translateY(-4px); box-shadow:var(--sombra-alta); border-color:var(--camel); }
-.bifurca-et{ font-size:.74rem; letter-spacing:.22em; text-transform:uppercase; color:var(--camel-texto); }
+.bifurca-et{ font-size:.75rem; letter-spacing:.22em; text-transform:uppercase; color:var(--camel-texto); }
 .bifurca-t{ font-family:var(--f-disp); font-size:clamp(2rem,1.4rem + 2vw,3.1rem);
   line-height:1.05; letter-spacing:-.025em; margin-top:.2rem; }
 .bifurca-x{ font-size:clamp(1rem,.95rem + .25vw,1.14rem);
@@ -935,7 +936,7 @@ h2.ban-titulo{
 /* El número se descuelga al pie de la tarjeta: con align-content:start se
    quedaba pegado al texto y la tarjeta alta parecía vacía por abajo. */
 .bifurca-n{ align-self:end; margin-top:clamp(1.2rem,2.4vw,2rem);
-  font-size:.74rem; letter-spacing:.18em;
+  font-size:.75rem; letter-spacing:.18em;
   text-transform:uppercase; color:var(--tinta-suave); }
 
 /* ───────────────────── Quiénes somos · los tres pilares ───────────────── */
@@ -1000,7 +1001,7 @@ h2.ban-titulo{
 .pie-redes a::after{ content:" ↗"; font-size:.78em; opacity:.6; }
 .pie-legal{ padding-top:1.75rem; display:grid; gap:.7rem; font-size:.78rem; line-height:1.6; }
 .pie-legal strong{ color:var(--camel-claro); }
-.pie-mini{ display:flex; flex-wrap:wrap; gap:.6rem; align-items:center; margin-top:.4rem; font-size:.74rem; opacity:.8; }
+.pie-mini{ display:flex; flex-wrap:wrap; gap:.6rem; align-items:center; margin-top:.4rem; font-size:.75rem; opacity:.8; }
 .pie-credito a{ color:var(--camel-claro); text-decoration:none; border-bottom:1px solid var(--linea-o); }
 .pie-credito a:hover{ border-bottom-color:var(--camel-claro); }
 
@@ -1036,7 +1037,7 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
 .capa.esta-abierta{ opacity:1; }
 
 .capa-cab{ flex:none; display:flex; align-items:center; gap:1.25rem; padding:.85rem clamp(1rem,3vw,2rem); border-bottom:1px solid var(--linea-2); }
-.capa-marca{ font-size:.72rem; letter-spacing:.18em; text-transform:uppercase; color:var(--camel-texto); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.capa-marca{ font-size:.75rem; letter-spacing:.18em; text-transform:uppercase; color:var(--camel-texto); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .capa-guia{ display:flex; align-items:center; gap:.3rem; margin-inline:auto; font-size:.78rem; color:var(--tinta-suave); }
 .capa-guia li{ display:flex; align-items:center; gap:.45rem; padding:.28rem .75rem; border-radius:999px; border:1px solid transparent; white-space:nowrap; transition:color .3s var(--ease), background .3s var(--ease), border-color .3s var(--ease); }
 .capa-guia li span{ width:19px; height:19px; flex:none; border-radius:50%; display:grid; place-items:center; font-size:.66rem; background:rgba(36,28,20,.09); color:var(--tinta-suave); }
@@ -1060,7 +1061,7 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
 .detalle{ display:grid; grid-template-columns:.42fr .58fr; gap:clamp(1.8rem,4vw,3.2rem); align-items:start; }
 .detalle-fig{ aspect-ratio:4/5; position:sticky; top:0; }
 .detalle-t{ font-family:var(--f-disp); font-size:clamp(2rem,1.4rem + 2.4vw,3.2rem); line-height:1.03; letter-spacing:-.03em; margin-bottom:.5rem; }
-.detalle-sub{ font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--camel-texto); margin-bottom:1.5rem; }
+.detalle-sub{ font-size:.75rem; letter-spacing:.16em; text-transform:uppercase; color:var(--camel-texto); margin-bottom:1.5rem; }
 /* Términos donde la caja significa algo ("pH") dentro de un rótulo que va en
    mayúsculas. El texto se publica como lo escribe la clienta; esto solo evita
    que la hoja de estilo lo convierta en otra cosa al pintarlo. */
@@ -1088,13 +1089,13 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
    protocolos: ni filete arriba ni fondo propio, para que no parezca otra
    sección. Lo que la separa es el aire y el antetítulo en camel. */
 .prot-divisor{ padding:clamp(2rem,4vw,3rem) 0 clamp(1rem,2vw,1.4rem); }
-.prot-divisor-t{ font-size:.74rem; letter-spacing:.22em; text-transform:uppercase;
+.prot-divisor-t{ font-size:.75rem; letter-spacing:.22em; text-transform:uppercase;
   color:var(--camel-texto); margin-bottom:.5rem; }
 .prot-divisor-n{ font-family:var(--f-disp); font-size:clamp(1.2rem,1.05rem + .6vw,1.5rem);
   line-height:1.25; margin-bottom:.7rem; }
-.prot-divisor-x{ max-width:52rem; font-size:.95rem; line-height:1.65; color:var(--tinta-suave); }
+.prot-divisor-x{ max-width:44rem; font-size:.95rem; line-height:1.65; color:var(--tinta-suave); }
 
-.detalle-nota{ margin-top:.9rem; font-size:.82rem; line-height:1.55; color:var(--tinta-suave); }
+.detalle-nota{ max-width:38rem; margin-top:.9rem; font-size:.82rem; line-height:1.55; color:var(--tinta-suave); }
 /* Aire por los dos lados, no solo por arriba: sin el de abajo las
    pastillas quedaban pegadas al bloque siguiente y se leían como su
    encabezado. 1,4rem es la separación que usan entre sí los demás
@@ -1102,7 +1103,7 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
 .detalle-sellos{ display:flex; flex-wrap:wrap; gap:.5rem; list-style:none; margin:1.4rem 0; padding:0; }
 .detalle-sellos li{
   display:inline-flex; align-items:center; gap:.4rem;
-  font-size:.74rem; letter-spacing:.06em; line-height:1.3;
+  font-size:.75rem; letter-spacing:.06em; line-height:1.3;
   color:var(--camel-texto); background:rgba(180,146,111,.12);
   border:1px solid rgba(180,146,111,.4); border-radius:999px;
   padding:.4rem .8rem;
@@ -1127,7 +1128,7 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
   rotate:45deg;
 }
 .detalle-datos{ display:grid; gap:1rem; padding:1.4rem 0; border-block:1px solid var(--linea-2); margin-bottom:1.4rem; }
-.detalle-datos dt{ font-size:.66rem; letter-spacing:.16em; text-transform:uppercase; color:var(--camel-texto); margin-bottom:.2rem; }
+.detalle-datos dt{ font-size:.75rem; letter-spacing:.16em; text-transform:uppercase; color:var(--camel-texto); margin-bottom:.2rem; }
 .detalle-datos dd{ margin:0; font-size:.94rem; color:var(--tinta-suave); }
 .detalle-lista{ display:grid; gap:.55rem; margin-bottom:1.4rem; }
 .detalle-lista li{ font-size:.92rem; color:var(--tinta-suave); display:flex; gap:.7rem; }
@@ -1157,14 +1158,14 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
 .res-cab{ display:flex; align-items:flex-start; gap:.9rem; cursor:pointer; }
 .res-cab input{ margin-top:.35em; width:18px; height:18px; flex:none; accent-color:var(--camel); }
 .res-nombre{ display:block; font-family:var(--f-disp); font-size:1.24rem; letter-spacing:-.02em; }
-.res-sub{ display:block; font-size:.68rem; letter-spacing:.12em; text-transform:uppercase; color:var(--tinta-suave); margin-top:.3rem; }
+.res-sub{ display:block; font-size:.75rem; letter-spacing:.12em; text-transform:uppercase; color:var(--tinta-suave); margin-top:.3rem; }
 .res-que{ font-size:.92rem; color:var(--tinta-suave); }
 .res-porque{ font-size:.92rem; padding-left:1rem; border-left:2px solid var(--camel); }
 .bloque-res{ margin-top:2.5rem; }
-.bloque-res > h3{ font-size:.72rem; letter-spacing:.18em; text-transform:uppercase; color:var(--tinta-suave); padding-bottom:.8rem; border-bottom:1px solid var(--linea-2); margin-bottom:1.2rem; }
+.bloque-res > h3{ font-size:.75rem; letter-spacing:.18em; text-transform:uppercase; color:var(--tinta-suave); padding-bottom:.8rem; border-bottom:1px solid var(--linea-2); margin-bottom:1.2rem; }
 .nota-regla{ margin-top:.8rem; font-size:.9rem; padding-left:1rem; border-left:2px solid var(--camel); color:var(--tinta-suave); }
 .tambien{ margin-top:1.2rem; font-size:.88rem; color:var(--tinta-suave); }
-.descartes summary{ cursor:pointer; list-style:none; font-size:.72rem; letter-spacing:.18em; text-transform:uppercase; padding:1rem 0; border-block:1px solid var(--linea-2); position:relative; }
+.descartes summary{ cursor:pointer; list-style:none; font-size:.75rem; letter-spacing:.18em; text-transform:uppercase; padding:1rem 0; border-block:1px solid var(--linea-2); position:relative; }
 .descartes summary::-webkit-details-marker{ display:none; }
 .descartes summary::after{ content:"+"; position:absolute; right:.2rem; top:50%; transform:translateY(-50%); color:var(--camel-texto); font-size:1.1rem; }
 .descartes[open] summary::after{ content:"−"; }
@@ -1176,7 +1177,7 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
 .sin-res{ background:var(--cafe); color:var(--crema-texto); border-radius:20px; padding:clamp(1.8rem,4vw,2.6rem); margin-top:1.5rem; position:relative; overflow:hidden; }
 .sin-res-t{ font-family:var(--f-disp); font-size:clamp(1.5rem,1.2rem + 1.4vw,2.2rem); letter-spacing:-.025em; margin-bottom:.9rem; }
 .sin-res p{ color:var(--crema-suave); }
-.sin-res-et{ font-size:.7rem; letter-spacing:.2em; text-transform:uppercase; color:var(--camel-claro); margin-bottom:.8rem; }
+.sin-res-et{ font-size:.75rem; letter-spacing:.2em; text-transform:uppercase; color:var(--camel-claro); margin-bottom:.8rem; }
 
 /* En contacto, la pareja de botones va una encima de otra dentro de la tarjeta. */
 .c-card-wa .btn + .btn{ margin-top:.6rem; }
@@ -1250,7 +1251,7 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
 .cat-bloque + .cat-bloque{ margin-top:clamp(2.2rem,4vw,3.25rem); }
 .cat-bloque-t{
   display:flex; align-items:baseline; gap:.6rem;
-  font-size:.7rem; letter-spacing:.2em; text-transform:uppercase; color:var(--camel-texto);
+  font-size:.75rem; letter-spacing:.2em; text-transform:uppercase; color:var(--camel-texto);
   padding-bottom:.7rem; border-bottom:1px solid var(--camel); margin-bottom:1.2rem;
 }
 .cat-bloque-t span{ margin-left:auto; color:var(--tinta-suave); letter-spacing:.1em; }
@@ -1273,7 +1274,7 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
 .tarjeta-top{ display:flex; align-items:baseline; justify-content:space-between; gap:.9rem; margin-bottom:.65rem; }
 .tarjeta-nombre{ font-family:var(--f-disp); font-size:1.2rem; letter-spacing:-.018em; line-height:1.2; }
 .tarjeta-meta{ font-size:.76rem; color:var(--camel-texto); white-space:nowrap; }
-.tarjeta-sub{ font-size:.68rem; letter-spacing:.11em; text-transform:uppercase; color:var(--tinta-suave); margin-bottom:.7rem; }
+.tarjeta-sub{ font-size:.75rem; letter-spacing:.11em; text-transform:uppercase; color:var(--tinta-suave); margin-bottom:.7rem; }
 .tarjeta-txt{ font-size:.92rem; color:var(--tinta-suave); line-height:1.6; margin-bottom:.8rem; }
 .tarjeta-para{ font-size:.85rem; color:var(--tinta-suave); line-height:1.55; margin-bottom:1rem; }
 .tarjeta-para-et{ color:var(--camel-texto); font-weight:600; }
@@ -1293,7 +1294,7 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
 /* El contexto del grupo dentro de la capa: plegado, no estorba al detalle. */
 .detalle-ctx{ grid-column:1 / -1; margin-top:clamp(2rem,4vw,3rem);
   border-top:1px solid var(--linea); padding-top:1.3rem; }
-.detalle-ctx summary{ cursor:pointer; font-size:.72rem; letter-spacing:.18em;
+.detalle-ctx summary{ cursor:pointer; font-size:.75rem; letter-spacing:.18em;
   text-transform:uppercase; color:var(--camel-texto); }
 .detalle-ctx summary:hover{ color:var(--camel-hover); }
 .detalle-ctx-in{ margin-top:1.8rem; }
@@ -1305,7 +1306,7 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
 /* El contexto del grupo dentro de la capa: plegado, no estorba al detalle. */
 .detalle-ctx{ grid-column:1 / -1; margin-top:clamp(2rem,4vw,3rem);
   border-top:1px solid var(--linea); padding-top:1.3rem; }
-.detalle-ctx summary{ cursor:pointer; font-size:.72rem; letter-spacing:.18em;
+.detalle-ctx summary{ cursor:pointer; font-size:.75rem; letter-spacing:.18em;
   text-transform:uppercase; color:var(--camel-texto); }
 .detalle-ctx summary:hover{ color:var(--camel-hover); }
 .detalle-ctx-in{ margin-top:1.8rem; }
@@ -1391,7 +1392,7 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
   .piso{ grid-template-columns:1fr; }
   .piso:nth-child(even) .piso-fig{ order:0; }
   .detalle{ grid-template-columns:1fr; }
-  .detalle-fig{ position:static; width:min(360px,100%); max-width:none; margin-inline:auto; }
+  .detalle-fig{ position:relative; top:auto; width:min(360px,100%); max-width:none; margin-inline:auto; }
   .pie-top{ grid-template-columns:1fr 1fr; }
   .pie-marca{ grid-column:1 / -1; }
 }
@@ -1442,7 +1443,7 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
 
   /* En celular los dos grupos van a dos columnas: una sola columna con los
      quince nombres estiraría la sección muchísimo. */
-  .fam{ padding:.5rem .8rem; font-size:.74rem; }
+  .fam{ padding:.5rem .8rem; font-size:.75rem; }
   /* Ya no hace falta el carrusel a dedo: la tira se desliza sola. */
   .apto-fila{ gap:1.9rem; }
   .apto-item{ gap:.6rem; --ic-caja:50px; }
@@ -1477,9 +1478,23 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
   .capa-guia{ display:none; }
   .pie-top{ grid-template-columns:1fr; gap:1.75rem; }
   .wa-flotante{ width:50px; height:50px; right:.9rem; bottom:.9rem; }
+  /* Hueco para el flotante: sin él, tapa la última línea del pie. */
+  .pie{ padding-bottom:calc(50px + .9rem + 1.5rem + env(safe-area-inset-bottom, 0px)); }
 }
 
 @media (min-width:1600px){ :root{ --wrap:1320px; } }
+/* Pantallas de 27" (2560 de ancho): con letra de 16px y página de 1320px el
+   sitio quedaba como una franja angosta en el centro, con letra pequeña y
+   márgenes enormes. Desde 2000px se escala todo lo que va en rem (letra,
+   aires, tarjetas) y la página se ensancha en proporción. */
+@media (min-width:2000px){
+  html{ font-size:118.75%; }
+  :root{ --wrap:1600px; }
+  h1.ban-titulo{ font-size:clamp(56px,6vw,156px); }
+  .logo img{ height:36px; }
+  .comparadores{ max-width:1080px; }
+  .pasos{ max-width:1200px; }
+}
 
 /* ════════════ Movimiento reducido ════════════
    Se apagan los bucles y los desplazamientos largos. Los micro-efectos
@@ -1531,7 +1546,7 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
   background:url("assets/img/marca/isotipo.webp") center / min(38%,170px) no-repeat;
   opacity:.5;
 }
-.fam-bloque-et{ font-size:.72rem; letter-spacing:.2em; text-transform:uppercase; color:var(--camel-texto); margin-bottom:.7rem; }
+.fam-bloque-et{ font-size:.75rem; letter-spacing:.2em; text-transform:uppercase; color:var(--camel-texto); margin-bottom:.7rem; }
 .fam-bloque-t{ font-family:var(--f-disp); font-size:clamp(2.2rem,1.6rem + 2.6vw,3.6rem); line-height:1.02; letter-spacing:-.03em; margin-bottom:1rem; }
 .fam-bloque-txt .parrafo{ margin-bottom:1.2rem; max-width:44ch; }
 .fam-bloque-n{ font-size:.78rem; letter-spacing:.16em; text-transform:uppercase; color:var(--tinta-suave); margin-bottom:1.6rem; }
@@ -1613,10 +1628,10 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
 .prot-grupos{ display:grid; gap:clamp(2rem,4vw,3rem); margin-top:clamp(1.6rem,3vw,2.4rem); }
 .prot-grupo-t{
   display:flex; align-items:baseline; gap:.8rem;
-  font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--camel-texto);
+  font-size:.75rem; letter-spacing:.16em; text-transform:uppercase; color:var(--camel-texto);
   padding-bottom:.8rem; border-bottom:1px solid var(--linea);
 }
-.prot-grupo-t span{ font-size:.66rem; color:var(--tinta-suave); }
+.prot-grupo-t span{ font-size:.75rem; color:var(--tinta-suave); }
 .prot-lista{ display:grid; }
 /* Cada protocolo es una fila-enlace: nombre, bajada y llamada, con el mismo
    gesto en toda la lista para que se lea de un golpe. */
@@ -1640,12 +1655,19 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
 
 .prot-nombre{ font-family:var(--f-disp); font-size:clamp(1.15rem,1rem + .5vw,1.5rem); letter-spacing:-.02em; }
 .prot-sub{ font-size:.92rem; line-height:1.5; color:var(--tinta-suave); }
-.prot-mas{ font-size:.68rem; letter-spacing:.16em; text-transform:uppercase; color:var(--camel-texto); white-space:nowrap; }
+.prot-mas{ font-size:.75rem; letter-spacing:.16em; text-transform:uppercase; color:var(--camel-texto); white-space:nowrap; }
 .prot-mas::after{ content:" →"; }
+/* Las filas de los sistemas de alineación no llevan a ninguna ficha: misma
+   retícula, sin el gesto de enlace. La tercera columna es su nota (Balance
+   lleva la de embarazo y menores), no una llamada. scroll-margin para que el
+   enlace #balance no quede debajo del menú fijo. */
+.prot-fila-fija{ grid-template-columns:minmax(0,.34fr) minmax(0,1fr) minmax(0,.45fr); scroll-margin-top:calc(var(--nav-real, 84px) + 1rem); }
+.prot-fila-fija:hover{ background:none; padding-inline:.4rem; }
+.prot-nota{ font-size:.78rem; line-height:1.45; color:var(--camel-texto); max-width:26ch; }
 
 /* ── Ficha de protocolo ──────────────────────────────────────────────────── */
 .protocolo{ padding-block:24px 72px; }
-.migas{ display:flex; flex-wrap:wrap; gap:.55rem; align-items:center; font-size:.72rem; letter-spacing:.1em; text-transform:uppercase; margin-bottom:28px; color:var(--tinta-suave); }
+.migas{ display:flex; flex-wrap:wrap; gap:.55rem; align-items:center; font-size:.75rem; letter-spacing:.1em; text-transform:uppercase; margin-bottom:28px; color:var(--tinta-suave); }
 .migas a{ color:var(--camel-texto); text-decoration:none; border-bottom:1px solid transparent; }
 .migas a:hover{ border-bottom-color:currentColor; }
 .migas [aria-current]{ color:var(--tinta); }
@@ -1666,7 +1688,7 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
 /* ── Buscador · el resultado lleva a su ficha ────────────────────────────── */
 .res-ficha{
   display:inline-block; margin-top:.9rem;
-  font-size:.7rem; letter-spacing:.16em; text-transform:uppercase;
+  font-size:.75rem; letter-spacing:.16em; text-transform:uppercase;
   color:var(--camel-texto); text-decoration:none;
   border-bottom:1px solid var(--linea); padding-bottom:.2rem;
 }
@@ -1691,7 +1713,9 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
   .fam-bloque:nth-child(even) .fam-bloque-fig{ order:0; }
   .prot-fila{ grid-template-columns:minmax(0,1fr); gap:.35rem; }
   .prot-mas{ margin-top:.3rem; }
-  .detalle-pag .detalle-fig{ position:static; }
+  .prot-fila-fija{ grid-template-columns:minmax(0,1fr); }
+  .prot-nota{ max-width:none; }
+  .detalle-pag .detalle-fig{ position:relative; top:auto; }
 }
 
 
@@ -1751,7 +1775,7 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
 .nav-eje{ display:grid; gap:.1rem; align-content:start; }
 .nav-eje-t{
   display:block; text-decoration:none; transition:color .2s;
-  font-size:.68rem; letter-spacing:.2em; text-transform:uppercase;
+  font-size:.75rem; letter-spacing:.2em; text-transform:uppercase;
   color:var(--camel-texto); padding:0 .6rem .5rem; margin-bottom:.3rem;
   border-bottom:1px solid var(--linea-2);
 }
@@ -1764,7 +1788,7 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
    pelea de especificidad se gana a propósito. */
 .menu nav a.menu-eje{
   display:block; text-decoration:none; color:var(--camel-texto);
-  font-family:var(--f-body); font-size:.72rem; letter-spacing:.2em;
+  font-family:var(--f-body); font-size:.75rem; letter-spacing:.2em;
   text-transform:uppercase; padding-block:0;
   margin:1.5rem 0 .7rem; padding-top:1.1rem; border-top:1px solid var(--linea-2);
 }
@@ -1775,7 +1799,7 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
 .nav-eje-t span::before{ content:" · "; }
 .nav-desp-pie{ padding:.2rem 1rem 1rem; }
 .nav-cat-n{ display:block; }
-.nav-cat-b{ display:block; font-family:var(--f-body); font-size:.68rem;
+.nav-cat-b{ display:block; font-family:var(--f-body); font-size:.75rem;
   letter-spacing:.08em; color:var(--camel-texto); margin-top:.1rem; }
 /* Las cuatro Experiencias van sueltas: una sola línea, sin término debajo. */
 .nav-cat-uno .nav-cat-n{ font-weight:400; }
@@ -1796,7 +1820,7 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
   justify-self:start;
   margin:1.1rem .7rem .35rem; padding:0 0 .2rem;
   border-top:0; border-bottom:1px solid var(--linea);
-  font-size:.72rem; letter-spacing:.16em; text-transform:uppercase;
+  font-size:.75rem; letter-spacing:.16em; text-transform:uppercase;
   color:var(--camel-texto); text-decoration:none;
 }
 /* Sobre la portada el menú va en claro y hay una regla que tiñe de tinta-suave
@@ -1836,7 +1860,7 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
    <details> nativo: no necesita JS y funciona aunque el JS falle. */
 /* En celular los dos ejes se apilan, cada uno con su cabecera. */
 .menu-eje{
-  font-size:.7rem; letter-spacing:.2em; text-transform:uppercase;
+  font-size:.75rem; letter-spacing:.2em; text-transform:uppercase;
   color:var(--camel-texto); margin:1.1rem 0 .4rem;
 }
 .menu-eje:first-of-type{ margin-top:.2rem; }
@@ -1848,7 +1872,7 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
   display:block; padding:.5rem 0; text-decoration:none; color:var(--tinta);
   font-family:var(--f-disp); font-size:clamp(1.12rem,4.4vw,1.34rem); line-height:1.2;
 }
-.menu-et{ font-size:.7rem; letter-spacing:.2em; text-transform:uppercase; color:var(--camel-texto); margin-bottom:.2rem; }
+.menu-et{ font-size:.75rem; letter-spacing:.2em; text-transform:uppercase; color:var(--camel-texto); margin-bottom:.2rem; }
 /* Nivel 1: los seis apartados. "Protocolos" es el único que abre, y por eso
    es el único de los seis con flecha. */
 .menu-princ > summary{
@@ -1886,7 +1910,7 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
   transform:rotate(45deg); transition:transform .25s var(--ease);
 }
 .menu-cat[open] summary::after{ transform:rotate(-135deg); top:.85rem; }
-.menu-cat summary span{ display:block; margin-top:.22rem; font-family:var(--f-body); font-size:.72rem; letter-spacing:.1em; color:var(--camel-texto); }
+.menu-cat summary span{ display:block; margin-top:.22rem; font-family:var(--f-body); font-size:.75rem; letter-spacing:.1em; color:var(--camel-texto); }
 .menu-cat ul{ display:grid; gap:.1rem; padding:0 0 .8rem .2rem; }
 /* Dentro del acordeón los enlaces son lista, no titulares del menú.
    Van calificados con `.menu nav` a propósito: la regla general de las
@@ -1899,7 +1923,7 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
   font-variation-settings:normal;
 }
 .menu nav .menu-cat-todo{
-  display:block; font-size:.7rem; letter-spacing:.16em; text-transform:uppercase;
+  display:block; font-size:.75rem; letter-spacing:.16em; text-transform:uppercase;
   color:var(--camel-texto); padding-block:.5rem;
 }
 .menu nav .menu-cat-todos{ margin-top:1.1rem; padding-top:1rem; border-top:1px solid var(--linea-2); }
@@ -1912,12 +1936,12 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
    grupo queda por debajo del menú y no detrás. */
 .serv-grupo{ margin-top:clamp(2.6rem,5vw,4rem); scroll-margin-top:calc(var(--nav-real, var(--nav-h)) + 16px); }
 .serv-grupo-cab{ max-width:44rem; margin-bottom:clamp(1rem,2vw,1.4rem); }
-.serv-grupo-et{ font-size:.7rem; letter-spacing:.2em; text-transform:uppercase; color:var(--camel-texto); margin-bottom:.5rem; }
+.serv-grupo-et{ font-size:.75rem; letter-spacing:.2em; text-transform:uppercase; color:var(--camel-texto); margin-bottom:.5rem; }
 .serv-grupo-t{
   display:flex; align-items:baseline; gap:.8rem; flex-wrap:wrap;
   font-size:clamp(1.6rem,1.3rem + 1.4vw,2.4rem); letter-spacing:-.028em; margin-bottom:.7rem;
 }
-.serv-grupo-t span{ font-family:var(--f-body); font-size:.7rem; letter-spacing:.16em; text-transform:uppercase; color:var(--camel-texto); }
+.serv-grupo-t span{ font-family:var(--f-body); font-size:.75rem; letter-spacing:.16em; text-transform:uppercase; color:var(--camel-texto); }
 .serv-grupo-cab .parrafo{ color:var(--tinta-suave); }
 /* El grupo de fuera del par se separa con una línea: no es uno de los dos
    abordajes y tiene que leerse como otra cosa. */
@@ -1934,17 +1958,17 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
 .serv-fila:hover{ background:var(--arena); padding-inline:1rem .4rem; }
 .serv-n{ font-family:var(--f-disp); font-size:1rem; color:var(--camel-texto); }
 .serv-t{ display:flex; align-items:baseline; gap:.6rem; font-family:var(--f-disp); font-size:clamp(1.35rem,1.1rem + .9vw,1.9rem); letter-spacing:-.025em; margin-bottom:.35rem; }
-.serv-t em{ font-style:normal; font-family:var(--f-body); font-size:.66rem; letter-spacing:.14em; color:var(--camel-texto); }
+.serv-t em{ font-style:normal; font-family:var(--f-body); font-size:.75rem; letter-spacing:.14em; color:var(--camel-texto); }
 .serv-x{ display:block; font-size:.86rem; line-height:1.5; color:var(--tinta-suave); }
-.serv-mas{ font-size:.68rem; letter-spacing:.16em; text-transform:uppercase; color:var(--camel-texto); white-space:nowrap; }
+.serv-mas{ font-size:.75rem; letter-spacing:.16em; text-transform:uppercase; color:var(--camel-texto); white-space:nowrap; }
 .serv-mas::after{ content:" →"; }
 /* Las migas sobre fondo oscuro, en la cabecera de categoría. */
 .migas-o{ color:var(--crema-suave); }
 .migas-o a{ color:var(--camel-claro); }
 .migas-o [aria-current]{ color:var(--crema-texto); }
-.detalle-marca{ font-size:.66rem; letter-spacing:.2em; text-transform:uppercase; color:var(--camel-texto); margin-bottom:1.2rem; }
+.detalle-marca{ font-size:.75rem; letter-spacing:.2em; text-transform:uppercase; color:var(--camel-texto); margin-bottom:1.2rem; }
 .familias-todos{ text-align:center; margin-top:clamp(2rem,4vw,3rem); }
-.familias-todos a{ font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--camel-texto); text-decoration:none; border-bottom:1px solid var(--linea); padding-bottom:.2rem; }
+.familias-todos a{ font-size:.75rem; letter-spacing:.16em; text-transform:uppercase; color:var(--camel-texto); text-decoration:none; border-bottom:1px solid var(--linea); padding-bottom:.2rem; }
 .familias-todos a:hover{ border-bottom-color:var(--camel); }
 
 @media (max-width: 1080px){
@@ -2037,7 +2061,7 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
 .post-fila:hover{ background:var(--arena); padding-inline:1rem .4rem; }
 .post-fila-t{ font-family:var(--f-disp); font-size:clamp(1.2rem,1rem + .7vw,1.6rem); letter-spacing:-.025em; }
 .post-fila-x{ grid-column:1; font-size:.92rem; line-height:1.5; color:var(--tinta-suave); }
-.post-fila-mas{ grid-row:1; grid-column:2; font-size:.68rem; letter-spacing:.16em; text-transform:uppercase; color:var(--camel-texto); white-space:nowrap; }
+.post-fila-mas{ grid-row:1; grid-column:2; font-size:.75rem; letter-spacing:.16em; text-transform:uppercase; color:var(--camel-texto); white-space:nowrap; }
 .post-fila-mas::after{ content:" →"; }
 
 /* ── Una entrada ─────────────────────────────────────────────────────────
@@ -2093,7 +2117,7 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
 .post-tarjeta .post-fila-t{ font-family:var(--f-disp); font-size:clamp(1.25rem,1.05rem + .8vw,1.7rem); line-height:1.15; letter-spacing:-.025em; }
 .post-tarjeta:hover .post-fila-t{ color:var(--camel-texto); }
 .post-tarjeta .post-fila-x{ font-size:.94rem; line-height:1.55; color:var(--tinta-suave); }
-.post-tarjeta .post-fila-mas{ margin-top:.3rem; font-size:.68rem; letter-spacing:.16em; text-transform:uppercase; color:var(--camel-texto); }
+.post-tarjeta .post-fila-mas{ margin-top:.3rem; font-size:.75rem; letter-spacing:.16em; text-transform:uppercase; color:var(--camel-texto); }
 .post-tarjeta .post-fila-mas::after{ content:" →"; }
 
 @media (max-width: 760px){
@@ -2137,7 +2161,7 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
   padding-right:1rem; border-right:1px solid var(--linea-2);
 }
 .post-indice-t{
-  font-size:.66rem; letter-spacing:.2em; text-transform:uppercase;
+  font-size:.75rem; letter-spacing:.2em; text-transform:uppercase;
   color:var(--camel-texto); margin-bottom:.9rem;
 }
 .post-indice ol{ display:grid; gap:.6rem; counter-reset:idx; }
@@ -2198,6 +2222,9 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
     border:1px solid var(--linea-2); border-radius:14px; background:var(--arena);
   }
   .post-indice ol{ gap:.45rem; }
+  /* El cuerpo baja a la misma columna: si se queda en la 2, el grid crea
+     una columna implícita y el texto se aprieta al lado del índice. */
+  .post-cuerpo{ grid-column:1; }
   .post-destacado{ margin-inline:-1.5rem; }
 }
 @media (max-width: 760px){
@@ -2215,4 +2242,52 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
   .js .ln-i{ transition-duration:.35s; }
   .js [data-escalonado] > *{ transition-duration:.35s; transform:none; }
   .btn:hover,.tarjeta:hover,.c-card:hover,.wa-flotante:hover{ transform:none; }
+}
+
+
+/* ── Revisión de pantallas (dic 2026) ─────────────────────────────────────
+   En 13" y 27" el bloque de cabecera de cada grupo (.grupo-cab) era una
+   columna de 46rem pegada a la izquierda: con textos largos, como el de
+   Alineación Molecular, dejaba media pantalla vacía. Desde 1081px el título
+   va a la izquierda y el texto a la derecha, ocupando todo el ancho.
+   Solo en la página de categoría (.fam-contexto): dentro de la capa del
+   catálogo el ancho es otro y la columna única sigue siendo la buena.
+   row-gap 0 porque el título abarca filas implícitas: con hueco entre filas
+   cada una sumaría su espacio aunque esté vacía. */
+@media (min-width:1081px){
+  .fam-contexto .grupo-cab{
+    display:grid; grid-template-columns:minmax(0,.36fr) minmax(0,.64fr);
+    column-gap:clamp(2.5rem,5vw,5rem); row-gap:0; max-width:none; align-items:start;
+  }
+  .fam-contexto .grupo-cab > *{ grid-column:2; max-width:44rem; }
+  .fam-contexto .grupo-cab > .grupo-titulo,
+  .fam-contexto .grupo-cab > .grupo-cab-izq{ grid-column:1; grid-row:1 / span 8; max-width:none; }
+  .grupo-cab-izq .grupo-titulo{ margin-bottom:1rem; }
+  .fam-contexto .grupo-cab-izq + .parrafo{ margin-top:0; }
+  /* Una nota larga suelta (contraindicaciones) a todo el ancho daba líneas de
+     más de 120 caracteres: en dos columnas se lee mejor y no deja hueco. */
+  .fam-contexto > .aviso-nota{ columns:2 20rem; column-gap:3rem; }
+}
+/* El blog tiene un número impar de entradas: la última quedaba sola en su
+   fila con media rejilla vacía. Si sobra una, ocupa la fila entera, con la
+   foto a un lado y el texto al otro. */
+@media (min-width:761px){
+  .post-tarjeta:last-child:nth-child(odd){
+    grid-column:1 / -1; grid-template-columns:repeat(2,minmax(0,1fr));
+    column-gap:clamp(1.5rem,3vw,2.5rem); align-items:center;
+  }
+}
+/* Avisos o ideas en número impar: el último quedaba solo con media fila
+   vacía. Ocupa la fila entera y reparte su texto en dos columnas alineadas
+   con las de arriba. */
+@media (min-width:901px){
+  .avisos-par > :last-child:nth-child(odd),
+  .ideas-par > :last-child:nth-child(odd){ grid-column:1 / -1; }
+  .avisos-par > .aviso-nota:last-child:nth-child(odd){ columns:2; column-gap:calc(1.2rem + 1.1rem); }
+}
+/* En el teléfono la foto de la ficha (4:5, ancho completo) medía unos 400px
+   y el nombre del protocolo quedaba debajo del primer pantallazo. Más baja,
+   el nombre se ve sin bajar. */
+@media (max-width:760px){
+  .detalle-pag .detalle-fig{ aspect-ratio:5/4; width:100%; }
 }

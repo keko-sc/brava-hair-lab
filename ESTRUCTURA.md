@@ -12,11 +12,31 @@ páginas, pero ya no son la forma de navegar.
 
 | Categoría | Dirección | Grupo del catálogo |
 |---|---|---|
-| Alisados y alineación (6) | `/servicios/alisados/` | `fiber-alineacion` |
-| Tratamientos y reparación (9) | `/servicios/tratamientos/` | `fiber-ritual` |
-| Head Spa (2) | `/servicios/head-spa/` | `scalp-experiencia` |
-| Caída y fortalecimiento (3) | `/servicios/caida/` | `scalp-rootlounge` |
-| Servicios complementarios (4) | `/servicios/complementarios/` | `addon` |
+| Alineación Molecular (3 sistemas sin ficha: Balance, Smooth, Reset) | `/servicios/alisados/` | `fiber-alineacion` |
+| Reposición de Aminoácidos (1, Vita Flow) | `/servicios/reposicion-aminoacidos/` | `fiber-aminoacidos` |
+| BRAVATOX (2 modalidades) | `/servicios/bravatox/` | `fiber-bravatox` |
+| Tratamientos y reparación (8) | `/servicios/tratamientos/` | `fiber-ritual` |
+| Experiencias y cuidado del cuero cabelludo (7) | `/servicios/head-spa/` | `scalp-experiencia` |
+| Caída y fortalecimiento (2) | `/servicios/caida/` | `scalp-rootlounge` |
+| Servicios complementarios (6) | `/servicios/complementarios/` | `addon` |
+
+La categoría de alineación se llama "Alineación Molecular", pero su dirección
+sigue siendo `/servicios/alisados/` para no romper enlaces ya compartidos.
+
+Un protocolo con `"sinFicha": true` (hoy, los tres sistemas de alineación) no tiene página
+propia: sale como fila fija en su categoría, con ancla (`/servicios/alisados/#balance`),
+y el menú y el buscador enlazan a esa fila. Así lo pidió Daniela: la descripción general
+manda y los nombres van al pie, no en pestañas sueltas.
+
+Las cifras de los titulares ("Seis sistemas", "31 protocolos", "siete
+categorías") no se escriben a mano: se ponen marcadores `@@N_x@@` (número) o
+`@@P_x@@` / `@@p_x@@` (en letra) y `calcula_cifras()` los llena desde el
+catálogo. Si queda uno sin llenar, el generador se detiene.
+
+Para añadir una categoría hay que tocarla en tres sitios: `CATEGORIAS`,
+`ORDEN_MENU`, `PORTADA` y `ABORDAJES` en el generador; `CATEGORIA`,
+`PESTANAS`, `GRUPO_FOTO` y `NOMBRE_GRUPO` en `main.js`; y su bloque
+`data-contexto` en la plantilla.
 
 Cada categoría se corresponde **exactamente** con un grupo del catálogo: mismo
 contenido y mismo orden. Cada protocolo vive en
@@ -42,8 +62,8 @@ existen.
 | Archivo | Qué es |
 |---|---|
 | `_plantilla/pagina-unica.html` | La fuente. De aquí salen todos los trozos (hero, método, galería, contacto, pie…). |
-| `assets/docs/02-CATALOGO.json` | Los 24 protocolos, con su `familia`. |
-| `tools/generar_paginas.py` | El generador. Escribe las 33 páginas y el menú. |
+| `assets/docs/02-CATALOGO.json` | Los 29 protocolos, con su `familia`. Fuente: el book definitivo de Daniela (dic 2026). |
+| `tools/generar_paginas.py` | El generador. Escribe las 46 páginas y el menú. |
 | `styles.css`, `main.js` | Compartidos por todas, con rutas absolutas (`/styles.css`). |
 
 ## Rehacer las páginas
@@ -52,7 +72,8 @@ existen.
 python3 tools/generar_paginas.py
 ```
 
-Imprime la lista de direcciones creadas.
+Imprime la lista de direcciones creadas. No borra páginas viejas: si un
+protocolo cambia de categoría, hay que borrar a mano su carpeta anterior.
 
 ## Vista previa
 

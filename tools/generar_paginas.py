@@ -42,44 +42,71 @@ MAPS = "https://www.google.com/maps/search/?api=1&amp;query=Calle%20134A%20%23%2
 #  LAS CINCO CATEGORÍAS
 #  Los servicios se agrupan por lo que busca la clienta, no por las familias
 #  internas de la marca. Cada categoría se corresponde exactamente con un grupo
-#  del catálogo —mismo contenido y mismo orden—, así que los 24 protocolos
+#  del catálogo —mismo contenido y mismo orden—, así que los protocolos
 #  siguen siendo los mismos y no queda ninguno suelto.
 #  BRAVA FIBER y BRAVA SCALP siguen existiendo como concepto de marca dentro de
 #  las páginas (campo "marca"), pero ya no son la forma de navegar.
 # ══════════════════════════════════════════════════════════════════════════
 CATEGORIAS = [
-    dict(slug="alisados", seo_cat="Alisados y alineación", familia="fiber-alineacion", marca="BRAVA FIBER",
-         nombre="Alineación Molecular y Terapias Disciplinantes", corto="Alineación Molecular",
-         buscado="Alisados sin formol", eje="fiber",
-         titular="Alisados y Terapias.<br><em>Sin sacrificar la salud de tu cabello.</em>",
-         bajada="Alineación Molecular y Terapias Disciplinantes sin formol, en "
-                "Colina Campestre, Bogotá. Siete sistemas distintos: cuál te toca "
-                "depende de la condición de tu fibra.",
-         titulo="Alisados sin formol en Bogotá · BRAVA Hair Lab",
-         desc="Los 7 protocolos de alisado y alineación molecular de BRAVA Hair Lab, "
-              "en Bogotá. Alineación real sin sacrificar la fuerza de la fibra.",
+    # La dirección sigue siendo /servicios/alisados/: cambiarla rompería los
+    # enlaces que ya circulan y lo que Google tenga guardado. Lo que cambia es
+    # el nombre que se ve.
+    dict(slug="alisados", seo_cat="Alineación molecular", familia="fiber-alineacion", marca="BRAVA FIBER",
+         nombre="Alineación Molecular", corto="Alineación Molecular",
+         buscado="Alineación sin formol", eje="fiber",
+         titular="Alineación Molecular.<br><em>Sin sacrificar la salud de tu cabello.</em>",
+         bajada="Alineación molecular sin formol, en Colina Campestre, Bogotá. "
+                "@@P_ALIN@@ sistemas distintos: cuál te toca depende de la "
+                "condición de tu fibra.",
+         titulo="Alineación molecular sin formol en Bogotá · BRAVA Hair Lab",
+         desc="Alineación molecular sin formol en BRAVA Hair Lab, Bogotá: @@N_ALIN@@ "
+              "sistemas (Balance, Smooth y Reset) para un liso real sin sacrificar la "
+              "salud de la fibra.",
+         ratio="4:5", unidad="sistemas"),
+    dict(slug="reposicion-aminoacidos", seo_cat="Reposición de aminoácidos", familia="fiber-aminoacidos",
+         marca="BRAVA FIBER",
+         nombre="Reposición de Aminoácidos", corto="Reposición de Aminoácidos",
+         buscado="Frizz sin alisar", eje="fiber",
+         titular="Reposición de aminoácidos.<br><em>Suavidad sin perder tu onda.</em>",
+         bajada="Terapia hidrolipídica y de reposición proteica, en Colina Campestre, "
+                "Bogotá. Devuelve materia a la fibra y suaviza la onda sin alterar su "
+                "estructura interna.",
+         titulo="Reposición de aminoácidos capilar en Bogotá · BRAVA Hair Lab",
+         desc="Vita Flow, la reposición de aminoácidos de BRAVA Hair Lab en Bogotá: "
+              "suavidad y control del frizz sin alisar ni perder el movimiento natural.",
+         ratio="4:5"),
+    dict(slug="bravatox", seo_cat="Botox capilar", familia="fiber-bravatox", marca="BRAVA FIBER",
+         nombre="BRAVATOX", corto="BRAVATOX",
+         buscado="Botox capilar", eje="fiber",
+         titular="BRAVATOX.<br><em>Un auténtico botox capilar.</em>",
+         bajada="Terapia profesional de rejuvenecimiento, relleno estructural y control "
+                "antifrizz, en Colina Campestre, Bogotá. Dos modalidades, según tu tipo "
+                "de cabello.",
+         titulo="Bravatox, botox capilar en Bogotá · BRAVA Hair Lab",
+         desc="Bravatox, el botox capilar de BRAVA Hair Lab en Bogotá: relleno, grosor "
+              "y control del frizz para lisos, ondas, crespos y rizados.",
          ratio="4:5"),
     dict(slug="tratamientos", seo_cat="Tratamientos y reparación", familia="fiber-ritual", marca="BRAVA FIBER",
          nombre="The Ritual Menu", corto="The Ritual Menu",
          buscado="Tratamientos capilares", eje="fiber",
          titular="Tratamientos y reparación.<br><em>De medios a puntas.</em>",
          bajada="Tratamientos de reparación e hidratación de la fibra, en Colina "
-                "Campestre, Bogotá. Diez rituales para devolverle a la hebra lo que "
+                "Campestre, Bogotá. @@P_RIT@@ rituales para devolverle a la hebra lo que "
                 "el desgaste le quitó.",
          titulo="Tratamientos de reparación capilar en Bogotá · BRAVA Hair Lab",
-         desc="Los 10 rituales de tratamiento y reparación capilar de BRAVA Hair Lab, "
+         desc="Los @@N_RIT@@ rituales de tratamiento y reparación capilar de BRAVA Hair Lab, "
               "en Bogotá. Hidratación, nutrición, brillo y fuerza para la fibra.",
          ratio="1:1"),
     dict(slug="head-spa", seo_cat="Spa capilar", familia="scalp-experiencia", marca="BRAVA SCALP",
-         nombre="Experiencias y diagnóstico del cuero cabelludo", corto="Experiencias",
+         nombre="Experiencias y cuidado del cuero cabelludo", corto="Experiencias",
          buscado="Spa capilar", eje="scalp",
          titular="Spa capilar.<br><em>Salud desde la raíz.</em>",
-         bajada="Spa capilar y salud del cuero cabelludo, en Colina Campestre, Bogotá. "
-                "Dos experiencias de noventa minutos en el Piso 2, cosméticas y no "
-                "médicas.",
+         bajada="Spa capilar y cuidado del cuero cabelludo, en Colina Campestre, Bogotá. "
+                "Experiencias, protocolos en cabina y scalp-ons, cosméticos y no "
+                "médicos.",
          titulo="Spa capilar en Bogotá · BRAVA Hair Lab",
-         desc="Las 2 experiencias de spa capilar de BRAVA Hair Lab, en Bogotá. "
-              "Trabajo cosmético sobre el cuero cabelludo y desconexión profunda.",
+         desc="Los @@N_SPA@@ servicios de spa capilar y cuidado del cuero cabelludo de "
+              "BRAVA Hair Lab, en Bogotá: head spa, scalp facial, crioterapia y scalp-ons.",
          ratio="3:2"),
     dict(slug="caida", seo_cat="Caída y fortalecimiento", familia="scalp-rootlounge", marca="BRAVA SCALP",
          nombre="Root Lounge", corto="Root Lounge",
@@ -88,7 +115,7 @@ CATEGORIAS = [
          bajada="La salud, la fuerza y la calidad del cabello nacen en el folículo. "
                 "Bioestimulación cosmética no invasiva para su entorno.",
          titulo="Caída del cabello en Bogotá · BRAVA Hair Lab",
-         desc="Los 4 protocolos de BRAVA Hair Lab para caída y fortalecimiento, en "
+         desc="Los @@N_CAIDA@@ protocolos de BRAVA Hair Lab para caída y fortalecimiento, en "
               "Bogotá. Bioestimulación cosmética del cuero cabelludo, no médica.",
          ratio="4:5"),
     dict(slug="complementarios", seo_cat="Complementarios", familia="addon", marca="",
@@ -98,10 +125,10 @@ CATEGORIAS = [
          bajada="Se suman a cualquier protocolo para ajustar el resultado a tu "
                 "diagnóstico.",
          titulo="Brushing, oiling y corte de puntas en Bogotá · BRAVA Hair Lab",
-         desc="Los 6 complementarios de BRAVA Hair Lab, en Bogotá: oiling, corte "
-              "de puntas, brushing y diagnóstico capilar con IA. Se suman a "
+         desc="Los @@N_ADDON@@ complementarios de BRAVA Hair Lab, en Bogotá: oiling, corte "
+              "de puntas, brushing, ondas y diagnóstico de la fibra. Se suman a "
               "cualquier protocolo.",
-         ratio="1:1"),
+         ratio="1:1", unidad="complementarios"),
 ]
 POR_FAMILIA = {c["familia"]: c for c in CATEGORIAS}
 RUTA_CAT = {c["slug"]: "/servicios/%s/" % c["slug"] for c in CATEGORIAS}
@@ -125,6 +152,11 @@ def categoria(p):
 
 
 def ruta_protocolo(p):
+    # Los sistemas de alineación no tienen ficha: Daniela los quiere
+    # nombrados al pie de la descripción general, no en pestañas sueltas. Su
+    # "dirección" es su fila dentro de la página de la categoría.
+    if p.get("sinFicha"):
+        return "/servicios/%s/#%s" % (categoria(p)["slug"], slug(p))
     return "/servicios/%s/%s/" % (categoria(p)["slug"], slug(p))
 
 
@@ -223,7 +255,8 @@ def nav(actual):
                  ("scalp", "Scalp", "la raíz y el cuero cabelludo")]
     # En Scalp manda Root Lounge y debajo van las cuatro Experiencias sueltas,
     # que es el orden del encargo; en CATEGORIAS head-spa va antes.
-    ORDEN_MENU = ["alisados", "tratamientos", "complementarios", "caida", "head-spa"]
+    ORDEN_MENU = ["alisados", "reposicion-aminoacidos", "bravatox", "tratamientos",
+                  "complementarios", "caida", "head-spa"]
     SUELTA = "head-spa"
 
     def linea(c, n):
@@ -450,6 +483,13 @@ def escribe(ruta, html):
     # vacías al no existir: se colapsan para que el HTML salga limpio.
     html = re.sub(r"\n[ \t]*\n[ \t]*\n+", "\n\n", html)
     html = html.replace("@@MAPS@@", MAPS)
+    # Las cifras de los titulares ("Seis sistemas", "31 protocolos") salen del
+    # catálogo, no se escriben a mano: así no mienten cuando entra o sale un
+    # protocolo.
+    for marca, valor in CIFRAS.items():
+        html = html.replace(marca, valor)
+    if "@@" in re.sub(r"@@(BASE)@@", "", html):
+        sys.exit("Quedó un marcador sin sustituir en %s" % ruta)
     # Cuántos "../" hay que subir desde este index.html hasta la raíz del sitio.
     # "/" → 0 · "/contacto/" → 1 · "/servicios/alisados/silkfusion/" → 3.
     hondura = len([x for x in ruta.strip("/").split("/") if x])
@@ -460,6 +500,55 @@ def escribe(ruta, html):
 
 
 CREADAS = []
+CIFRAS = {}
+
+_UNIDADES = ["cero", "uno", "dos", "tres", "cuatro", "cinco", "seis", "siete", "ocho",
+             "nueve", "diez", "once", "doce", "trece", "catorce", "quince", "dieciséis",
+             "diecisiete", "dieciocho", "diecinueve", "veinte", "veintiuno", "veintidós",
+             "veintitrés", "veinticuatro", "veinticinco", "veintiséis", "veintisiete",
+             "veintiocho", "veintinueve"]
+_DECENAS = {3: "treinta", 4: "cuarenta", 5: "cincuenta"}
+
+
+def en_letras(n):
+    """Hasta 59, que es de sobra para un catálogo de protocolos."""
+    if n < 30:
+        return _UNIDADES[n]
+    d, u = divmod(n, 10)
+    return _DECENAS[d] + ("" if u == 0 else " y " + _UNIDADES[u])
+
+
+def calcula_cifras(protos):
+    """Los marcadores @@N_x@@ (en número) y @@P_x@@ / @@p_x@@ (en letra, con y
+    sin mayúscula) que escribe() sustituye en todas las páginas."""
+    por_fam = {}
+    for p in protos:
+        por_fam[p["familia"]] = por_fam.get(p["familia"], 0) + 1
+    fiber = eje_n(protos, ABORDAJES[0])
+    valores = {
+        "TOTAL": len(protos),
+        "FIBER": fiber,
+        # La fibra sin los complementarios: lo que cuenta el banner de portada.
+        "FIBRA": fiber - por_fam.get("addon", 0),
+        "SCALP": eje_n(protos, ABORDAJES[1]),
+        "ALIN": por_fam.get("fiber-alineacion", 0),
+        "CATS": len(CATEGORIAS),
+        "CAIDA": por_fam.get("scalp-rootlounge", 0),
+        "ADDON": por_fam.get("addon", 0),
+        "RIT": por_fam.get("fiber-ritual", 0),
+        "SPA": por_fam.get("scalp-experiencia", 0),
+    }
+    for k, n in valores.items():
+        # Delante de un sustantivo masculino "uno" se apocopa: "treinta y un
+        # protocolos", "veintiún sistemas".
+        letra = en_letras(n)
+        if letra.endswith("veintiuno"):
+            letra = letra[:-len("veintiuno")] + "veintiún"
+        elif letra.endswith(" uno"):
+            letra = letra[:-3] + "un"
+        CIFRAS["@@N_%s@@" % k] = str(n)
+        CIFRAS["@@P_%s@@" % k] = letra[0].upper() + letra[1:]
+        CIFRAS["@@p_%s@@" % k] = letra
 
 
 # ──────────────────────────── contenidos nuevos ────────────────────────────
@@ -495,9 +584,19 @@ def banda_reserva(texto):
 PORTADA = {
     "alisados": dict(sobre="Lo que más nos piden", cod="FOTO-21",
                      texto="Alineamos tu cabello desde su estructura interna, no desde "
-                           "la superficie. Siete sistemas, y la diferencia entre ellos "
+                           "la superficie. @@P_ALIN@@ sistemas, y la diferencia entre ellos "
                            "no es el precio: es tu cabello.",
                      foto="Alisados: plano ancho del Piso 1 en uso, trabajo sobre la hebra."),
+    "reposicion-aminoacidos": dict(sobre="Suavidad sin alisar", cod="FOTO-26",
+                     texto="Devuelve materia a la fibra capilar y suaviza la onda, "
+                           "eliminando el encrespamiento constante sin alterar la "
+                           "estructura interna de la hebra ni sacrificar su movimiento.",
+                     foto="Reposición de aminoácidos: plano ancho de Vita Flow en ejecución."),
+    "bravatox": dict(sobre="Un auténtico botox capilar", cod="FOTO-27",
+                     texto="Rellena las grietas internas del daño acumulado en la hebra "
+                           "y le devuelve su aspecto joven: más grosor, firmeza y control "
+                           "del frizz, sin cambiar tu textura natural.",
+                     foto="Bravatox: plano ancho del sellado sobre la hebra."),
     "tratamientos": dict(sobre="De medios a puntas", cod="FOTO-22",
                          texto="La belleza y la salud visible de tu cabello se defienden "
                                "de medios a puntas. En BRAVA nos especializamos en la "
@@ -533,7 +632,9 @@ def banda_familias(protos):
     for i, c in enumerate(CATEGORIAS, 1):
         d = PORTADA[c["slug"]]
         n = len([p for p in protos if p["familia"] == c["familia"]])
-        unidad = "complementarios" if c["slug"] == "complementarios" else "protocolos"
+        unidad = c.get("unidad", "protocolos")
+        if n == 1:
+            unidad = unidad[:-1]   # "1 protocolo", no "1 protocolos"
         bloques.append(
             '''      <article class="fam-bloque reveal">
         <figure class="fam-bloque-fig" data-foto="%(cod)s" data-ratio="3:2"
@@ -556,7 +657,7 @@ def banda_familias(protos):
   <div class="wrap">
     <header class="seccion-cab">
       <p class="eyebrow reveal">Protocolos</p>
-      <h2 class="titulo titulo-c" data-split="lines">Alisados, tratamientos y spa capilar.<br><em>Veintinueve protocolos.</em></h2>
+      <h2 class="titulo titulo-c" data-split="lines">Alineación, tratamientos y spa capilar.<br><em>@@P_TOTAL@@ protocolos.</em></h2>
     </header>
 
     <div class="fam-bloques" data-familias>
@@ -574,7 +675,19 @@ def banda_familias(protos):
 ''' % "\n\n".join(bloques)
 
 
+def fila_sistema(p):
+    """Un sistema sin ficha: misma retícula que la fila-enlace, pero sin
+    enlace ni llamada. La tercera columna lleva su nota, si la tiene."""
+    return ('        <li class="prot-fila prot-fila-fija" id="%s">'
+            '<span class="prot-nombre">%s</span>'
+            '<span class="prot-sub">%s</span>'
+            '<span class="prot-nota">%s</span></li>'
+            % (slug(p), esc(p["nombre"]), esc(p.get("subtitulo") or ""), esc(p.get("nota") or "")))
+
+
 def fila_protocolo(p):
+    if p.get("sinFicha"):
+        return fila_sistema(p)
     return ('        <li><a class="prot-fila" href="%s">'
             '<span class="prot-nombre">%s</span>'
             '<span class="prot-sub">%s</span>'
@@ -586,17 +699,17 @@ def fila_protocolo(p):
 # aquí los cuatro rituales son de otra naturaleza. Es una categoría de la
 # clienta, no un protocolo: no entra al catálogo ni tiene página propia.
 DIVISOR = {
- ("fiber-ritual", "shield"): dict(
+ ("fiber-ritual", "reforce"): dict(
    titulo="Repolarización capilar",
-   cuales="Shield · Re:Force · Core · Genesis",
-   texto="No es un producto: es la categoría que agrupa los protocolos intensivos "
-         "que recuperan la hebra dañada con un cóctel de aminoácidos, proteínas y "
-         "lípidos, aplicados con aparatología que favorece su penetración. El cabello "
-         "dañado por decoloraciones, químicos o exceso de plancha pierde sus cargas "
-         "eléctricas y se llena de iones positivos: de ahí la porosidad, la estática y "
-         "el frizz. Los activos reparadores llevan iones negativos; al unirse y "
-         "activarse con aparatología se equilibra la carga magnética de la fibra. Eso "
-         "es, literalmente, repolarizar."),
+   cuales="Re:Force · Core · Genesis",
+   texto="No es un producto. Es un tratamiento intensivo cuyo objetivo es recuperar "
+         "la hebra con algún tipo de daño mediante un cóctel profesional de "
+         "aminoácidos, proteínas y lípidos, utilizando tecnología avanzada para "
+         "favorecer su penetración. El cabello dañado por procesos químicos, térmicos "
+         "o mecánicos pierde sus cargas eléctricas y se llena de iones positivos, lo "
+         "que causa porosidad, estática y frizz. En una repolarización se trabajan "
+         "activos con iones negativos que equilibran la carga magnética del cabello y "
+         "sellan la cutícula. Eso es, literalmente, repolarizar la fibra."),
 }
 
 
@@ -670,7 +783,7 @@ def pagina_categoria(c, protos, contexto):
     </div>
 %s
     <header class="seccion-cab">
-      <h2 class="titulo titulo-c" data-split="lines">Los <em>%d %s.</em></h2>
+      <h2 class="titulo titulo-c" data-split="lines">%s</h2>
     </header>
     <ul class="prot-lista">
 %s
@@ -680,8 +793,10 @@ def pagina_categoria(c, protos, contexto):
 
 %s
 ''' % (esc(c["nombre"]), esc(et), c["titular"], esc(c["bajada"]), contexto,
-       llamada_agendar(), len(ps),
-       "complementarios" if c["slug"] == "complementarios" else "protocolos",
+       llamada_agendar(),
+       # Con un solo protocolo, "Los 1 protocolos" no se lee: va en singular.
+       "El <em>protocolo.</em>" if len(ps) == 1 else "Los <em>%d %s.</em>" % (
+           len(ps), c.get("unidad", "protocolos")),
        lista_protocolos(c, protos),
        banda_reserva("Cuál es el tuyo se decide en el diagnóstico."))
     return pagina(c["titulo"], c["desc"], cuerpo, RUTA_CAT[c["slug"]])
@@ -701,11 +816,12 @@ EJES = {
            "devuelve desde fuera. Los procesos químicos, el calor, la fricción y el "
            "entorno la van gastando, y una hebra gastada se afina y se parte. Aquí se "
            "trabaja su estructura, su nutrición y su resistencia.",
-   pie="Veintidós protocolos: alineación molecular, rituales de reparación y los "
-       "complementos que los sostienen entre una cita y la siguiente.",
+   pie="@@P_FIBER@@ protocolos: alineación molecular, reposición de aminoácidos, "
+       "Bravatox, rituales de reparación y los complementos que los sostienen "
+       "entre una cita y la siguiente.",
    titulo="Tratamientos para la fibra capilar en Bogotá · BRAVA Hair Lab",
-   desc="Los 22 protocolos de BRAVA Hair Lab para la fibra capilar, en Bogotá: "
-        "alineación molecular sin formol, rituales de reparación y complementos."),
+   desc="Los @@N_FIBER@@ protocolos de BRAVA Hair Lab para la fibra capilar, en Bogotá: "
+        "alineación molecular sin formol, Bravatox, rituales de reparación y complementos."),
  "scalp": dict(
    ruta="/servicios/scalp/", et="BRAVA SCALP",
    titular="Tratamientos del cuero cabelludo.<br><em>La raíz y su entorno.</em>",
@@ -725,7 +841,7 @@ ABORDAJES = [
     dict(ancla="fiber", marca="BRAVA FIBER", titulo="La fibra capilar",
          bajada="De medios a puntas: preservar, reparar y elevar la calidad "
                 "cosmética de la hebra.",
-         slugs=["alisados", "tratamientos", "complementarios"]),
+         slugs=["alisados", "reposicion-aminoacidos", "bravatox", "tratamientos", "complementarios"]),
     dict(ancla="scalp", marca="BRAVA SCALP", titulo="El cuero cabelludo",
          bajada="La raíz y el entorno donde nace el cabello. Cuidado cosmético "
                 "avanzado, nunca médico.",
@@ -807,7 +923,7 @@ def pagina_servicios(protos):
   <div class="wrap">
     <header class="seccion-cab">
       <p class="eyebrow reveal">Protocolos</p>
-      <h1 class="titulo titulo-c" data-split="lines">Veintinueve protocolos.<br><em>Cinco categorías.</em></h1>
+      <h1 class="titulo titulo-c" data-split="lines">@@P_TOTAL@@ protocolos.<br><em>@@P_CATS@@ categorías.</em></h1>
     </header>
 
     <!-- La bifurcación: dos puertas de entrada para quien no sabe por dónde
@@ -838,8 +954,8 @@ def pagina_servicios(protos):
        sum(len([p for p in protos if p["familia"] == por_slug[sl]["familia"]])
             for sl in ABORDAJES[1]["slugs"]),
        banda_reserva("Cuál es el tuyo se decide en el diagnóstico."))
-    return pagina("Tratamientos capilares en Bogotá: los 29 protocolos · BRAVA Hair Lab",
-                  "Los 29 protocolos de BRAVA Hair Lab en Bogotá, agrupados por fibra "
+    return pagina("Tratamientos capilares en Bogotá: los @@N_TOTAL@@ protocolos · BRAVA Hair Lab",
+                  "Los @@N_TOTAL@@ protocolos de BRAVA Hair Lab en Bogotá, agrupados por fibra "
                   "capilar y cuero cabelludo, más los complementarios.",
                   cuerpo, "/servicios/")
 
@@ -1222,11 +1338,11 @@ def pagina_protocolo(p):
     # sumarlo, el cronograma y la membresía— tienen que leerse por separado.
     if p.get("bloques"):
         incluye += "".join(
-            '<div class="detalle-bloque"><p class="detalle-sub">%s</p>%s'
-            '<ul class="detalle-lista">%s</ul></div>'
+            '<div class="detalle-bloque"><p class="detalle-sub">%s</p>%s%s</div>'
             % (esc(b["titulo"]),
                ('<p class="detalle-bloque-intro">%s</p>' % esc(b["intro"])) if b.get("intro") else "",
-               "".join("<li>%s</li>" % esc(i) for i in b["items"]))
+               ('<ul class="detalle-lista">%s</ul>' % "".join("<li>%s</li>" % esc(i) for i in b["items"]))
+               if b.get("items") else "")
             for b in p["bloques"])
     # Los avisos que empiezan por "PENDIENTE:" son notas internas para la
     # clienta del proyecto, no texto para una visitante: no se publican. Se
@@ -1321,35 +1437,6 @@ def eje_n(protos, abordaje):
     return len([p for p in protos if p["familia"] in fams])
 
 
-def revisa_cifras(protos):
-    """Hay números escritos a mano en los titulares y en las descripciones.
-    Si entra un protocolo nuevo y nadie los toca, la web miente. Esto avisa:
-    no arregla nada, pero no deja que pase callando."""
-    n = len(protos)
-    por_fam = {}
-    for p in protos:
-        por_fam[p["familia"]] = por_fam.get(p["familia"], 0) + 1
-    esperado = {
-        "total": n,
-        "fiber": eje_n(protos, ABORDAJES[0]),
-        "scalp": eje_n(protos, ABORDAJES[1]),
-        "alineacion": por_fam.get("fiber-alineacion", 0),
-        "ritual": por_fam.get("fiber-ritual", 0),
-        "addon": por_fam.get("addon", 0),
-    }
-    fuentes = (abrir(os.path.join(RAIZ, "_plantilla", "pagina-unica.html"))
-               + abrir(__file__))
-    fallos = []
-    for texto, cuantos in (("%d protocolos" % esperado["total"], 1),
-                           ("%d protocolos</p>" % esperado["fiber"], 1),
-                           ("%d protocolos</p>" % esperado["scalp"], 1)):
-        if texto not in fuentes:
-            fallos.append(texto)
-    if fallos:
-        sys.stderr.write("AVISO: estas cifras no cuadran con el catálogo: %s\n" % ", ".join(fallos))
-    return esperado
-
-
 def main():
     if not os.path.exists(FUENTE):
         sys.exit("Falta la plantilla: %s" % FUENTE)
@@ -1372,11 +1459,11 @@ def main():
         ctx[m.group(1)] = m.group(2)
 
     # ── portada ──
-    revisa_cifras(protos)
+    calcula_cifras(protos)
 
     escribe("/", pagina(
-        "Alisados sin formol y spa capilar en Bogotá · BRAVA Hair Lab",
-        "Laboratorio de salud capilar en Colina Campestre, Bogotá. 29 protocolos en cinco categorías, diseñados a partir del estado real de tu fibra y tu cuero cabelludo.",
+        "Alineación molecular y spa capilar en Bogotá · BRAVA Hair Lab",
+        "Laboratorio de salud capilar en Colina Campestre, Bogotá. @@N_TOTAL@@ protocolos en @@p_CATS@@ categorías, diseñados a partir del estado real de tu fibra y tu cuero cabelludo.",
         # El orden manda: tras la banda de sellos, las cinco categorías. "Dos
         # abordajes" va detrás del antes y después, como explicación de fondo.
         "\n\n".join([T["inicio"], T["apto"], T["quienes"], banda_familias(protos), T["marquesina"],
@@ -1396,7 +1483,8 @@ def main():
 
     # ── las 24 fichas, cada una dentro de su categoría ──
     for p in protos:
-        escribe(ruta_protocolo(p), pagina_protocolo(p))
+        if not p.get("sinFicha"):
+            escribe(ruta_protocolo(p), pagina_protocolo(p))
 
     # ── el blog ──
     escribe("/blog/", pagina_blog())
