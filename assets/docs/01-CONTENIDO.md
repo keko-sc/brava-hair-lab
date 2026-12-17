@@ -410,6 +410,8 @@ diagnóstico ni tratamiento médico o dermatológico.
 
 ## LA CAPA DEL BUSCADOR DE PROTOCOLO
 
+> **Cambio (dic 2026):** el buscador ahora es **«Encontrar mi ritual»** y solo elige entre los 8 rituales. Solo se abre desde la página de Rituales y desde las fichas de los rituales. En el menú y la portada, el botón pasó a ser «Agendar» por WhatsApp. Las preguntas y los textos están en `02-CATALOGO.json` → `buscador_rituales`; lo que sigue en esta sección es el diseño anterior.
+
 Se abre a pantalla completa desde la portada y desde el final de los add-ons.
 Todo en JavaScript, sin servidor y sin IA. Las reglas están en `02-CATALOGO.json`.
 

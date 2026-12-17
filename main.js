@@ -576,130 +576,145 @@
     var s = q(".capa-scroll", capa); if (s) s.scrollTop = 0;
   }
 
-  /* ═══════════ 8 · Buscador de protocolo ═══════════ */
-  var DIB = {
-    liso:     "M15 7 L15 37 M22 7 L22 37 M29 7 L29 37",
-    ondulado: "M15 7 C21 13 9 19 15 25 C21 31 9 34 15 37 M29 7 C35 13 23 19 29 25 C35 31 23 34 29 37",
-    rizado:   "M16 7 C25 11 7 15 16 19 C25 23 7 27 16 31 C25 34 9 36 16 38 M30 7 C39 11 21 15 30 19 C39 23 21 27 30 31",
-    afro:     "M16 7 C27 9 6 12 16 14 C27 16 6 19 16 21 C27 23 6 26 16 28 C27 30 6 33 16 35 C24 36 12 38 16 39"
-  };
-  var F_ESTADO = { sana: "para cabello sano", leve: "para cabello un poco maltratado", danada: "para cabello bastante dañado y poroso", sos: "para cabello que se estira y se quiebra" };
-  var F_PATRON = { liso: "liso", ondulado: "ondulado", rizado: "rizado", afro: "muy rizado o afro" };
-  var F_OBJ = { alisar: "alisar el cabello", frizz: "controlar el frizz", reparar: "reparar el daño", nutrir: "nutrir e hidratar", grosor: "dar grosor y cuerpo", scalp: "cuidar el cuero cabelludo", color: "proteger el color" };
+  /* ═══════════ 8 · Encontrar mi ritual ═══════════
+     El buscador solo elige entre los 8 rituales (familia fiber-ritual) y
+     solo se abre desde la página de Rituales y desde sus fichas. Los textos
+     de las preguntas y de cada "por qué" están en el catálogo, en
+     buscador_rituales; aquí va solo la lógica, que sigue el criterio del
+     book (págs. 80-96):
+       · el daño manda: SOS → Genesis; moderado → Core, sea cual sea la molestia
+       · con la fibra sana o con desgaste leve decide lo que se nota:
+           seco      → Aqua si hay químicos; si no, por grosor (Velvet, Aqua, Bounce)
+           opaco     → Crystal si hay color; si no, Velvet (fino) o Aqua
+           quiebre   → Re:Force
+           pesado    → Detox 360
+           prevenir  → Re:Force
+       · "me voy a decolorar pronto" suma Genesis como escudo
+     Siempre hay un ritual principal y como mucho dos más: nunca una
+     pantalla vacía. */
+  var BR = null;                               // CAT.buscador_rituales
+  var sel = {}, paso = "1", PASOS = [];
+  var recomendado = "";
 
-  var sel = { objetivo: null, patron: null, estado: null, condiciones: [] };
-  var PASOS = ["1", "2", "3", "4", "r"], paso = "1";
+  function pregunta(id) { return (BR.preguntas || []).filter(function (p) { return p.id === id; })[0]; }
+  function etiquetaR(preg, id) {
+    var p = pregunta(preg); if (!p) return id;
+    var o = p.opciones.filter(function (x) { return x.id === id; })[0];
+    return o ? o.label : id;
+  }
+  function porque(k) { return (BR.porque || {})[k] || ""; }
 
-  function etiqueta(eje, id) { var e = (CAT.ejes[eje] || []).filter(function (o) { return o.id === id; })[0]; return e ? e.label : id; }
-  function motivoCond(id) { var c = (CAT.ejes.condicion || []).filter(function (o) { return o.id === id; })[0]; return c && c.motivo ? c.motivo : "No es apto en tu caso."; }
-  function regla(id) { var r = (CAT.reglas_extra || []).filter(function (x) { return x.id === id; })[0]; return r ? r.texto : ""; }
+  function calcularRitual(s) {
+    var q = (s.quimica || []).filter(function (x) { return x !== "ninguno"; });
+    var hayQuimica = q.some(function (x) { return x === "tinte" || x === "decoloracion" || x === "alisado"; });
+    var hayColor = q.some(function (x) { return x === "tinte" || x === "decoloracion"; });
+    var lista = [];                            // [{id, porque}] en orden; el primero es el principal
+    var pon = function (id, k) {
+      if (lista.some(function (x) { return x.id === id; })) return;
+      lista.push({ id: id, porque: porque(k) });
+    };
+    var porGrosor = function () {
+      if (s.grosor === "fino") pon("velvet", "velvet");
+      else if (s.grosor === "grueso") pon("bounce", "bounce");
+      else pon("aqua", "aqua");
+    };
 
-  function calcular(s) {
-    var conds = (s.condiciones || []).filter(function (c) { return c !== "ninguna"; });
-    var principal = [], comple = [], descartes = [];
-    CAT.protocolos.forEach(function (p) {
-      var r = p.reglas || {}, motivo = null;
-      var choque = conds.filter(function (c) { return (r.excluye || []).indexOf(c) !== -1; })[0];
-      if (choque) motivo = motivoCond(choque);
-      else if ((r.estado || []).indexOf(s.estado) === -1) motivo = "No está indicado " + (F_ESTADO[s.estado] || "para ese estado") + ".";
-      else if ((r.patron || []).indexOf(s.patron) === -1) motivo = "No está indicado para cabello " + (F_PATRON[s.patron] || "de ese patrón") + ".";
-      else if (!(r.objetivo || []).length) motivo = "Es un servicio de acabado: no se elige por objetivo.";
-      else if ((r.objetivo || []).indexOf(s.objetivo) === -1) motivo = "No está orientado a " + (F_OBJ[s.objetivo] || "ese objetivo") + ".";
-      if (motivo) { descartes.push({ p: p, motivo: motivo }); return; }
-      if (p.id === "diagnostico-ia") return;
-      if (p.esComplemento) comple.push(p); else principal.push(p);
-    });
-    var prec = function (p) { var r = p.reglas || {}; return (4 - (r.patron || []).length) + (4 - (r.estado || []).length) + (7 - (r.objetivo || []).length); };
-    principal.sort(function (a, b) { return prec(b) - prec(a); });
-    var tambien = principal.slice(4); principal = principal.slice(0, 4);
-
-    // Shield salió del menú (book de dic 2026), así que ya no se suma a las
-    // alineaciones. Queda la nota de Oiling, que sí sigue vigente.
-    var notas = [], hayAlin = principal.some(function (p) { return p.familia === "fiber-alineacion" || p.familia === "fiber-aminoacidos"; });
-    var hayDetox = principal.some(function (p) { return p.id === "detox-360"; });
-    if (comple.some(function (p) { return p.id === "oiling"; }) && (hayAlin || hayDetox)) {
-      notas.push({ para: "oiling", texto: regla("oiling_incompatible") });
+    if (s.estado === "sos") {
+      pon("genesis", "genesis_sos");
+    } else if (s.estado === "moderado") {
+      pon("core", "core");
+      if (s.molestia === "seco") pon("aqua", hayQuimica ? "aqua_quimica" : "aqua");
+      if (s.molestia === "opaco" && hayColor) pon("crystal", "crystal_despues");
+      if (s.molestia === "pesado") pon("detox-360", "detox");
+    } else {
+      switch (s.molestia) {
+        case "seco":
+          if (hayQuimica) pon("aqua", "aqua_quimica");
+          porGrosor();
+          break;
+        case "opaco":
+          if (hayColor || q.indexOf("alisado") !== -1) {
+            pon("crystal", "crystal");
+            if (s.estado === "leve") pon("reforce", "reforce");
+          }
+          if (s.grosor === "fino") pon("velvet", "velvet"); else pon("aqua", "aqua_opaco");
+          if (s.grosor === "grueso") pon("bounce", "bounce");
+          break;
+        case "quiebre":
+          pon("reforce", "reforce");
+          if (s.grosor === "fino") pon("velvet", "velvet");
+          break;
+        case "pesado":
+          pon("detox-360", "detox");
+          if (s.grosor === "fino") pon("velvet", "velvet"); else pon("aqua", "aqua");
+          break;
+        default:                               // prevenir
+          pon("reforce", "reforce_prevenir");
+          if (hayColor) pon("crystal", "crystal");
+          pon("detox-360", "detox_tambien");
+      }
     }
-    return { principal: principal, comple: comple, tambien: tambien, descartes: descartes, notas: notas,
-             diag: protocolo("diagnostico-ia"), textoDiag: regla("diagnostico_siempre") };
+    if (q.indexOf("pronto") !== -1) pon("genesis", "genesis_escudo");
+
+    return lista.slice(0, 3).map(function (x) {
+      var p = protocolo(x.id);
+      return p ? { p: p, porque: x.porque } : null;
+    }).filter(Boolean);
   }
 
-  /* Cuando no hay coincidencia se busca el mensaje que corresponda.
-     Nunca una pantalla vacía. */
-  function mensajeSinResultado(s) {
-    var bloque = CAT.mensajes_sin_resultado;
-    if (!bloque || !bloque.reglas) return null;
-    for (var i = 0; i < bloque.reglas.length; i++) {
-      var r = bloque.reglas[i], c = r.cuando || {}, encaja = true;
-      Object.keys(c).forEach(function (k) { if (s[k] !== c[k]) encaja = false; });
-      if (encaja) return r;
-    }
-    return null;
-  }
-
-  var recomendado = "";      // el nombre del protocolo principal recomendado
   function mensajeWA(marcados) {
-    var l = ["Hola BRAVA Hair Lab. Usé el buscador de protocolo de la web.", ""];
-    l.push("Lo que busco: " + etiqueta("objetivo", sel.objetivo));
-    l.push("Mi cabello es: " + etiqueta("patron", sel.patron));
-    l.push("Lo siento: " + etiqueta("estado", sel.estado));
-    var c = sel.condiciones.filter(function (x) { return x !== "ninguna"; });
-    if (c.length) l.push("A tener en cuenta: " + c.map(function (x) { return etiqueta("condicion", x); }).join(", "));
+    var l = ["Hola BRAVA Hair Lab. Usé el buscador de rituales de la web.", ""];
+    (BR.preguntas || []).forEach(function (p) {
+      var v = sel[p.id];
+      if (p.multiple) {
+        v = (v || []).filter(function (x) { return x !== "ninguno"; });
+        l.push(p.guia + ": " + (v.length ? v.map(function (x) { return etiquetaR(p.id, x); }).join(", ") : "Ninguno"));
+      } else if (v) l.push(p.guia + ": " + etiquetaR(p.id, v));
+    });
     l.push("");
-    if (marcados.length) { l.push("Me interesan estos protocolos:"); marcados.forEach(function (n) { l.push("· " + n); }); }
+    if (marcados.length) { l.push("Me interesan estos rituales:"); marcados.forEach(function (n) { l.push("· " + n); }); }
     else if (recomendado) l.push("El buscador me recomendó: " + recomendado);
-    else l.push("Todavía no marqué ningún protocolo.");
     l.push("", "Quiero agendar mi diagnóstico.");
     return l.join("\n");
   }
   function enlaceWA(t) { return "https://wa.me/" + WA_NUMERO + "?text=" + encodeURIComponent(t || WA_MENSAJE); }
 
-  function opcionHTML(eje, o, dib) {
-    return '<button class="opcion" type="button" data-eje="' + eje + '" data-valor="' + esc(o.id) + '">' +
-      (dib && DIB[o.id] ? '<svg class="opcion-dib" viewBox="0 0 44 44" aria-hidden="true"><path d="' + DIB[o.id] + '"/></svg>' : "") +
+  function opcionHTML(preg, o) {
+    return '<button class="opcion" type="button" data-eje="' + esc(preg) + '" data-valor="' + esc(o.id) + '">' +
       '<span class="opcion-txt">' + esc(o.label) + '</span><span class="opcion-marca" aria-hidden="true"></span></button>';
   }
 
   function construirBuscador() {
     var capa = q("#capa-buscador"); if (!capa) return;
-    var e = CAT.ejes;
+    BR = CAT.buscador_rituales;
+    if (!BR || !BR.preguntas) return;
+    var P = BR.preguntas;
+    PASOS = P.map(function (p, i) { return String(i + 1); }).concat("r");
+    P.forEach(function (p) { sel[p.id] = p.multiple ? [] : null; });
+
     capa.innerHTML =
       '<header class="capa-cab">' +
-        '<p class="capa-marca">✦ Buscador de protocolo</p>' +
-        '<ol class="capa-guia">' +
-          '<li data-guia="1" aria-current="step"><span aria-hidden="true">1</span> Qué buscas</li>' +
-          '<li data-guia="2"><span aria-hidden="true">2</span> Tu cabello</li>' +
-          '<li data-guia="3"><span aria-hidden="true">3</span> Cómo lo sientes</li>' +
-          '<li data-guia="4"><span aria-hidden="true">4</span> Situaciones</li>' +
-        '</ol>' +
+        '<p class="capa-marca">✦ Encontrar mi ritual</p>' +
+        '<ol class="capa-guia">' + P.map(function (p, i) {
+          return '<li data-guia="' + (i + 1) + '"' + (i ? "" : ' aria-current="step"') + '><span aria-hidden="true">' + (i + 1) + "</span> " + esc(p.guia) + "</li>";
+        }).join("") + "</ol>" +
         '<button class="capa-x" type="button" data-capa-cerrar aria-label="Cerrar el buscador">' +
           '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>' +
         '</button></header>' +
       '<div class="capa-scroll"><div class="capa-dentro">' +
-        '<section class="paso-c" data-paso="1">' +
-          '<h2 class="capa-titulo" tabindex="-1">¿Qué buscas?</h2>' +
-          '<p class="capa-sub">Cuatro preguntas. Al final sabes qué protocolos de BRAVA encajan con tu cabello, y por qué.</p>' +
-          '<div class="opciones opciones-2">' + e.objetivo.map(function (o) { return opcionHTML("objetivo", o); }).join("") + "</div>" +
-        "</section>" +
-        '<section class="paso-c" data-paso="2" hidden>' +
-          '<button class="volver" type="button" data-ir="1">← Volver</button>' +
-          '<h2 class="capa-titulo" tabindex="-1">¿Cómo es tu cabello?</h2><p class="capa-sub">Elige el que más se parezca.</p>' +
-          '<div class="opciones opciones-2">' + e.patron.map(function (o) { return opcionHTML("patron", o, true); }).join("") + "</div>" +
-        "</section>" +
-        '<section class="paso-c" data-paso="3" hidden>' +
-          '<button class="volver" type="button" data-ir="2">← Volver</button>' +
-          '<h2 class="capa-titulo" tabindex="-1">¿Cómo lo sientes?</h2><p class="capa-sub">Sé honesta: de esto depende lo que te podamos ofrecer.</p>' +
-          '<div class="opciones">' + e.estado.map(function (o) { return opcionHTML("estado", o); }).join("") + "</div>" +
-        "</section>" +
-        '<section class="paso-c" data-paso="4" hidden>' +
-          '<button class="volver" type="button" data-ir="3">← Volver</button>' +
-          '<h2 class="capa-titulo" tabindex="-1">¿Alguna de estas situaciones?</h2><p class="capa-sub">Puedes marcar varias, o marcar «Ninguna».</p>' +
-          '<div class="opciones">' + e.condicion.map(function (o) { return opcionHTML("condicion", o); }).join("") + "</div>" +
-          '<div class="capa-acciones"><button class="btn btn-acento" type="button" data-ver>Ver mi resultado</button></div>' +
-        "</section>" +
+        P.map(function (p, i) {
+          var n = i + 1, ultimo = n === P.length;
+          return '<section class="paso-c" data-paso="' + n + '"' + (i ? " hidden" : "") + ">" +
+            (i ? '<button class="volver" type="button" data-ir="' + (n - 1) + '">← Volver</button>' : "") +
+            '<h2 class="capa-titulo" tabindex="-1">' + esc(p.titulo) + "</h2>" +
+            '<p class="capa-sub">' + (i ? "" : "Cuatro preguntas para saber cuál de nuestros " + CAT.protocolos.filter(function (x) { return x.familia === "fiber-ritual"; }).length + " rituales necesita tu cabello. ") + esc(p.sub) + "</p>" +
+            '<div class="opciones">' + p.opciones.map(function (o) { return opcionHTML(p.id, o); }).join("") + "</div>" +
+            (ultimo ? '<div class="capa-acciones"><button class="btn btn-acento" type="button" data-ver disabled>Ver mi ritual</button></div>' : "") +
+          "</section>";
+        }).join("") +
         '<section class="paso-c" data-paso="r" hidden></section>' +
       "</div></div>" +
-      '<div class="capa-pie"><span>' + esc(CAT.avisos.cierre_buscador) + "</span></div>";
+      '<div class="capa-pie"><span>' + esc(BR.cierre || "") + "</span></div>";
     capa.addEventListener("click", alClicar);
   }
 
@@ -712,7 +727,7 @@
       if (i === n) li.setAttribute("aria-current", "step"); else li.removeAttribute("aria-current");
     });
     var s = q("#capa-buscador .capa-scroll"); if (s) s.scrollTop = 0;
-    var h = q('#capa-buscador .paso-c[data-paso="' + p + '"] .capa-titulo, #capa-buscador .paso-c[data-paso="' + p + '"] .res-titulo');
+    var h = q('#capa-buscador .paso-c[data-paso="' + p + '"] .capa-titulo');
     if (h) h.focus({ preventScroll: true });
   }
 
@@ -721,55 +736,48 @@
     var ir = t.closest("[data-ir]"); if (ir) { irAPaso(ir.getAttribute("data-ir")); return; }
     var op = t.closest(".opcion");
     if (op) {
-      var eje = op.getAttribute("data-eje"), val = op.getAttribute("data-valor");
-      if (eje === "condicion") {
-        var L = sel.condiciones;
-        if (val === "ninguna") sel.condiciones = L.indexOf("ninguna") === -1 ? ["ninguna"] : [];
-        else { L = L.filter(function (c) { return c !== "ninguna"; }); var i = L.indexOf(val); if (i === -1) L.push(val); else L.splice(i, 1); sel.condiciones = L; }
-        qa('#capa-buscador .opcion[data-eje="condicion"]').forEach(function (b) {
-          b.classList.toggle("elegida", sel.condiciones.indexOf(b.getAttribute("data-valor")) !== -1);
+      var eje = op.getAttribute("data-eje"), val = op.getAttribute("data-valor"), p = pregunta(eje);
+      if (p && p.multiple) {
+        var L = sel[eje];
+        if (val === "ninguno") sel[eje] = L.indexOf("ninguno") === -1 ? ["ninguno"] : [];
+        else { L = L.filter(function (c) { return c !== "ninguno"; }); var i = L.indexOf(val); if (i === -1) L.push(val); else L.splice(i, 1); sel[eje] = L; }
+        qa('#capa-buscador .opcion[data-eje="' + eje + '"]').forEach(function (b) {
+          b.classList.toggle("elegida", sel[eje].indexOf(b.getAttribute("data-valor")) !== -1);
         });
+        var ver = q("#capa-buscador [data-ver]"); if (ver) ver.disabled = !sel[eje].length;
         return;
       }
       sel[eje] = val;
       qa('#capa-buscador .opcion[data-eje="' + eje + '"]').forEach(function (b) { b.classList.toggle("elegida", b === op); });
-      var sig = { objetivo: "2", patron: "3", estado: "4" }[eje];
-      if (sig) setTimeout(function () { irAPaso(sig); }, reducido ? 0 : 170);
+      var n = BR.preguntas.indexOf(p) + 1;
+      if (n < BR.preguntas.length) setTimeout(function () { irAPaso(String(n + 1)); }, reducido ? 0 : 170);
       return;
     }
     if (t.closest("[data-ver]")) { mostrarResultado(); return; }
     if (t.closest("[data-reiniciar]")) {
-      sel = { objetivo: null, patron: null, estado: null, condiciones: [] };
+      BR.preguntas.forEach(function (p) { sel[p.id] = p.multiple ? [] : null; });
       qa("#capa-buscador .opcion").forEach(function (b) { b.classList.remove("elegida"); });
+      var v = q("#capa-buscador [data-ver]"); if (v) v.disabled = true;
       irAPaso("1"); return;
     }
     var item = t.closest(".res-item");
-    if (item && t.tagName !== "INPUT") {
+    if (item && t.tagName !== "INPUT" && !t.closest("a")) {
       var c = item.querySelector("input");
-      if (c) { c.checked = !c.checked; item.classList.toggle("elegido", c.checked); }
+      if (c) { c.checked = !c.checked; }
     }
-    if (item) refrescarWA();
+    if (item) { var ci = item.querySelector("input"); if (ci) item.classList.toggle("elegido", ci.checked); refrescarWA(); }
   }
 
-  function itemHTML(p, marcado) {
+  function itemHTML(r, marcado) {
+    var p = r.p, u = rutaProtocolo(p);
     return '<div class="res-item' + (marcado ? " elegido" : "") + '">' +
       '<label class="res-cab"><input type="checkbox" data-nombre="' + esc(p.nombre) + '"' + (marcado ? " checked" : "") + ">" +
       '<span><span class="res-nombre">' + esc(p.nombre) + '</span><span class="res-sub">' + esc(p.subtitulo || "") + "</span></span></label>" +
-      '<p class="res-que">' + esc(frase1(p.descripcion)) + "</p>" +
-      (p.porQue ? '<p class="res-porque"><strong>Por qué encaja contigo:</strong> ' + esc(p.porQue) + "</p>" : "") +
-      /* La web es multipágina: cada resultado lleva a su propia ficha, dentro
-         de la categoría que le toca. Si el protocolo no tuviera categoría no
-         habría página que enseñar, así que en ese caso no se pone enlace en
-         vez de inventarse uno roto. */
-      (function () {
-        var u = rutaProtocolo(p);
-        return u ? '<a class="res-ficha" href="' + u + '">Ver la ficha de ' + esc(p.nombre) + '</a>' : "";
-      })() + '</div>';
+      (r.porque ? '<p class="res-porque"><strong>Por qué te lo recomendamos:</strong> ' + esc(r.porque) + "</p>" : "") +
+      (u ? '<a class="res-ficha" href="' + u + '">Ver la ficha de ' + esc(p.nombre) + "</a>" : "") +
+      "</div>";
   }
 
-  /* El enlace de WhatsApp del buscador se mantiene armado en todo momento:
-     con lo que esté marcado, o con el protocolo recomendado si no se marcó
-     nada. Así un solo clic abre WhatsApp, sin pasos intermedios. */
   function refrescarWA() {
     var wa = q("[data-wa-buscador]"); if (!wa) return;
     var marcados = qa("#capa-buscador .res-item input:checked").map(function (i) { return i.getAttribute("data-nombre"); });
@@ -779,63 +787,24 @@
   }
 
   function mostrarResultado() {
-    var r = calcular(sel), panel = q('#capa-buscador .paso-c[data-paso="r"]');
-    if (!panel) return;
-    // El primero de la lista es el que se recomienda: su nombre viaja en el
-    // mensaje de WhatsApp aunque la clienta no marque nada.
-    recomendado = r.principal.length ? r.principal[0].nombre : "";
-    var resumen = etiqueta("objetivo", sel.objetivo) + " · cabello " + etiqueta("patron", sel.patron).toLowerCase() + " · " + etiqueta("estado", sel.estado).toLowerCase();
-    var html = "";
-
-    var bloqueDesc = function () {
-      return '<div class="bloque-res"><details class="descartes"><summary>Qué descartamos y por qué (' + r.descartes.length + ")</summary>" +
-        '<div class="descartes-lista">' + r.descartes.map(function (d) {
-          return '<div><span class="desc-n">' + esc(d.p.nombre) + '</span><span class="desc-m">' + esc(d.motivo) + "</span></div>";
-        }).join("") + "</div></details></div>";
-    };
-    var bloqueWA = function () {
-      return '<div class="wa-caja"><h3>Llévate tu selección</h3>' +
-        '<p class="res-que">Marca los protocolos que te interesan y armamos el mensaje con tu selección.</p>' +
-        '<div class="capa-acciones">' +
-          /* VUELVE EL VIERNES, con el resto del botón de agenda. Este no
-             lleva data-agenda porque lo arma el JS, así que la regla de
-             styles.css no lo escondía: había que quitarlo aquí.
-          '<a class="btn btn-acento" href="' + AGENDA + '" target="_blank" rel="noopener">Agendar en línea</a>' + */
-          '<a class="btn btn-wa" href="#" target="_blank" rel="noopener" data-wa-buscador>Escribir por WhatsApp</a>' +
-          '<button class="volver" type="button" data-reiniciar>← Empezar de nuevo</button>' +
-        "</div><pre class=\"wa-msg\" data-wa-msg hidden></pre></div>";
-    };
-
-    if (r.principal.length === 0) {
-      var m = mensajeSinResultado(sel);
-      var sug = (m && m.sugiere ? m.sugiere : ["diagnostico-ia"]).map(protocolo).filter(Boolean);
-      html += '<h2 class="res-titulo capa-titulo" tabindex="-1">' + esc(m ? m.titulo : "Esto lo vemos contigo") + "</h2>" +
-        '<p class="capa-sub">' + esc(resumen) + "</p>" +
-        '<div class="sin-res"><span class="trama" aria-hidden="true"></span>' +
-          '<p class="sin-res-et">Por qué te decimos esto</p>' +
-          "<p>" + esc(m ? m.texto : r.textoDiag) + "</p></div>" +
-        '<div class="res-lista">' + sug.map(function (p) { return itemHTML(p, true); }).join("") + "</div>" +
-        bloqueDesc() + bloqueWA();
-    } else {
-      html += '<h2 class="res-titulo capa-titulo" tabindex="-1">Esto encaja con tu cabello</h2>' +
-        '<p class="capa-sub">' + esc(resumen) + "</p>" +
-        '<div class="res-lista">' + r.principal.map(function (p) { return itemHTML(p, true); }).join("") + "</div>";
-      if (r.tambien.length) {
-        html += '<p class="tambien">También encajan, aunque son menos específicos para tu caso: ' +
-          r.tambien.map(function (p) { return esc(p.nombre); }).join(" · ") + ".</p>";
-      }
-      var comps = r.comple.slice(); if (r.diag) comps.push(r.diag);
-      if (comps.length) {
-        html += '<div class="bloque-res"><h3>Complementos</h3>';
-        comps.forEach(function (p) {
-          html += itemHTML(p, false);
-          r.notas.forEach(function (n) { if (n.para === p.id && n.texto) html += '<p class="nota-regla">' + esc(n.texto) + "</p>"; });
-          if (p.id === "diagnostico-ia" && r.textoDiag) html += '<p class="nota-regla">' + esc(r.textoDiag) + "</p>";
-        });
-        html += "</div>";
-      }
-      html += bloqueDesc() + bloqueWA();
+    var lista = calcularRitual(sel), panel = q('#capa-buscador .paso-c[data-paso="r"]');
+    if (!panel || !lista.length) return;
+    recomendado = lista[0].p.nombre;
+    var resumen = ["molestia", "grosor", "estado"].map(function (k) { return etiquetaR(k, sel[k]); }).join(" · ");
+    var html = '<p class="res-et">Tu ritual</p>' +
+      '<h2 class="res-titulo capa-titulo" tabindex="-1">' + esc(lista[0].p.nombre) + "</h2>" +
+      '<p class="capa-sub">' + esc(resumen) + "</p>" +
+      '<div class="res-lista">' + itemHTML(lista[0], true) + "</div>";
+    if (lista.length > 1) {
+      html += '<div class="bloque-res"><h3>También te puede servir</h3><div class="res-lista">' +
+        lista.slice(1).map(function (r) { return itemHTML(r, false); }).join("") + "</div></div>";
     }
+    html += '<div class="wa-caja"><h3>Agenda tu diagnóstico</h3>' +
+      '<p class="res-que">Marca los rituales que te interesan y armamos el mensaje con tus respuestas.</p>' +
+      '<div class="capa-acciones">' +
+        '<a class="btn btn-wa" href="#" target="_blank" rel="noopener" data-wa-buscador>Escribir por WhatsApp</a>' +
+        '<button class="volver" type="button" data-reiniciar>← Empezar de nuevo</button>' +
+      "</div><pre class=\"wa-msg\" data-wa-msg hidden></pre></div>";
     panel.innerHTML = html;
     refrescarWA();
     irAPaso("r");
@@ -848,7 +817,7 @@
       var b = e.target.closest && e.target.closest("[data-abre-capa]");
       if (!b) return;
       e.preventDefault();
-      if (!CAT) return;
+      if (!CAT || !BR) return;
       abrirCapa(q("#capa-buscador"));
       irAPaso(paso === "r" ? "r" : "1");
     });

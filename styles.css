@@ -2291,3 +2291,8 @@ body.capa-abierta{ position:fixed; left:0; right:0; width:100%; overflow:hidden;
 @media (max-width:760px){
   .detalle-pag .detalle-fig{ aspect-ratio:5/4; width:100%; }
 }
+
+/* ── Encontrar mi ritual ── */
+.res-et{ font-size:.75rem; letter-spacing:.2em; text-transform:uppercase; color:var(--camel-texto); margin-bottom:.4rem; }
+#capa-buscador [data-ver]:disabled{ opacity:.45; cursor:not-allowed; transform:none; }
+.cab-ctas{ justify-content:center; margin-top:1.8rem; }

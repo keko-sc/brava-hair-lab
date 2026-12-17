@@ -1473,5 +1473,128 @@
         ]
       }
     ]
+  },
+  "buscador_rituales": {
+    "_lee_esto": "Buscador 'Encontrar mi ritual'. Solo elige entre los 8 rituales de fiber-ritual. Las preguntas salen del criterio del book (pags. 80-96): lo que se nota, el grosor de la hebra (Velvet vs Bounce), el nivel de dano (Re:Force, Core, Genesis) y los procesos quimicos (Aqua, Crystal, Genesis como escudo). La logica esta en main.js, seccion 8; aqui solo van los textos.",
+    "preguntas": [
+      {
+        "id": "molestia",
+        "guia": "Lo que notas",
+        "titulo": "¿Qué es lo que más notas en tu cabello?",
+        "sub": "Elige lo que más te molesta hoy.",
+        "opciones": [
+          {
+            "id": "seco",
+            "label": "Lo siento seco, áspero o con frizz"
+          },
+          {
+            "id": "opaco",
+            "label": "Perdió el brillo o el color se me apaga"
+          },
+          {
+            "id": "quiebre",
+            "label": "Se quiebra, se abre o lo siento débil"
+          },
+          {
+            "id": "pesado",
+            "label": "Lo siento pesado, grasoso o con residuos de producto"
+          },
+          {
+            "id": "prevenir",
+            "label": "Está bien: quiero mantenerlo fuerte y sano"
+          }
+        ]
+      },
+      {
+        "id": "grosor",
+        "guia": "Tu hebra",
+        "titulo": "¿Cómo es tu hebra?",
+        "sub": "Toma un solo cabello entre los dedos.",
+        "opciones": [
+          {
+            "id": "fino",
+            "label": "Fina o delgada: casi no la siento"
+          },
+          {
+            "id": "medio",
+            "label": "Media: la siento, pero no es gruesa"
+          },
+          {
+            "id": "grueso",
+            "label": "Gruesa, crespa o rígida"
+          }
+        ]
+      },
+      {
+        "id": "estado",
+        "guia": "Al mojarlo",
+        "titulo": "¿Cómo se comporta cuando está mojado?",
+        "sub": "Es la mejor pista de cuánto daño tiene la fibra.",
+        "opciones": [
+          {
+            "id": "sano",
+            "label": "Normal: se seca a su ritmo y no se quiebra"
+          },
+          {
+            "id": "leve",
+            "label": "Algo de desgaste por el día a día, el calor o el sol"
+          },
+          {
+            "id": "moderado",
+            "label": "Se seca muy rápido y se siente blando, pero al estirarlo vuelve a su forma"
+          },
+          {
+            "id": "sos",
+            "label": "Se estira como chicle, se siente gomoso y se quiebra al peinarlo"
+          }
+        ]
+      },
+      {
+        "id": "quimica",
+        "guia": "Químicos",
+        "multiple": true,
+        "titulo": "¿Tiene procesos químicos?",
+        "sub": "Puedes marcar varios, o marcar «Ninguno».",
+        "opciones": [
+          {
+            "id": "tinte",
+            "label": "Tinte o mechas"
+          },
+          {
+            "id": "decoloracion",
+            "label": "Decoloración"
+          },
+          {
+            "id": "alisado",
+            "label": "Alisado o alineación"
+          },
+          {
+            "id": "pronto",
+            "label": "Me voy a decolorar o hacer un proceso pronto"
+          },
+          {
+            "id": "ninguno",
+            "label": "Ninguno"
+          }
+        ]
+      }
+    ],
+    "porque": {
+      "genesis_sos": "Un cabello que se estira como chicle y se quiebra perdió su estructura interna. Antes que cualquier otro ritual hay que reconstruir: Genesis repone lípidos, aminoácidos y los elementos de la queratina para reconectar los enlaces. Se hace en 2 a 3 sesiones, cada 10 a 15 días.",
+      "genesis_escudo": "Si vas a decolorarte, Genesis sirve como escudo: una sesión 15 días antes del proceso y otra en las horas o días siguientes reponen la estructura que la decoloración rompe.",
+      "core": "Lo que describes es daño moderado: la estructura está debilitada, pero todavía se puede estabilizar a tiempo. Core rellena las fisuras y sella la cutícula sin dejar el cabello rígido. Se hace en 2 a 3 sesiones, cada 10 a 15 días.",
+      "aqua_quimica": "Después de tintes, decoloraciones o alisados, el cabello pierde agua por dentro. Aqua repone esa humedad, equilibra el pH y sella la cutícula para quitar la resequedad y el frizz.",
+      "aqua": "Un cabello seco necesita primero agua y después aceites: Aqua hidrata hasta el interior de la fibra, equilibra el pH y sella la cutícula contra el frizz.",
+      "aqua_opaco": "Cuando el cabello se ve opaco sin tener color, casi siempre le falta agua por dentro. Aqua la repone y sella la cutícula para que vuelva a reflejar la luz.",
+      "velvet": "Las hebras finas también necesitan nutrirse, pero con aceites ligeros que no las aplasten. Velvet devuelve suavidad y brillo sin apelmazar ni quitar volumen.",
+      "bounce": "Los cabellos gruesos, crespos o rígidos necesitan una nutrición intensa con el peso justo. Bounce devuelve flexibilidad, suavidad y control del frizz sin perder la definición.",
+      "crystal": "Cuando el cabello tiene color, lo que más se pierde es el brillo. Crystal protege el tinte, regula el pH y sella la cutícula para darle un brillo espejo y que el color dure más. Se puede hacer desde el día 7 a 10 después del proceso.",
+      "crystal_despues": "Cuando la fibra recupere su fuerza, Crystal es el ritual para mantener el brillo y proteger tu color.",
+      "reforce": "Re:Force blinda la fibra frente al desgaste del día a día: sella microfisuras y repone la cutícula para que el cabello sea firme y resistente al quiebre.",
+      "reforce_prevenir": "Para un cabello sano que quiere seguir así, Re:Force es la prevención: equilibra hidratación, nutrición y reparación en un solo paso y le da un extra de fuerza.",
+      "detox": "La acumulación de siliconas, minerales del agua y restos de producto forma una capa que el champú no quita. Detox 360 limpia de la raíz a las puntas y deja el cabello ligero.",
+      "detox_tambien": "Al menos 2 veces al año conviene desintoxicar el cabello para que los demás rituales penetren mejor."
+    },
+    "cierre": "La fórmula se confirma en el diagnóstico previo en el Lab, para que tu fibra reciba exactamente lo que necesita."
   }
 }

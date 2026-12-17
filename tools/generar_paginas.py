@@ -351,7 +351,7 @@ def nav(actual):
       </div>
 %s
     </nav>
-    <button class="btn btn-sm nav-cta" type="button" data-abre-capa>Encontrar mi protocolo</button>
+    <a class="btn btn-sm nav-cta" href="https://wa.me/573205830720" data-wa-simple>Agendar</a>
     <button class="burger" type="button" data-burger aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil">
       <span></span><span></span>
     </button>
@@ -373,7 +373,7 @@ def nav(actual):
     </details>
 %s
   </nav>
-  <button class="btn menu-cta" type="button" data-abre-capa>Encontrar mi protocolo</button>
+  <a class="btn menu-cta" href="https://wa.me/573205830720" data-wa-simple>Agendar por WhatsApp</a>
 </div>''' % (links_inicio, " es-actual" if en_servicios else "", panel, links,
        movil_inicio, acordeon, movil)
 
@@ -444,8 +444,9 @@ def pagina(titulo, descripcion, cuerpo, actual="", precarga=None):
 
 %s
 
-<!-- La capa del buscador de protocolo, en todas las páginas. -->
-<div class="capa" id="capa-buscador" data-capa hidden role="dialog" aria-modal="true" aria-label="Buscador de protocolo"></div>
+<!-- La capa del buscador "Encontrar mi ritual". Está en todas las páginas,
+     pero solo la abren los botones de Rituales y de sus fichas. -->
+<div class="capa" id="capa-buscador" data-capa hidden role="dialog" aria-modal="true" aria-label="Encontrar mi ritual"></div>
 
 <script defer src="@@BASE@@lib/gsap.min.js"></script>
 <script defer src="@@BASE@@lib/ScrollTrigger.min.js"></script>
@@ -737,10 +738,24 @@ def lista_protocolos(c, protos):
     return "\n".join(out)
 
 
-def llamada_agendar():
+BOTON_RITUAL = ('<button class="btn btn-acento%s" type="button" data-abre-capa>'
+                '<span class="btn-chispa" aria-hidden="true">&#10022;</span>Encontrar mi ritual</button>')
+
+
+def llamada_agendar(familia=""):
     """La llamada a agendar de las páginas de servicio. Va ANTES del titular
     del listado, no dentro: metida en mitad de la lista partía la información.
-    Usa los colores de esta zona, no la tarjeta café del cierre."""
+    Usa los colores de esta zona, no la tarjeta café del cierre.
+    En Rituales la llamada es al buscador "Encontrar mi ritual", que solo
+    existe aquí y en las fichas de los rituales."""
+    if familia == "fiber-ritual":
+        return '''    <div class="prot-llamada">
+      <p>¿No sabes cuál es el tuyo? Cuatro preguntas y te decimos qué ritual necesita tu cabello.</p>
+      <span class="prot-llamada-btns">
+        %s
+        <a class="btn btn-ghost btn-sm" href="https://wa.me/573205830720" data-wa-simple>Escribir por WhatsApp</a>
+      </span>
+    </div>''' % (BOTON_RITUAL % " btn-sm")
     return '''    <div class="prot-llamada">
       <p>Cuál te toca lo vemos en el diagnóstico.</p>
       <span class="prot-llamada-btns">
@@ -767,7 +782,7 @@ def pagina_categoria(c, protos, contexto):
     <header class="seccion-cab">
       <p class="eyebrow reveal">%s</p>
       <h2 class="titulo titulo-c" data-split="lines">%s</h2>
-      <p class="parrafo centro reveal">%s</p>
+      <p class="parrafo centro reveal">%s</p>%s
     </header>
   </div>
 </section>
@@ -792,8 +807,11 @@ def pagina_categoria(c, protos, contexto):
 </section>
 
 %s
-''' % (esc(c["nombre"]), esc(et), c["titular"], esc(c["bajada"]), contexto,
-       llamada_agendar(),
+''' % (esc(c["nombre"]), esc(et), c["titular"], esc(c["bajada"]),
+       ('\n      <div class="hero-ctas cab-ctas reveal">%s</div>' % (BOTON_RITUAL % "")
+        if c["familia"] == "fiber-ritual" else ""),
+       contexto,
+       llamada_agendar(c["familia"]),
        # Con un solo protocolo, "Los 1 protocolos" no se lee: va en singular.
        "El <em>protocolo.</em>" if len(ps) == 1 else "Los <em>%d %s.</em>" % (
            len(ps), c.get("unidad", "protocolos")),
@@ -1396,7 +1414,7 @@ def pagina_protocolo(p):
         %s
         <div class="hero-ctas reveal">
           <a class="btn btn-acento" href="https://bravahairlab.site.agendapro.com/co" data-agenda>Agendar en línea</a>
-          <a class="btn btn-wa" href="https://wa.me/573205830720" data-wa-simple>Escribir por WhatsApp</a>
+          <a class="btn btn-wa" href="https://wa.me/573205830720" data-wa-simple>Escribir por WhatsApp</a>%s
         </div>
         <p class="volver-fam"><a href="%s">← Todos los protocolos de %s</a></p>
       </div>
@@ -1407,6 +1425,8 @@ def pagina_protocolo(p):
        figura, esc(c["nombre"]), esc(p["nombre"]),
        caja(esc(p.get("subtitulo") or "")), marca, esc(p.get("descripcion") or ""),
        lista_datos, nota, sellos, incluye, porque, aviso, firma,
+       ('\n          <button class="btn btn-ghost" type="button" data-abre-capa>¿Es el tuyo? Encontrar mi ritual</button>'
+        if p["familia"] == "fiber-ritual" else ""),
        enlace(RUTA_CAT[c["slug"]]), esc(c["nombre"]))
 
     # Por debajo de 60 caracteres: si el nombre y la categoría no caben, se
