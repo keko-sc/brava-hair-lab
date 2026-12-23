@@ -26,3 +26,4 @@ config.local.*
 
 # ── Documentos internos: no son parte del sitio ──
 Claude outputs/
+bitacora.md

@@ -37,6 +37,7 @@
     "fiber-ritual":     "tratamientos",
     "scalp-experiencia": "head-spa",
     "scalp-rootlounge": "caida",
+    "scalp-ons":        "scalp-ons",
     "addon":            "complementarios"
   };
   /* Tres protocolos se escriben en la dirección distinto de como se llaman en
@@ -396,7 +397,7 @@
   });
 
   /* ═══════════ 7 · Catálogo ═══════════ */
-  var PESTANAS = { fiber: ["fiber-alineacion", "fiber-aminoacidos", "fiber-bravatox", "fiber-ritual"], scalp: ["scalp-experiencia", "scalp-rootlounge"], addon: ["addon"] };
+  var PESTANAS = { fiber: ["fiber-alineacion", "fiber-aminoacidos", "fiber-bravatox", "fiber-ritual"], scalp: ["scalp-rootlounge", "scalp-experiencia", "scalp-ons"], addon: ["addon"] };
   /* La proporción del hueco de foto de cada grupo. El guion de cada uno —qué
      se fotografía y con qué encuadre— vive en el documento de fotos, no aquí:
      antes viajaba en este objeto y acababa en el atributo title, o sea en un
@@ -409,6 +410,7 @@
     "fiber-ritual":      { r: "1:1" },
     "scalp-experiencia": { r: "3:2" },
     "scalp-rootlounge":  { r: "4:5" },
+    "scalp-ons":         { r: "1:1" },
     "addon":             { r: "1:1" }
   };
   var NOMBRE_GRUPO = {
@@ -416,8 +418,9 @@
     "fiber-aminoacidos": "BRAVA FIBER · Reposición de Aminoácidos",
     "fiber-bravatox": "BRAVA FIBER · BRAVATOX",
     "fiber-ritual": "BRAVA FIBER · The Ritual Menu",
-    "scalp-experiencia": "BRAVA SCALP · Experiencias",
     "scalp-rootlounge": "BRAVA SCALP · Root Lounge",
+    "scalp-experiencia": "BRAVA SCALP · Protocolos en cabina",
+    "scalp-ons": "BRAVA SCALP · Scalp-ons",
     "addon": "Add-Ons"
   };
   var NOMBRE_FAMILIA = { fiber: "BRAVA FIBER", scalp: "BRAVA SCALP", addon: "Add-Ons" };
@@ -1283,6 +1286,37 @@
     });
   }
 
+  /* ═══════════ 13c · Las dos cintas, ligadas al scroll ═══════════
+     La banda de sellos y la de nombres ya no corren solas en bucle: avanzan
+     cuando la persona baja y se quedan quietas cuando no. Recorren media
+     tira (una tanda) mientras cruzan la pantalla. Solo se calcula lo que
+     está a la vista, en un requestAnimationFrame por scroll. */
+  function initCintas() {
+    if (reducido) return;
+    var cintas = [];
+    var sel = q("[data-sellos].en-bucle"); if (sel) cintas.push({ el: sel, caja: sel.closest(".banda-apto") || sel, dir: -1 });
+    var mar = q("[data-marquesina]"); if (mar) cintas.push({ el: mar, caja: mar.parentNode, dir: 1 });
+    if (!cintas.length) return;
+    var pendiente = false;
+    function pintar() {
+      pendiente = false;
+      var vh = window.innerHeight;
+      cintas.forEach(function (c) {
+        var r = c.caja.getBoundingClientRect();
+        if (r.bottom < 0 || r.top > vh) return;
+        var p = Math.min(1, Math.max(0, (vh - r.top) / (vh + r.height)));
+        var mitad = c.el.scrollWidth / 2;
+        // dir 1 arranca desplazada y vuelve: las dos cintas se cruzan
+        var x = c.dir < 0 ? -p * mitad * .6 : -(1 - p) * mitad * .6;
+        c.el.style.transform = "translate3d(" + x.toFixed(1) + "px,0,0)";
+      });
+    }
+    function pedir() { if (!pendiente) { pendiente = true; requestAnimationFrame(pintar); } }
+    window.addEventListener("scroll", pedir, { passive: true });
+    window.addEventListener("resize", pedir);
+    pintar();
+  }
+
   /* ═══════════ 14 · Comparador antes / después ═══════════ */
   function initComparadores() {
     qa("[data-comparador]").forEach(function (c) {
@@ -1310,6 +1344,137 @@
 
 
 
+  /* ═══════════ Portada: Hair Longevity y el método corto ═══════════
+     La línea de los 5 pilares se dibuja con el scroll (GSAP solo lee la
+     posición, no fija nada) y cada pilar se enciende cuando la línea llega
+     a él. El método une sus cuatro pasos al entrar en pantalla. Sin GSAP o
+     con movimiento reducido, todo se queda visible y quieto. */
+  function initLongevidad() {
+    var caja = q("[data-lon]"); if (!caja) return;
+    if (reducido || !window.gsap || !window.ScrollTrigger) return;
+    var barra = q(".lon-linea span", caja), items = qa(".lon-pilar", caja);
+    caja.classList.add("lon-anim");
+    window.gsap.registerPlugin(window.ScrollTrigger);
+    window.ScrollTrigger.create({
+      trigger: caja, start: "top 75%", end: "bottom 55%", scrub: true,
+      onUpdate: function (st) {
+        barra.style.transform = "scaleY(" + st.progress.toFixed(3) + ")";
+        var hasta = st.progress * caja.offsetHeight + 24;
+        items.forEach(function (li) { li.classList.toggle("activo", li.offsetTop <= hasta); });
+      }
+    });
+  }
+  function initMetodoCorto() {
+    var ol = q("[data-mc]"); if (!ol) return;
+    if (reducido || !("IntersectionObserver" in window)) return;
+    ol.classList.add("mc-anim");
+    var io = new IntersectionObserver(function (es) {
+      if (es[0].isIntersecting) { ol.classList.add("visto"); io.disconnect(); }
+    }, { threshold: .5 });
+    io.observe(ol);
+  }
+
+  /* Tabla comparativa de alineación: las filas entran una a una. */
+  function initVs() {
+    qa("[data-vs]").forEach(function (caja) {
+      if (reducido || !("IntersectionObserver" in window)) return;
+      caja.classList.add("vs-anim");
+      qa("tbody tr", caja).forEach(function (tr, i) { tr.style.transitionDelay = (i * 70) + "ms"; });
+      var io = new IntersectionObserver(function (es) {
+        if (es[0].isIntersecting) { caja.classList.add("visto"); io.disconnect(); }
+      }, { threshold: .12 });
+      io.observe(caja);
+    });
+  }
+
+  /* Llegar a un ancla de otra página (/el-lab/#metodo). Safari salta al ancla
+     antes de que los pisos de El Lab terminen de armarse y crezcan, y la
+     persona acababa en el Piso 2. Se vuelve a colocar cuando todo cargó. */
+  function initAncla() {
+    var h = location.hash; if (!h || h.length < 2) return;
+    var destino; try { destino = q(h); } catch (e) { return; }
+    if (!destino) return;
+    function colocar() {
+      if (window.ScrollTrigger) window.ScrollTrigger.refresh();
+      var nav = q(".nav"), alto = nav ? nav.offsetHeight : 0;
+      var y = destino.getBoundingClientRect().top + window.scrollY - alto;
+      window.scrollTo({ top: Math.max(0, y), behavior: "instant" });
+    }
+    var hecho = false, n = 0;
+    // si la persona ya empezó a bajar por su cuenta, no se le mueve la página
+    ["wheel", "touchstart", "keydown"].forEach(function (ev) {
+      window.addEventListener(ev, function () { hecho = true; }, { once: true, passive: true });
+    });
+    function intento() { if (!hecho) colocar(); if (++n < 3 && !hecho) setTimeout(intento, 450); }
+    if (document.readyState === "complete") setTimeout(intento, 60);
+    else window.addEventListener("load", function () { setTimeout(intento, 60); });
+  }
+
+  /* ═══════════ Texto que se llena con el scroll ═══════════
+     Las frases clave del libro empiezan tenues y se van encendiendo palabra
+     por palabra mientras la persona baja: se leen al ritmo del scroll, sin
+     esperar a ninguna animación. Solo texto plano; con movimiento reducido no
+     se toca nada. */
+  function initLlenar() {
+    if (reducido) return;
+    var els = qa("[data-llenar]").filter(function (el) { return !el.closest(".contexto-fuente"); });
+    if (!els.length) return;
+    els.forEach(function (el) {
+      var palabras = el.textContent.trim().split(/\s+/);
+      el.setAttribute("aria-label", el.textContent.trim());
+      el.innerHTML = palabras.map(function (w) { return '<span class="w" aria-hidden="true">' + esc(w) + "</span>"; }).join(" ");
+      el.classList.add("llenar");
+      el._w = qa(".w", el);
+    });
+    var pendiente = false;
+    function pintar() {
+      pendiente = false;
+      var vh = window.innerHeight;
+      els.forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        if (r.bottom < -50 || r.top > vh + 50) return;
+        // empieza cuando el párrafo asoma por abajo y termina cuando llega a la mitad
+        var p = (vh * .9 - r.top) / (vh * .9 - vh * .4 + r.height * .5);
+        p = Math.min(1, Math.max(0, p));
+        var n = Math.round(p * el._w.length);
+        el._w.forEach(function (w, i) { w.classList.toggle("on", i < n); });
+      });
+    }
+    function pedir() { if (!pendiente) { pendiente = true; requestAnimationFrame(pintar); } }
+    window.addEventListener("scroll", pedir, { passive: true });
+    window.addEventListener("resize", pedir);
+    pintar();
+  }
+
+  /* Los valores aparecen uno tras otro al entrar en pantalla. */
+  function initValores() {
+    var ul = q("[data-valores]"); if (!ul || reducido || !("IntersectionObserver" in window)) return;
+    ul.classList.add("val-anim");
+    qa("li", ul).forEach(function (li, i) { li.style.transitionDelay = (i * 140) + "ms"; });
+    var io = new IntersectionObserver(function (es) {
+      if (es[0].isIntersecting) { ul.classList.add("visto"); io.disconnect(); }
+    }, { threshold: .6 });
+    io.observe(ul);
+  }
+
+  /* Categorías de la portada en el celular: carrusel con contador "03 / 08". */
+  function initFamCarrusel() {
+    var cont = q(".fam-bloques"); if (!cont) return;
+    var items = qa(".fam-bloque", cont); if (items.length < 2) return;
+    var cnt = document.createElement("p");
+    cnt.className = "fam-contador"; cnt.setAttribute("aria-hidden", "true");
+    cont.parentNode.insertBefore(cnt, cont.nextSibling);
+    var total = String(items.length).padStart(2, "0");
+    function actual() {
+      var c = cont.scrollLeft + cont.clientWidth / 2, i = 0;
+      items.forEach(function (it, k) { if (it.offsetLeft <= c) i = k; });
+      cnt.innerHTML = "<strong>" + String(i + 1).padStart(2, "0") + "</strong> / " + total +
+        '<span class="fam-barra"><span style="width:' + ((i + 1) / items.length * 100).toFixed(1) + '%"></span></span>';
+    }
+    cont.addEventListener("scroll", function () { requestAnimationFrame(actual); }, { passive: true });
+    actual();
+  }
+
   function initAnyo() { var n = q("[data-anyo]"); if (n) n.textContent = String(new Date().getFullYear()); }
 
   /* ═══════════ Arranque ═══════════ */
@@ -1322,6 +1487,7 @@
     safe(initBotones, "botones");
     safe(initBanners, "banners");
     safe(initSellos, "sellos");
+    safe(initCintas, "cintas");
     safe(initEscenas, "escenas");
     safe(initComparadores, "comparadores");
     safe(initResultados, "resultados");
@@ -1332,6 +1498,13 @@
       safe(initFamilias, "familias");
       safe(initPisos, "pisos");
       safe(initReel, "reel");
+      safe(initLongevidad, "longevidad");
+      safe(initMetodoCorto, "metodo-corto");
+      safe(initVs, "vs");
+      safe(initAncla, "ancla");
+      safe(initLlenar, "llenar");
+      safe(initValores, "valores");
+      safe(initFamCarrusel, "fam-carrusel");
     };
 
     fetch(RUTA, { cache: "no-cache" })

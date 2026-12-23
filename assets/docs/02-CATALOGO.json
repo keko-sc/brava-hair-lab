@@ -376,6 +376,90 @@
       "avisoEspecial": "No es una definición técnica de rizos."
     },
     {
+      "id": "velvet",
+      "nombre": "Velvet",
+      "familia": "fiber-ritual",
+      "foto": "FOTO-R01",
+      "subtitulo": "The Hydro-Lipid Ritual · Nutrición · Suavidad · Ligereza",
+      "descripcion": "¿Cabello fino, opaco y sin vitalidad? Ritual creado para devolver la suavidad y el brillo natural a cabellos delgados, frágiles y deshidratados sin apelmazar ni dejar sensación grasosa. Su fórmula, enriquecida con manteca de murumuru y proteína de trigo, penetra en la fibra capilar para nutrir profundamente, suavizar y dar movimiento natural al cabello.",
+      "resultado": "Fibra profundamente nutrida, sedosa, brillante y con movimiento.",
+      "idealPara": "Cabellos finos, delgados o frágiles que necesitan nutrición real sin perder volumen ni ligereza.",
+      "datos": {
+        "Frecuencia recomendada": "Cada 3 a 4 semanas."
+      },
+      "precio": null,
+      "reglas": {
+        "objetivo": [
+          "nutrir"
+        ],
+        "patron": [
+          "liso",
+          "ondulado",
+          "rizado",
+          "afro"
+        ],
+        "estado": [
+          "sana",
+          "leve"
+        ],
+        "excluye": []
+      },
+      "sellos": [
+        "Apto en embarazo y lactancia",
+        "Apto desde los 12 años",
+        "Apto para rubios y decolorados"
+      ],
+      "firma": "Your hair deserves a VELVET moment.",
+      "bloques": [
+        {
+          "titulo": "Lo que hay que saber",
+          "intro": "Es un mito que la nutrición sea solo para cabellos gruesos y la hidratación para los finos: las hebras delgadas también necesitan nutrirse, pero con la fórmula adecuada, de bajo peso molecular y aceites ligeros que aporten brillo y suavidad sin saturar ni quitar movimiento. VELVET, además, incluye extracto de Capsicum para estimular la microcirculación del cuero cabelludo y frenar la caída desde el bulbo, mientras refuerza la fibra para evitar el quiebre.",
+          "items": []
+        }
+      ]
+    },
+    {
+      "id": "bounce",
+      "nombre": "Bounce",
+      "familia": "fiber-ritual",
+      "foto": "FOTO-R03",
+      "subtitulo": "The Deep Lipid Infusion Ritual · Reposición Lipídica · Flexibilidad Interna",
+      "descripcion": "¿Cabello grueso, crespo, rígido o extremadamente seco? Ritual intensivo diseñado para nutrir las estructuras capilares más exigentes. Una infusión concentrada de lípidos que devuelve de inmediato la suavidad, flexibilidad y movimiento que el cabello grueso o rizado pierde por resequedad o procesos químicos. A base de óleos amazónicos, manteca de karité, ceramidas y aminoácidos ligeros, sella la cutícula y repone el cemento lipídico para suavizar la fibra sin endurecerla.",
+      "resultado": "Fibra profundamente nutrida, ultra suave, sin frizz y con movimiento natural.",
+      "idealPara": "Cabellos gruesos, crespos, ásperos o rígidos que buscan nutrición intensa, flexibilidad y control.",
+      "datos": {
+        "Frecuencia recomendada": "Cada 3 a 4 semanas."
+      },
+      "precio": null,
+      "reglas": {
+        "objetivo": [
+          "nutrir"
+        ],
+        "patron": [
+          "rizado",
+          "afro"
+        ],
+        "estado": [
+          "sana",
+          "leve"
+        ],
+        "excluye": []
+      },
+      "sellos": [
+        "Apto en embarazo y lactancia",
+        "Apto desde los 12 años",
+        "Apto para rubios y decolorados"
+      ],
+      "firma": "Feed your curls. Feel the BOUNCE.",
+      "bloques": [
+        {
+          "titulo": "Lo que hay que saber",
+          "intro": "Los cabellos densos, ondulados o crespos no necesitan acumulación de aceites pesados que aplastan la fibra, sino fórmulas con el peso cosmético justo para mantener la definición, el movimiento y la hidratación. Más allá de los lípidos que sellan y suavizan, los rizos requieren un equilibrio preciso de aminoácidos y proteínas para fortalecer sus puntos de torsión y dar estructura, evitando siempre el exceso en hebras rígidas para no endurecer aún más el cabello.",
+          "items": []
+        }
+      ]
+    },
+    {
       "id": "aqua",
       "nombre": "Aqua",
       "familia": "fiber-ritual",
@@ -421,49 +505,6 @@
       ]
     },
     {
-      "id": "velvet",
-      "nombre": "Velvet",
-      "familia": "fiber-ritual",
-      "foto": "FOTO-R01",
-      "subtitulo": "The Hydro-Lipid Ritual · Nutrición · Suavidad · Ligereza",
-      "descripcion": "¿Cabello fino, opaco y sin vitalidad? Ritual creado para devolver la suavidad y el brillo natural a cabellos delgados, frágiles y deshidratados sin apelmazar ni dejar sensación grasosa. Su fórmula, enriquecida con manteca de murumuru y proteína de trigo, penetra en la fibra capilar para nutrir profundamente, suavizar y dar movimiento natural al cabello.",
-      "resultado": "Fibra profundamente nutrida, sedosa, brillante y con movimiento.",
-      "idealPara": "Cabellos finos, delgados o frágiles que necesitan nutrición real sin perder volumen ni ligereza.",
-      "datos": {
-        "Frecuencia recomendada": "Cada 3 a 4 semanas."
-      },
-      "precio": null,
-      "reglas": {
-        "objetivo": [
-          "nutrir"
-        ],
-        "patron": [
-          "liso",
-          "ondulado",
-          "rizado",
-          "afro"
-        ],
-        "estado": [
-          "sana",
-          "leve"
-        ],
-        "excluye": []
-      },
-      "sellos": [
-        "Apto en embarazo y lactancia",
-        "Apto desde los 12 años",
-        "Apto para rubios y decolorados"
-      ],
-      "firma": "Your hair deserves a VELVET moment.",
-      "bloques": [
-        {
-          "titulo": "Lo que hay que saber",
-          "intro": "Es un mito que la nutrición sea solo para cabellos gruesos y la hidratación para los finos: las hebras delgadas también necesitan nutrirse, pero con la fórmula adecuada, de bajo peso molecular y aceites ligeros que aporten brillo y suavidad sin saturar ni quitar movimiento. VELVET, además, incluye extracto de Capsicum para estimular la microcirculación del cuero cabelludo y frenar la caída desde el bulbo, mientras refuerza la fibra para evitar el quiebre.",
-          "items": []
-        }
-      ]
-    },
-    {
       "id": "crystal",
       "nombre": "Crystal",
       "familia": "fiber-ritual",
@@ -501,47 +542,6 @@
         {
           "titulo": "Lo que hay que saber",
           "intro": "Un cabello con el pH balanceado (entre 4.5 y 5.5) es sinónimo real de salud capilar. Este equilibrio mantiene la fibra en una porosidad media ideal, sin daño por apertura ni rigidez, logrando que las escamas de la cutícula se mantengan planas y perfectamente alineadas. Al estar sellada la superficie, se bloquea la humedad ambiental para un efecto antifrizz natural y la luz rebota de manera uniforme, creando un brillo espejo auténtico.",
-          "items": []
-        }
-      ]
-    },
-    {
-      "id": "bounce",
-      "nombre": "Bounce",
-      "familia": "fiber-ritual",
-      "foto": "FOTO-R03",
-      "subtitulo": "The Deep Lipid Infusion Ritual · Reposición Lipídica · Flexibilidad Interna",
-      "descripcion": "¿Cabello grueso, crespo, rígido o extremadamente seco? Ritual intensivo diseñado para nutrir las estructuras capilares más exigentes. Una infusión concentrada de lípidos que devuelve de inmediato la suavidad, flexibilidad y movimiento que el cabello grueso o rizado pierde por resequedad o procesos químicos. A base de óleos amazónicos, manteca de karité, ceramidas y aminoácidos ligeros, sella la cutícula y repone el cemento lipídico para suavizar la fibra sin endurecerla.",
-      "resultado": "Fibra profundamente nutrida, ultra suave, sin frizz y con movimiento natural.",
-      "idealPara": "Cabellos gruesos, crespos, ásperos o rígidos que buscan nutrición intensa, flexibilidad y control.",
-      "datos": {
-        "Frecuencia recomendada": "Cada 3 a 4 semanas."
-      },
-      "precio": null,
-      "reglas": {
-        "objetivo": [
-          "nutrir"
-        ],
-        "patron": [
-          "rizado",
-          "afro"
-        ],
-        "estado": [
-          "sana",
-          "leve"
-        ],
-        "excluye": []
-      },
-      "sellos": [
-        "Apto en embarazo y lactancia",
-        "Apto desde los 12 años",
-        "Apto para rubios y decolorados"
-      ],
-      "firma": "Feed your curls. Feel the BOUNCE.",
-      "bloques": [
-        {
-          "titulo": "Lo que hay que saber",
-          "intro": "Los cabellos densos, ondulados o crespos no necesitan acumulación de aceites pesados que aplastan la fibra, sino fórmulas con el peso cosmético justo para mantener la definición, el movimiento y la hidratación. Más allá de los lípidos que sellan y suavizan, los rizos requieren un equilibrio preciso de aminoácidos y proteínas para fortalecer sus puntos de torsión y dar estructura, evitando siempre el exceso en hebras rígidas para no endurecer aún más el cabello.",
           "items": []
         }
       ]
@@ -769,46 +769,6 @@
       ]
     },
     {
-      "id": "split-ends",
-      "nombre": "Bye Bye Split Ends!",
-      "familia": "addon",
-      "foto": "FOTO-A02",
-      "subtitulo": "Elimina la horquilla sin sacrificar el largo",
-      "descripcion": "Un sistema diseñado exclusivamente para eliminar la horquilla, puntas abiertas y fibra dañada, sin sacrificar el largo de tu cabello. Se realiza en cabello limpio, seco y alineado/liso.",
-      "datos": {
-        "Frecuencia recomendada": "Una sesión cada 6 a 10 semanas."
-      },
-      "precio": null,
-      "esComplemento": true,
-      "reglas": {
-        "objetivo": [
-          "reparar"
-        ],
-        "patron": [
-          "liso",
-          "ondulado",
-          "rizado",
-          "afro"
-        ],
-        "estado": [
-          "sana",
-          "leve",
-          "danada",
-          "sos"
-        ],
-        "excluye": []
-      },
-      "bloques": [
-        {
-          "titulo": "Las dos modalidades",
-          "items": [
-            "Express. Pulido de alta precisión con equipo especializado. Servicio corto y de alta eficiencia.",
-            "Corte Bordado. Pulido artesanal de máxima precisión. Corte minucioso manual, mechón por mechón."
-          ]
-        }
-      ]
-    },
-    {
       "id": "brushing",
       "nombre": "Brushing",
       "familia": "addon",
@@ -834,6 +794,44 @@
         ],
         "excluye": []
       }
+    },
+    {
+      "id": "diagnostico-fibra",
+      "nombre": "Diagnóstico personalizado de la fibra",
+      "familia": "addon",
+      "foto": "FOTO-A06",
+      "subtitulo": "Evaluación profesional y personalizada de la fibra capilar",
+      "descripcion": "Evaluación profesional y personalizada de la fibra capilar: estado, elasticidad, resistencia, historial, patrón, puntas y grosor. Recibes tu reporte por WhatsApp.",
+      "datos": {
+        "Qué mira": "La fibra: estado, elasticidad, resistencia, historial, patrón, puntas y grosor",
+        "Qué te llevas": "Tu reporte, por WhatsApp"
+      },
+      "precio": null,
+      "reglas": {
+        "objetivo": [
+          "reparar",
+          "nutrir",
+          "alisar",
+          "frizz",
+          "color",
+          "grosor"
+        ],
+        "patron": [
+          "liso",
+          "ondulado",
+          "rizado",
+          "afro"
+        ],
+        "estado": [
+          "sana",
+          "leve",
+          "danada",
+          "sos"
+        ],
+        "excluye": []
+      },
+      "sellos": [],
+      "esComplemento": true
     },
     {
       "id": "lab-shots",
@@ -876,25 +874,20 @@
       ]
     },
     {
-      "id": "diagnostico-fibra",
-      "nombre": "Diagnóstico personalizado de la fibra",
+      "id": "split-ends",
+      "nombre": "Bye Bye Split Ends!",
       "familia": "addon",
-      "foto": "FOTO-A06",
-      "subtitulo": "Evaluación profesional y personalizada de la fibra capilar",
-      "descripcion": "Evaluación profesional y personalizada de la fibra capilar: estado, elasticidad, resistencia, historial, patrón, puntas y grosor. Recibes tu reporte por WhatsApp.",
+      "foto": "FOTO-A02",
+      "subtitulo": "Elimina la horquilla sin sacrificar el largo",
+      "descripcion": "Un sistema diseñado exclusivamente para eliminar la horquilla, puntas abiertas y fibra dañada, sin sacrificar el largo de tu cabello. Se realiza en cabello limpio, seco y alineado/liso.",
       "datos": {
-        "Qué mira": "La fibra: estado, elasticidad, resistencia, historial, patrón, puntas y grosor",
-        "Qué te llevas": "Tu reporte, por WhatsApp"
+        "Frecuencia recomendada": "Una sesión cada 6 a 10 semanas."
       },
       "precio": null,
+      "esComplemento": true,
       "reglas": {
         "objetivo": [
-          "reparar",
-          "nutrir",
-          "alisar",
-          "frizz",
-          "color",
-          "grosor"
+          "reparar"
         ],
         "patron": [
           "liso",
@@ -910,8 +903,15 @@
         ],
         "excluye": []
       },
-      "sellos": [],
-      "esComplemento": true
+      "bloques": [
+        {
+          "titulo": "Las dos modalidades",
+          "items": [
+            "Express. Pulido de alta precisión con equipo especializado. Servicio corto y de alta eficiencia.",
+            "Corte Bordado. Pulido artesanal de máxima precisión. Corte minucioso manual, mechón por mechón."
+          ]
+        }
+      ]
     },
     {
       "id": "signature-waves",
@@ -939,377 +939,6 @@
           "danada"
         ],
         "excluye": []
-      }
-    },
-    {
-      "id": "reconnect",
-      "nombre": "(Re)Connect Head Spa",
-      "familia": "scalp-experiencia",
-      "foto": "FOTO-S01",
-      "subtitulo": "Sensory Head Spa & Soul Reset · Servicio premium de 90 minutos",
-      "descripcion": "¿Buscas una experiencia de bienestar y desconexión, infusión profunda de activos y una renovación total para tu fibra capilar? Este ritual es para ti.",
-      "datos": {
-        "Duración": "90 minutos"
-      },
-      "precio": null,
-      "reglas": {
-        "objetivo": [
-          "scalp",
-          "nutrir"
-        ],
-        "patron": [
-          "liso",
-          "ondulado",
-          "rizado",
-          "afro"
-        ],
-        "estado": [
-          "sana",
-          "leve",
-          "danada",
-          "sos"
-        ],
-        "excluye": []
-      },
-      "bloques": [
-        {
-          "titulo": "La experiencia, paso a paso",
-          "items": [
-            "Experiencia sensorial & sonoterapia",
-            "Ritual facial purificante & masaje de relajación",
-            "Higiene profunda & reflexología craneal",
-            "Vaporización con ozonoterapia",
-            "Masaje corporal multizona",
-            "Hidroterapia coreana (arco de agua) + baño herbal",
-            "Secado de confort (rápido)",
-            "Bebida de especialidad & snack",
-            "Infusión de activos biotecnológicos"
-          ]
-        },
-        {
-          "titulo": "5 beneficios",
-          "items": [
-            "Desconexión absoluta & alivio del estrés",
-            "Bioestimulación capilar avanzada",
-            "Alivio de migrañas & tensión craneal",
-            "Oxigenación & detox del cuero cabelludo",
-            "Fuerza, nutrición & escudo antiquiebre"
-          ]
-        },
-        {
-          "titulo": "Herbal Hair Rinse",
-          "intro": "Un baño herbal capilar es una infusión botánica concentrada que se aplica sobre el cuero cabelludo y el cabello después del lavado, como un ritual ancestral para restaurar la salud capilar sin saturar la fibra con siliconas ni químicos pesados. Hidrata con total ligereza, refresca el cuero cabelludo, alivia irritaciones leves, alinea la cutícula, regula el pH y aporta antioxidantes, minerales y vitaminas botánicas que refuerzan la resistencia de la hebra.",
-          "items": []
-        }
-      ]
-    },
-    {
-      "id": "deep-care",
-      "nombre": "Deep Care",
-      "familia": "scalp-experiencia",
-      "foto": "FOTO-S02",
-      "subtitulo": "Scalp Facial · +18 pasos",
-      "descripcion": "¿Cuándo fue la última vez que limpiaste tu cuero cabelludo a profundidad? Si notas que tu cabello no crece o se siente estancado, la verdadera razón suele estar oculta bajo la superficie. Limpieza y renovación celular profunda diseñada para liberar tu cuero cabelludo de la asfixia folicular. Combina aparatología avanzada con activos para oxigenar, desinflamar y nutrir el folículo hasta el bulbo piloso, logrando un cabello fuerte y saludable, libre de metales pesados, tóxicos y acumulación.",
-      "datos": {
-        "Frecuencia recomendada": "Cuero cabelludo graso: cada 1 a 2 meses. Normal a seco: cada 3 a 4 meses."
-      },
-      "precio": null,
-      "reglas": {
-        "objetivo": [
-          "scalp"
-        ],
-        "patron": [
-          "liso",
-          "ondulado",
-          "rizado",
-          "afro"
-        ],
-        "estado": [
-          "sana",
-          "leve",
-          "danada",
-          "sos"
-        ],
-        "excluye": [
-          "embarazo",
-          "menor"
-        ]
-      },
-      "bloques": [
-        {
-          "titulo": "+18 Step Scalp Facial",
-          "items": [
-            "Scalp Analysis. Diagnóstico express con cámara de aumento para observar acumulación de residuos, el estado general de la piel y los folículos.",
-            "Quick Oiling. Preacondicionamiento y nutrición en seco con nuestro blend de 9 aceites orgánicos.",
-            "Meridian Physiotherapy Brush. Microestimulación y acupuntura eléctrica, termoterapia y fototerapia.",
-            "Charcoal Scrub. Pre limpieza profunda del cuero cabelludo con carbón activado: exfolia sin resecar la raíz.",
-            "Therapeutic Steam Mist. Ozonoterapia que relaja, potencia la absorción de los activos, hidrata y oxigena el cabello.",
-            "Relaxing Massage. Masaje rápido en cuello y espalda alta para relajar los músculos.",
-            "Scalp Bubble Detox. Limpieza con espuma y tensioactivos profesionales suaves, según el tipo de cuero cabelludo.",
-            "Galvanic Stick. Iontoforesis y desincrustación: dilata ligeramente los poros y activa la microcirculación.",
-            "Ultrasonic Scrubber. Extracción profunda e indolora; microvibraciones que activan la circulación y el drenaje linfático.",
-            "Hydropeeling. Succión suave para soltar grasa y residuos acumulados, como una vacuumterapia muy ligera.",
-            "Scalp Ampoule. Ampolla ligera que fortalece la raíz, estimula el cuero cabelludo y ayuda a reducir la caída.",
-            "Fiber Mask. Mascarilla hidrolipídica ligera o profunda, según el tipo de hebra.",
-            "Blue Light & Vibration Therapy. Pulverizador de luz azul y nanopartículas para una absorción completa de activos.",
-            "Spa Bed Relaxation. Experiencia sensorial en nuestra cama de masaje, con enjuague con arco de agua.",
-            "Red High Frequency. Desinfecta, activa la circulación y deja los folículos listos para absorber el tónico.",
-            "Ultrasonic Device. Energía de ondas acústicas y un ligero choque térmico que promueve la absorción.",
-            "Hair Growth Tonic. Tónico anticaída a base de biotina y algas marinas, aplicado con aerógrafo.",
-            "Scalp Re-diagnosis. Reevaluación del cuero cabelludo después del tratamiento."
-          ]
-        }
-      ],
-      "sellos": [
-        "No apto en embarazo y lactancia",
-        "No apto para menores de 18 años"
-      ],
-      "avisoEspecial": "La aparatología y la luz están contraindicadas en epilepsia, fotosensibilidad, afecciones cardíacas, procesos oncológicos activos, marcapasos o implantes metálicos craneofaciales. No se realiza con heridas abiertas, infecciones, caída activa en parches, enfermedades inflamatorias o cicatrizales, injertos recientes (menos de 6 meses) ni con extensiones desde la raíz."
-    },
-    {
-      "id": "cryobalance",
-      "nombre": "CryoBalance",
-      "familia": "scalp-experiencia",
-      "foto": "FOTO-S07",
-      "subtitulo": "Advanced Scalp Cooling Therapy",
-      "descripcion": "Terapia de frío para el cuero cabelludo, con dos protocolos según su tipo: uno calmante y reparador para el cuero cabelludo seco o sensible, y otro seborregulador para el cuero cabelludo graso.",
-      "datos": {
-        "Modalidad": "Sesión individual o pack de 4 sesiones.",
-        "Fase 1 · Activación": "4 sesiones (1 por semana).",
-        "Fase 2 · Mantenimiento": "1 sesión cada 15 a 30 días."
-      },
-      "precio": null,
-      "sellos": [
-        "No apto en embarazo y lactancia",
-        "No apto para menores de 18 años"
-      ],
-      "avisoEspecial": "La aparatología y la luz están contraindicadas en epilepsia, fotosensibilidad, afecciones cardíacas, procesos oncológicos activos, marcapasos o implantes metálicos craneofaciales. No se realiza con heridas abiertas, infecciones, caída activa en parches, enfermedades inflamatorias o cicatrizales, injertos recientes (menos de 6 meses) ni con extensiones desde la raíz.",
-      "bloques": [
-        {
-          "titulo": "Beneficios",
-          "items": [
-            "Control de la descamación y la caspa",
-            "Hidratación activa",
-            "Purificación del cabello",
-            "Estimulación folicular",
-            "Revitalización del cabello",
-            "Equilibrio del pH",
-            "Tonificación capilar",
-            "Activación sanguínea",
-            "Aumento del brillo y la suavidad"
-          ]
-        },
-        {
-          "titulo": "A · Barrier Reset",
-          "intro": "Hidratación y confort cutáneo. Indicado para cuero cabelludo seco, deshidratado o sensible (con descamación leve por resequedad).",
-          "items": [
-            "Crioterapia localizada. El frío tiene un efecto analgésico y antiinflamatorio inmediato: alivia la comezón y la tirantez, y sella la hidratación en las capas externas de la piel.",
-            "Luz LED ámbar. Reduce la rojez, desestresa la piel reactiva y estimula la reparación de la barrera cutánea sin generar calor ni resecar.",
-            "Activos reparadores. Aloe vera, caléndula, pantenol y centella asiática que calman la irritación, regulan el pH y devuelven el agua y la flexibilidad al cuero cabelludo.",
-            "Paso a paso: higiene y preparación · gel calmante + fototerapia LED ámbar · alta frecuencia roja · loción y ampolla hidratante · crioterapia."
-          ]
-        },
-        {
-          "titulo": "B · Sebum Balance",
-          "intro": "Freno sebáceo. Indicado para cuero cabelludo graso.",
-          "items": [
-            "Crioterapia localizada. El frío actúa como un astringente natural que contrae los poros dilatados y frena la glándula sebácea, sin alterar el pH ni provocar efecto rebote.",
-            "Exfoliación química y alta frecuencia. Peeling con ácido salicílico y zinc PCA que disuelve el tapón de grasa, mientras la alta frecuencia violeta desinfecta, controla la caspa y oxigena el folículo.",
-            "Activos seborreguladores. Fórmula dermocosmética para pieles grasas, a base de hamamelis y extracto de limón.",
-            "Paso a paso: peeling capilar · higiene y preparación · alta frecuencia violeta · loción y ampolla seborreguladora · crioterapia."
-          ]
-        }
-      ],
-      "reglas": {
-        "objetivo": [
-          "scalp"
-        ],
-        "patron": [
-          "liso",
-          "ondulado",
-          "rizado",
-          "afro"
-        ],
-        "estado": [
-          "sana",
-          "leve",
-          "danada",
-          "sos"
-        ],
-        "excluye": [
-          "embarazo",
-          "menor"
-        ]
-      }
-    },
-    {
-      "id": "root-awakening",
-      "nombre": "Root Awakening",
-      "familia": "scalp-experiencia",
-      "foto": "FOTO-S06",
-      "subtitulo": "Prevención anticaída",
-      "descripcion": "Terapia que combina nuestra línea botánica, estimulación manual y tecnología avanzada para limpiar, oxigenar y fortalecer el folículo desde la raíz.",
-      "resultado": "Un ecosistema capilar en equilibrio, con la raíz más fuerte y el cabello con más vitalidad.",
-      "idealPara": "Prevenir o frenar la caída leve por estrés o procesos químicos, y revitalizar el cuero cabelludo.",
-      "datos": {
-        "Modalidad": "Sesión individual o pack de 4 sesiones.",
-        "Fase 1 · Activación": "6 a 8 sesiones (1 por semana).",
-        "Fase 2 · Mantenimiento": "1 sesión cada 3 a 4 semanas."
-      },
-      "precio": null,
-      "reglas": {
-        "objetivo": [
-          "scalp"
-        ],
-        "patron": [
-          "liso",
-          "ondulado",
-          "rizado",
-          "afro"
-        ],
-        "estado": [
-          "sana",
-          "leve",
-          "danada"
-        ],
-        "excluye": [
-          "embarazo",
-          "menor"
-        ]
-      },
-      "sellos": [
-        "No apto en embarazo y lactancia",
-        "No apto para menores de 18 años"
-      ],
-      "avisoEspecial": "La aparatología y la luz están contraindicadas en epilepsia, fotosensibilidad, afecciones cardíacas, procesos oncológicos activos, marcapasos o implantes metálicos craneofaciales. No se realiza con heridas abiertas, infecciones, caída activa en parches, enfermedades inflamatorias o cicatrizales, injertos recientes (menos de 6 meses) ni con extensiones desde la raíz."
-    },
-    {
-      "id": "diagnostico-ia",
-      "nombre": "Diagnóstico Capilar con IA",
-      "familia": "scalp-experiencia",
-      "foto": "FOTO-A04",
-      "subtitulo": "El estado real del cuero cabelludo y la salud de los folículos",
-      "descripcion": "Diagnóstico personalizado para conocer el estado real del cuero cabelludo y la salud de los folículos. Combinamos la tecnología de visión aumentada de un capilógrafo digital de alta definición, apoyado con IA (inteligencia artificial), junto con la evaluación y asesoría de nuestros profesionales. Recibe el reporte de la sesión por WhatsApp.",
-      "datos": {},
-      "precio": null,
-      "destacado": true,
-      "avisoEspecial": "Aviso de rigor técnico. Este es un servicio de análisis cosmetológico preventivo. El reporte de IA y la asesoría profesional sirven como guía de cuidado cosmetológico y no reemplazan una consulta, diagnóstico ni tratamiento médico o dermatológico.",
-      "reglas": {
-        "objetivo": [
-          "scalp",
-          "grosor",
-          "reparar",
-          "nutrir",
-          "alisar",
-          "frizz",
-          "color"
-        ],
-        "patron": [
-          "liso",
-          "ondulado",
-          "rizado",
-          "afro"
-        ],
-        "estado": [
-          "sana",
-          "leve",
-          "danada",
-          "sos"
-        ],
-        "excluye": []
-      }
-    },
-    {
-      "id": "boosters",
-      "nombre": "Boosters",
-      "familia": "scalp-experiencia",
-      "foto": "FOTO-S08",
-      "subtitulo": "Scalp-on · Nutrición instantánea del cuero cabelludo",
-      "descripcion": "Tratamiento de nutrición instantánea que entrega activos concentrados directamente en el cuero cabelludo según las necesidades específicas de tu piel.",
-      "datos": {
-        "Plan de mantenimiento": "2 sesiones por semana."
-      },
-      "precio": null,
-      "sellos": [
-        "No apto en embarazo y lactancia",
-        "No apto para menores de 18 años"
-      ],
-      "avisoEspecial": "La aparatología y la luz están contraindicadas en epilepsia, fotosensibilidad, afecciones cardíacas, procesos oncológicos activos, marcapasos o implantes metálicos craneofaciales. No se realiza con heridas abiertas, infecciones, caída activa en parches, enfermedades inflamatorias o cicatrizales, injertos recientes (menos de 6 meses) ni con extensiones desde la raíz.",
-      "bloques": [
-        {
-          "titulo": "Cóctel de activos",
-          "items": [
-            "Hidratante: anticaspa, alivio y suavidad.",
-            "Prevención antioxidante: juventud, prevención de canas y protección UV.",
-            "Fortalecedor: prevención de la caída y regeneración del tejido."
-          ]
-        },
-        {
-          "titulo": "Inducción con corriente galvánica y luz LED",
-          "items": [
-            "Microcorrientes que estimulan el cuero cabelludo y mejoran la absorción del producto, más luz LED adaptada a tu objetivo (estimulante, calmante o regeneradora) para fijar los beneficios."
-          ]
-        }
-      ],
-      "reglas": {
-        "objetivo": [
-          "scalp"
-        ],
-        "patron": [
-          "liso",
-          "ondulado",
-          "rizado",
-          "afro"
-        ],
-        "estado": [
-          "sana",
-          "leve",
-          "danada",
-          "sos"
-        ],
-        "excluye": [
-          "embarazo",
-          "menor"
-        ]
-      }
-    },
-    {
-      "id": "scrub-me",
-      "nombre": "Scrub Me",
-      "familia": "scalp-experiencia",
-      "foto": "FOTO-S09",
-      "subtitulo": "Scalp-on · Peeling capilar",
-      "descripcion": "Peeling capilar que elimina células muertas, exceso de grasa y residuos acumulados que obstruyen los folículos. Purifica el cuero cabelludo, favorece su limpieza y lo prepara para recibir mejor los tratamientos posteriores. Se recomienda como paso previo a cualquier tratamiento capilar, o como complemento a Deep Care y CryoBalance.",
-      "datos": {
-        "Cuero cabelludo graso o con tendencia a la caspa": "Cada 15 días, para controlar el exceso de sebo y evitar la saturación del folículo.",
-        "Cuero cabelludo normal": "Cada 30 días, como ritual de renovación celular y limpieza profunda rápida."
-      },
-      "precio": null,
-      "sellos": [
-        "No apto en embarazo y lactancia",
-        "No apto para menores de 18 años"
-      ],
-      "avisoEspecial": "No se recomienda en cuero cabelludo seco, tirante o sensible.",
-      "reglas": {
-        "objetivo": [
-          "scalp"
-        ],
-        "patron": [
-          "liso",
-          "ondulado",
-          "rizado",
-          "afro"
-        ],
-        "estado": [
-          "sana",
-          "leve",
-          "danada",
-          "sos"
-        ],
-        "excluye": [
-          "embarazo",
-          "menor"
-        ]
       }
     },
     {
@@ -1421,6 +1050,377 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cryobalance",
+      "nombre": "CryoBalance",
+      "familia": "scalp-rootlounge",
+      "foto": "FOTO-S07",
+      "subtitulo": "Advanced Scalp Cooling Therapy",
+      "descripcion": "Terapia de frío para el cuero cabelludo, con dos protocolos según su tipo: uno calmante y reparador para el cuero cabelludo seco o sensible, y otro seborregulador para el cuero cabelludo graso.",
+      "datos": {
+        "Modalidad": "Sesión individual o pack de 4 sesiones.",
+        "Fase 1 · Activación": "4 sesiones (1 por semana).",
+        "Fase 2 · Mantenimiento": "1 sesión cada 15 a 30 días."
+      },
+      "precio": null,
+      "sellos": [
+        "No apto en embarazo y lactancia",
+        "No apto para menores de 18 años"
+      ],
+      "avisoEspecial": "La aparatología y la luz están contraindicadas en epilepsia, fotosensibilidad, afecciones cardíacas, procesos oncológicos activos, marcapasos o implantes metálicos craneofaciales. No se realiza con heridas abiertas, infecciones, caída activa en parches, enfermedades inflamatorias o cicatrizales, injertos recientes (menos de 6 meses) ni con extensiones desde la raíz.",
+      "bloques": [
+        {
+          "titulo": "Beneficios",
+          "items": [
+            "Control de la descamación y la caspa",
+            "Hidratación activa",
+            "Purificación del cabello",
+            "Estimulación folicular",
+            "Revitalización del cabello",
+            "Equilibrio del pH",
+            "Tonificación capilar",
+            "Activación sanguínea",
+            "Aumento del brillo y la suavidad"
+          ]
+        },
+        {
+          "titulo": "A · Barrier Reset",
+          "intro": "Hidratación y confort cutáneo. Indicado para cuero cabelludo seco, deshidratado o sensible (con descamación leve por resequedad).",
+          "items": [
+            "Crioterapia localizada. El frío tiene un efecto analgésico y antiinflamatorio inmediato: alivia la comezón y la tirantez, y sella la hidratación en las capas externas de la piel.",
+            "Luz LED ámbar. Reduce la rojez, desestresa la piel reactiva y estimula la reparación de la barrera cutánea sin generar calor ni resecar.",
+            "Activos reparadores. Aloe vera, caléndula, pantenol y centella asiática que calman la irritación, regulan el pH y devuelven el agua y la flexibilidad al cuero cabelludo.",
+            "Paso a paso: higiene y preparación · gel calmante + fototerapia LED ámbar · alta frecuencia roja · loción y ampolla hidratante · crioterapia."
+          ]
+        },
+        {
+          "titulo": "B · Sebum Balance",
+          "intro": "Freno sebáceo. Indicado para cuero cabelludo graso.",
+          "items": [
+            "Crioterapia localizada. El frío actúa como un astringente natural que contrae los poros dilatados y frena la glándula sebácea, sin alterar el pH ni provocar efecto rebote.",
+            "Exfoliación química y alta frecuencia. Peeling con ácido salicílico y zinc PCA que disuelve el tapón de grasa, mientras la alta frecuencia violeta desinfecta, controla la caspa y oxigena el folículo.",
+            "Activos seborreguladores. Fórmula dermocosmética para pieles grasas, a base de hamamelis y extracto de limón.",
+            "Paso a paso: peeling capilar · higiene y preparación · alta frecuencia violeta · loción y ampolla seborreguladora · crioterapia."
+          ]
+        }
+      ],
+      "reglas": {
+        "objetivo": [
+          "scalp"
+        ],
+        "patron": [
+          "liso",
+          "ondulado",
+          "rizado",
+          "afro"
+        ],
+        "estado": [
+          "sana",
+          "leve",
+          "danada",
+          "sos"
+        ],
+        "excluye": [
+          "embarazo",
+          "menor"
+        ]
+      }
+    },
+    {
+      "id": "deep-care",
+      "nombre": "Deep Care",
+      "familia": "scalp-rootlounge",
+      "foto": "FOTO-S02",
+      "subtitulo": "Scalp Facial · +18 pasos",
+      "descripcion": "¿Cuándo fue la última vez que limpiaste tu cuero cabelludo a profundidad? Si notas que tu cabello no crece o se siente estancado, la verdadera razón suele estar oculta bajo la superficie. Limpieza y renovación celular profunda diseñada para liberar tu cuero cabelludo de la asfixia folicular. Combina aparatología avanzada con activos para oxigenar, desinflamar y nutrir el folículo hasta el bulbo piloso, logrando un cabello fuerte y saludable, libre de metales pesados, tóxicos y acumulación.",
+      "datos": {
+        "Frecuencia recomendada": "Cuero cabelludo graso: cada 1 a 2 meses. Normal a seco: cada 3 a 4 meses."
+      },
+      "precio": null,
+      "reglas": {
+        "objetivo": [
+          "scalp"
+        ],
+        "patron": [
+          "liso",
+          "ondulado",
+          "rizado",
+          "afro"
+        ],
+        "estado": [
+          "sana",
+          "leve",
+          "danada",
+          "sos"
+        ],
+        "excluye": [
+          "embarazo",
+          "menor"
+        ]
+      },
+      "bloques": [
+        {
+          "titulo": "+18 Step Scalp Facial",
+          "items": [
+            "Scalp Analysis. Diagnóstico express con cámara de aumento para observar acumulación de residuos, el estado general de la piel y los folículos.",
+            "Quick Oiling. Preacondicionamiento y nutrición en seco con nuestro blend de 9 aceites orgánicos.",
+            "Meridian Physiotherapy Brush. Microestimulación y acupuntura eléctrica, termoterapia y fototerapia.",
+            "Charcoal Scrub. Pre limpieza profunda del cuero cabelludo con carbón activado: exfolia sin resecar la raíz.",
+            "Therapeutic Steam Mist. Ozonoterapia que relaja, potencia la absorción de los activos, hidrata y oxigena el cabello.",
+            "Relaxing Massage. Masaje rápido en cuello y espalda alta para relajar los músculos.",
+            "Scalp Bubble Detox. Limpieza con espuma y tensioactivos profesionales suaves, según el tipo de cuero cabelludo.",
+            "Galvanic Stick. Iontoforesis y desincrustación: dilata ligeramente los poros y activa la microcirculación.",
+            "Ultrasonic Scrubber. Extracción profunda e indolora; microvibraciones que activan la circulación y el drenaje linfático.",
+            "Hydropeeling. Succión suave para soltar grasa y residuos acumulados, como una vacuumterapia muy ligera.",
+            "Scalp Ampoule. Ampolla ligera que fortalece la raíz, estimula el cuero cabelludo y ayuda a reducir la caída.",
+            "Fiber Mask. Mascarilla hidrolipídica ligera o profunda, según el tipo de hebra.",
+            "Blue Light & Vibration Therapy. Pulverizador de luz azul y nanopartículas para una absorción completa de activos.",
+            "Spa Bed Relaxation. Experiencia sensorial en nuestra cama de masaje, con enjuague con arco de agua.",
+            "Red High Frequency. Desinfecta, activa la circulación y deja los folículos listos para absorber el tónico.",
+            "Ultrasonic Device. Energía de ondas acústicas y un ligero choque térmico que promueve la absorción.",
+            "Hair Growth Tonic. Tónico anticaída a base de biotina y algas marinas, aplicado con aerógrafo.",
+            "Scalp Re-diagnosis. Reevaluación del cuero cabelludo después del tratamiento."
+          ]
+        }
+      ],
+      "sellos": [
+        "No apto en embarazo y lactancia",
+        "No apto para menores de 18 años"
+      ],
+      "avisoEspecial": "La aparatología y la luz están contraindicadas en epilepsia, fotosensibilidad, afecciones cardíacas, procesos oncológicos activos, marcapasos o implantes metálicos craneofaciales. No se realiza con heridas abiertas, infecciones, caída activa en parches, enfermedades inflamatorias o cicatrizales, injertos recientes (menos de 6 meses) ni con extensiones desde la raíz."
+    },
+    {
+      "id": "root-awakening",
+      "nombre": "Root Awakening",
+      "familia": "scalp-experiencia",
+      "foto": "FOTO-S06",
+      "subtitulo": "Prevención anticaída",
+      "descripcion": "Terapia que combina nuestra línea botánica, estimulación manual y tecnología avanzada para limpiar, oxigenar y fortalecer el folículo desde la raíz.",
+      "resultado": "Un ecosistema capilar en equilibrio, con la raíz más fuerte y el cabello con más vitalidad.",
+      "idealPara": "Prevenir o frenar la caída leve por estrés o procesos químicos, y revitalizar el cuero cabelludo.",
+      "datos": {
+        "Modalidad": "Sesión individual o pack de 4 sesiones.",
+        "Fase 1 · Activación": "6 a 8 sesiones (1 por semana).",
+        "Fase 2 · Mantenimiento": "1 sesión cada 3 a 4 semanas."
+      },
+      "precio": null,
+      "reglas": {
+        "objetivo": [
+          "scalp"
+        ],
+        "patron": [
+          "liso",
+          "ondulado",
+          "rizado",
+          "afro"
+        ],
+        "estado": [
+          "sana",
+          "leve",
+          "danada"
+        ],
+        "excluye": [
+          "embarazo",
+          "menor"
+        ]
+      },
+      "sellos": [
+        "No apto en embarazo y lactancia",
+        "No apto para menores de 18 años"
+      ],
+      "avisoEspecial": "La aparatología y la luz están contraindicadas en epilepsia, fotosensibilidad, afecciones cardíacas, procesos oncológicos activos, marcapasos o implantes metálicos craneofaciales. No se realiza con heridas abiertas, infecciones, caída activa en parches, enfermedades inflamatorias o cicatrizales, injertos recientes (menos de 6 meses) ni con extensiones desde la raíz."
+    },
+    {
+      "id": "reconnect",
+      "nombre": "(Re)Connect Head Spa",
+      "familia": "scalp-experiencia",
+      "foto": "FOTO-S01",
+      "subtitulo": "Sensory Head Spa & Soul Reset · Servicio premium de 90 minutos",
+      "descripcion": "¿Buscas una experiencia de bienestar y desconexión, infusión profunda de activos y una renovación total para tu fibra capilar? Este ritual es para ti.",
+      "datos": {
+        "Duración": "90 minutos"
+      },
+      "precio": null,
+      "reglas": {
+        "objetivo": [
+          "scalp",
+          "nutrir"
+        ],
+        "patron": [
+          "liso",
+          "ondulado",
+          "rizado",
+          "afro"
+        ],
+        "estado": [
+          "sana",
+          "leve",
+          "danada",
+          "sos"
+        ],
+        "excluye": []
+      },
+      "bloques": [
+        {
+          "titulo": "La experiencia, paso a paso",
+          "items": [
+            "Experiencia sensorial & sonoterapia",
+            "Ritual facial purificante & masaje de relajación",
+            "Higiene profunda & reflexología craneal",
+            "Vaporización con ozonoterapia",
+            "Masaje corporal multizona",
+            "Hidroterapia coreana (arco de agua) + baño herbal",
+            "Secado de confort (rápido)",
+            "Bebida de especialidad & snack",
+            "Infusión de activos biotecnológicos"
+          ]
+        },
+        {
+          "titulo": "5 beneficios",
+          "items": [
+            "Desconexión absoluta & alivio del estrés",
+            "Bioestimulación capilar avanzada",
+            "Alivio de migrañas & tensión craneal",
+            "Oxigenación & detox del cuero cabelludo",
+            "Fuerza, nutrición & escudo antiquiebre"
+          ]
+        },
+        {
+          "titulo": "Herbal Hair Rinse",
+          "intro": "Un baño herbal capilar es una infusión botánica concentrada que se aplica sobre el cuero cabelludo y el cabello después del lavado, como un ritual ancestral para restaurar la salud capilar sin saturar la fibra con siliconas ni químicos pesados. Hidrata con total ligereza, refresca el cuero cabelludo, alivia irritaciones leves, alinea la cutícula, regula el pH y aporta antioxidantes, minerales y vitaminas botánicas que refuerzan la resistencia de la hebra.",
+          "items": []
+        }
+      ]
+    },
+    {
+      "id": "diagnostico-ia",
+      "nombre": "Diagnóstico Capilar con IA",
+      "familia": "scalp-ons",
+      "foto": "FOTO-A04",
+      "subtitulo": "El estado real del cuero cabelludo y la salud de los folículos",
+      "descripcion": "Diagnóstico personalizado para conocer el estado real del cuero cabelludo y la salud de los folículos. Combinamos la tecnología de visión aumentada de un capilógrafo digital de alta definición, apoyado con IA (inteligencia artificial), junto con la evaluación y asesoría de nuestros profesionales. Recibe el reporte de la sesión por WhatsApp.",
+      "datos": {},
+      "precio": null,
+      "destacado": true,
+      "avisoEspecial": "Aviso de rigor técnico. Este es un servicio de análisis cosmetológico preventivo. El reporte de IA y la asesoría profesional sirven como guía de cuidado cosmetológico y no reemplazan una consulta, diagnóstico ni tratamiento médico o dermatológico.",
+      "reglas": {
+        "objetivo": [
+          "scalp",
+          "grosor",
+          "reparar",
+          "nutrir",
+          "alisar",
+          "frizz",
+          "color"
+        ],
+        "patron": [
+          "liso",
+          "ondulado",
+          "rizado",
+          "afro"
+        ],
+        "estado": [
+          "sana",
+          "leve",
+          "danada",
+          "sos"
+        ],
+        "excluye": []
+      }
+    },
+    {
+      "id": "boosters",
+      "nombre": "Boosters",
+      "familia": "scalp-ons",
+      "foto": "FOTO-S08",
+      "subtitulo": "Scalp-on · Nutrición instantánea del cuero cabelludo",
+      "descripcion": "Tratamiento de nutrición instantánea que entrega activos concentrados directamente en el cuero cabelludo según las necesidades específicas de tu piel.",
+      "datos": {
+        "Plan de mantenimiento": "2 sesiones por semana."
+      },
+      "precio": null,
+      "sellos": [
+        "No apto en embarazo y lactancia",
+        "No apto para menores de 18 años"
+      ],
+      "avisoEspecial": "La aparatología y la luz están contraindicadas en epilepsia, fotosensibilidad, afecciones cardíacas, procesos oncológicos activos, marcapasos o implantes metálicos craneofaciales. No se realiza con heridas abiertas, infecciones, caída activa en parches, enfermedades inflamatorias o cicatrizales, injertos recientes (menos de 6 meses) ni con extensiones desde la raíz.",
+      "bloques": [
+        {
+          "titulo": "Cóctel de activos",
+          "items": [
+            "Hidratante: anticaspa, alivio y suavidad.",
+            "Prevención antioxidante: juventud, prevención de canas y protección UV.",
+            "Fortalecedor: prevención de la caída y regeneración del tejido."
+          ]
+        },
+        {
+          "titulo": "Inducción con corriente galvánica y luz LED",
+          "items": [
+            "Microcorrientes que estimulan el cuero cabelludo y mejoran la absorción del producto, más luz LED adaptada a tu objetivo (estimulante, calmante o regeneradora) para fijar los beneficios."
+          ]
+        }
+      ],
+      "reglas": {
+        "objetivo": [
+          "scalp"
+        ],
+        "patron": [
+          "liso",
+          "ondulado",
+          "rizado",
+          "afro"
+        ],
+        "estado": [
+          "sana",
+          "leve",
+          "danada",
+          "sos"
+        ],
+        "excluye": [
+          "embarazo",
+          "menor"
+        ]
+      }
+    },
+    {
+      "id": "scrub-me",
+      "nombre": "Scrub Me",
+      "familia": "scalp-ons",
+      "foto": "FOTO-S09",
+      "subtitulo": "Scalp-on · Peeling capilar",
+      "descripcion": "Peeling capilar que elimina células muertas, exceso de grasa y residuos acumulados que obstruyen los folículos. Purifica el cuero cabelludo, favorece su limpieza y lo prepara para recibir mejor los tratamientos posteriores. Se recomienda como paso previo a cualquier tratamiento capilar, o como complemento a Deep Care y CryoBalance.",
+      "datos": {
+        "Cuero cabelludo graso o con tendencia a la caspa": "Cada 15 días, para controlar el exceso de sebo y evitar la saturación del folículo.",
+        "Cuero cabelludo normal": "Cada 30 días, como ritual de renovación celular y limpieza profunda rápida."
+      },
+      "precio": null,
+      "sellos": [
+        "No apto en embarazo y lactancia",
+        "No apto para menores de 18 años"
+      ],
+      "avisoEspecial": "No se recomienda en cuero cabelludo seco, tirante o sensible.",
+      "reglas": {
+        "objetivo": [
+          "scalp"
+        ],
+        "patron": [
+          "liso",
+          "ondulado",
+          "rizado",
+          "afro"
+        ],
+        "estado": [
+          "sana",
+          "leve",
+          "danada",
+          "sos"
+        ],
+        "excluye": [
+          "embarazo",
+          "menor"
+        ]
+      }
     }
   ],
   "mensajes_sin_resultado": {

@@ -89,48 +89,63 @@ CATEGORIAS = [
     dict(slug="tratamientos", seo_cat="Tratamientos y reparación", familia="fiber-ritual", marca="BRAVA FIBER",
          nombre="The Ritual Menu", corto="The Ritual Menu",
          buscado="Tratamientos capilares", eje="fiber",
-         titular="Tratamientos y reparación.<br><em>De medios a puntas.</em>",
+         titular="Tratamientos y reparación.<br><em>The Ritual Menu.</em>",
          bajada="Tratamientos de reparación e hidratación de la fibra, en Colina "
                 "Campestre, Bogotá. @@P_RIT@@ rituales para devolverle a la hebra lo que "
                 "el desgaste le quitó.",
-         titulo="Tratamientos de reparación capilar en Bogotá · BRAVA Hair Lab",
+         titulo="The Ritual Menu: reparación capilar en Bogotá · BRAVA Hair Lab",
          desc="Los @@N_RIT@@ rituales de tratamiento y reparación capilar de BRAVA Hair Lab, "
               "en Bogotá. Hidratación, nutrición, brillo y fuerza para la fibra.",
          ratio="1:1"),
-    dict(slug="head-spa", seo_cat="Spa capilar", familia="scalp-experiencia", marca="BRAVA SCALP",
-         nombre="Experiencias y cuidado del cuero cabelludo", corto="Experiencias",
+    dict(slug="head-spa", seo_cat="Protocolos en cabina", familia="scalp-experiencia", marca="BRAVA SCALP",
+         nombre="Protocolos en cabina", corto="Protocolos en cabina",
          buscado="Spa capilar", eje="scalp",
-         titular="Spa capilar.<br><em>Salud desde la raíz.</em>",
-         bajada="Spa capilar y cuidado del cuero cabelludo, en Colina Campestre, Bogotá. "
-                "Experiencias, protocolos en cabina y scalp-ons, cosméticos y no "
+         titular="Protocolos en cabina.<br><em>In my self scalp era.</em>",
+         bajada="Head spa y prevención de la caída leve, en Colina Campestre, Bogotá. "
+                "Dos protocolos completos para el cuero cabelludo, cosméticos y no "
                 "médicos.",
-         titulo="Spa capilar en Bogotá · BRAVA Hair Lab",
-         desc="Los @@N_SPA@@ servicios de spa capilar y cuidado del cuero cabelludo de "
-              "BRAVA Hair Lab, en Bogotá: head spa, scalp facial, crioterapia y scalp-ons.",
+         titulo="Head spa y protocolos en cabina en Bogotá · BRAVA Hair Lab",
+         desc="Los @@N_SPA@@ protocolos en cabina de BRAVA Hair Lab, en Bogotá: "
+              "(Re)Connect Head Spa y Root Awakening, para el cuero cabelludo.",
          ratio="3:2"),
-    dict(slug="caida", seo_cat="Caída y fortalecimiento", familia="scalp-rootlounge", marca="BRAVA SCALP",
+    dict(slug="caida", seo_cat="Root Lounge", familia="scalp-rootlounge", marca="BRAVA SCALP",
          nombre="Root Lounge", corto="Root Lounge",
          buscado="Caída y fortalecimiento", eje="scalp",
-         titular="Caída y fortalecimiento.<br><em>Desde la raíz.</em>",
-         bajada="La salud, la fuerza y la calidad del cabello nacen en el folículo. "
-                "Bioestimulación cosmética no invasiva para su entorno.",
-         titulo="Caída del cabello en Bogotá · BRAVA Hair Lab",
+         titular="Root Lounge.<br><em>Rooted in Care.</em>",
+         bajada="Caída y fortalecimiento, en Colina Campestre, Bogotá. Bioestimulación "
+                "cosmética del folículo, sin agujas y sin tiempo de recuperación.",
+         titulo="Root Lounge: caída del cabello en Bogotá · BRAVA Hair Lab",
          desc="Los @@N_CAIDA@@ protocolos de BRAVA Hair Lab para caída y fortalecimiento, en "
-              "Bogotá. Bioestimulación cosmética del cuero cabelludo, no médica.",
+              "Bogotá: BioStim, BioLED, CryoBalance y Deep Care. Cosmético, no médico.",
          ratio="4:5"),
-    dict(slug="complementarios", seo_cat="Complementarios", familia="addon", marca="",
+    dict(slug="scalp-ons", seo_cat="Scalp-ons", familia="scalp-ons", marca="BRAVA SCALP",
+         nombre="Scalp-ons", corto="Scalp-ons",
+         buscado="Diagnóstico y add-ons", eje="scalp",
+         titular="Scalp-ons.<br><em>Suman o van solos.</em>",
+         bajada="Diagnóstico con IA, boosters y exfoliación del cuero cabelludo, en Colina "
+                "Campestre, Bogotá. Como add-on de tu cita o como sesión independiente.",
+         titulo="Diagnóstico capilar con IA y scalp-ons en Bogotá · BRAVA Hair Lab",
+         desc="Los @@N_ONS@@ scalp-ons de BRAVA Hair Lab, en Bogotá: diagnóstico capilar "
+              "con IA, boosters y Scrub Me. Como add-on o sesión independiente.",
+         ratio="1:1"),
+    dict(slug="complementarios", seo_cat="Lab Essentials", familia="addon", marca="",
          nombre="Lab Essentials", corto="Lab Essentials",
          buscado="Complementos", eje="fiber",
-         titular="Complementarios.<br><em>Suman a tu protocolo.</em>",
-         bajada="Se suman a cualquier protocolo para ajustar el resultado a tu "
-                "diagnóstico.",
-         titulo="Brushing, oiling y corte de puntas en Bogotá · BRAVA Hair Lab",
+         titular="Lab Essentials.<br><em>Cuidado y styling.</em>",
+         bajada="Servicios esenciales para mantener, potenciar o complementar tu "
+                "rutina capilar.",
+         titulo="Lab Essentials: brushing, oiling y puntas en Bogotá · BRAVA Hair Lab",
          desc="Los @@N_ADDON@@ complementarios de BRAVA Hair Lab, en Bogotá: oiling, corte "
               "de puntas, brushing, ondas y diagnóstico de la fibra. Se suman a "
               "cualquier protocolo.",
          ratio="1:1", unidad="complementarios"),
 ]
 POR_FAMILIA = {c["familia"]: c for c in CATEGORIAS}
+# El orden del libro: BRAVA FIBER completo (Lab Essentials incluido) y después
+# BRAVA SCALP en sus tres grupos. Manda en la portada y en las páginas de eje.
+ORDEN_LIBRO = ["alisados", "reposicion-aminoacidos", "bravatox", "tratamientos",
+               "complementarios", "caida", "head-spa", "scalp-ons"]
+CATEGORIAS.sort(key=lambda c: ORDEN_LIBRO.index(c["slug"]))
 RUTA_CAT = {c["slug"]: "/servicios/%s/" % c["slug"] for c in CATEGORIAS}
 
 # Tres protocolos se escriben en la dirección distinto de como se llaman en el
@@ -256,8 +271,8 @@ def nav(actual):
     # En Scalp manda Root Lounge y debajo van las cuatro Experiencias sueltas,
     # que es el orden del encargo; en CATEGORIAS head-spa va antes.
     ORDEN_MENU = ["alisados", "reposicion-aminoacidos", "bravatox", "tratamientos",
-                  "complementarios", "caida", "head-spa"]
-    SUELTA = "head-spa"
+                  "complementarios", "caida", "head-spa", "scalp-ons"]
+    SUELTA = None
 
     def linea(c, n):
         return ('            <a class="nav-cat-t" href="%s"><span class="nav-cat-n">%s</span>'
@@ -538,6 +553,7 @@ def calcula_cifras(protos):
         "ADDON": por_fam.get("addon", 0),
         "RIT": por_fam.get("fiber-ritual", 0),
         "SPA": por_fam.get("scalp-experiencia", 0),
+        "ONS": por_fam.get("scalp-ons", 0),
     }
     for k, n in valores.items():
         # Delante de un sustantivo masculino "uno" se apocopa: "treinta y un
@@ -598,24 +614,27 @@ PORTADA = {
                            "y le devuelve su aspecto joven: más grosor, firmeza y control "
                            "del frizz, sin cambiar tu textura natural.",
                      foto="Bravatox: plano ancho del sellado sobre la hebra."),
-    "tratamientos": dict(sobre="De medios a puntas", cod="FOTO-22",
-                         texto="La belleza y la salud visible de tu cabello se defienden "
-                               "de medios a puntas. En BRAVA nos especializamos en la "
-                               "arquitectura, nutrición y preservación de la fibra.",
+    "tratamientos": dict(sobre="The Ritual Menu", cod="FOTO-22",
+                         texto="No aplicamos simples mascarillas: restauramos la "
+                               "arquitectura de la fibra. La fórmula se confirma a partir "
+                               "de un diagnóstico previo.",
                          foto="Tratamientos: plano ancho de un ritual en ejecución."),
-    "head-spa": dict(sobre="Salud desde la raíz", cod="FOTO-23",
-                     texto="Un cabello extraordinario comienza desde la raíz. Experiencias "
-                           "largas sobre el cuero cabelludo, en el silencio del Piso 2.",
-                     foto="Spa capilar: plano ancho del Piso 2, cabina privada, luz tenue."),
-    "caida": dict(sobre="Desde el folículo", cod="FOTO-24",
-                  texto="La salud, la fuerza y la calidad del cabello nacen en el folículo, "
-                        "y es allí donde centramos nuestra innovación. Cuidado cosmético, "
-                        "nunca médico.",
-                  foto="Caída: plano ancho de una sesión de bioestimulación."),
-    "complementarios": dict(sobre="Suman a tu protocolo", cod="FOTO-25",
-                            texto="Se suman a cualquier protocolo para ajustar el resultado a tu "
-                                  "diagnóstico.",
-                            foto="Complementarios: plano ancho de un add-on en ejecución."),
+    "complementarios": dict(sobre="Cuidado y styling", cod="FOTO-25",
+                            texto="Servicios esenciales para mantener, potenciar o "
+                                  "complementar tu rutina capilar y tu experiencia en el Lab.",
+                            foto="Lab Essentials: plano ancho de un oiling o un brushing."),
+    "caida": dict(sobre="Caída y fortalecimiento", cod="FOTO-24",
+                  texto="Rooted in Care. Bioestimulación del folículo de alta tecnología: "
+                        "sin agujas, sin tiempo de recuperación y libre de dolor.",
+                  foto="Root Lounge: plano ancho de una sesión de bioestimulación."),
+    "head-spa": dict(sobre="In my self scalp era", cod="FOTO-23",
+                     texto="Root Awakening y (Re)Connect Head Spa: dos protocolos completos "
+                           "en cabina para el cuero cabelludo.",
+                     foto="Protocolos en cabina: Piso 2, cabina privada, luz tenue."),
+    "scalp-ons": dict(sobre="Add-on o sesión independiente", cod="FOTO-28",
+                      texto="Diagnóstico con IA, boosters y exfoliación del cuero cabelludo. "
+                            "Suman a tu cita o van solos.",
+                      foto="Scalp-ons: el capilógrafo digital sobre el cuero cabelludo."),
 }
 
 
@@ -657,8 +676,8 @@ def banda_familias(protos):
 <section class="seccion familias" id="catalogo">
   <div class="wrap">
     <header class="seccion-cab">
-      <p class="eyebrow reveal">Protocolos</p>
-      <h2 class="titulo titulo-c" data-split="lines">Alineación, tratamientos y spa capilar.<br><em>@@P_TOTAL@@ protocolos.</em></h2>
+      <h2 class="titulo titulo-c fam-titulo-h" data-split="lines">@@P_TOTAL@@ protocolos.<br><em>De la raíz a las puntas.</em></h2>
+      <p class="parrafo centro reveal">Alineación, reposición, Bravatox, rituales, Lab Essentials y el cuidado del cuero cabelludo.</p>
     </header>
 
     <div class="fam-bloques" data-familias>
@@ -827,32 +846,61 @@ def pagina_categoria(c, protos, contexto):
 # ni de los bloques de contexto del catálogo: si las tres dicen lo mismo,
 # compiten entre ellas en el buscador.
 EJES = {
+ # Libro, págs. 19 y 20: la descripción de BRAVA FIBER vive solo aquí.
  "fiber": dict(
    ruta="/servicios/fiber/", et="BRAVA FIBER",
    titular="Tratamientos para la fibra capilar.<br><em>De medios a puntas.</em>",
-   entrada="Lo que ya salió de la raíz no vuelve a crecer: solo conserva lo que se le "
-           "devuelve desde fuera. Los procesos químicos, el calor, la fricción y el "
-           "entorno la van gastando, y una hebra gastada se afina y se parte. Aquí se "
-           "trabaja su estructura, su nutrición y su resistencia.",
-   pie="@@P_FIBER@@ protocolos: alineación molecular, reposición de aminoácidos, "
-       "Bravatox, rituales de reparación y los complementos que los sostienen "
-       "entre una cita y la siguiente.",
-   titulo="Tratamientos para la fibra capilar en Bogotá · BRAVA Hair Lab",
+   entrada=["La belleza y la salud visible de tu cabello se defienden y lucen de medios "
+            "a puntas. La hebra es una estructura expuesta que, aunque nazca de un "
+            "folículo fuerte, enfrenta un desgaste continuo: procesos químicos, calor "
+            "térmico, fricción mecánica y la agresión del entorno. Sin la protección "
+            "adecuada, la fibra se afina, pierde sus componentes vitales y termina por "
+            "quebrarse.",
+            "El tallo capilar es tejido biológicamente inactivo: no se regenera por sí solo "
+            "y requiere un cuidado externo meticuloso. De nada sirve potenciar un "
+            "crecimiento sano desde el cuero cabelludo si la hebra se parte en el camino."],
+   destacado="En BRAVA Hair Lab nos especializamos en la arquitectura, nutrición y "
+             "preservación de la fibra. Cuidamos, blindamos y restauramos cada centímetro, "
+             "devolviéndole a tu melena la elasticidad, el brillo y la resistencia que merece.",
+   ficha=[("Enfoque", "Medios a puntas."),
+          ("Objetivo", "Preservar, reparar y elevar la calidad cosmética de la fibra: "
+                       "hidratación, nutrición, reparación, brillo, fuerza y protección "
+                       "frente al desgaste."),
+          ("Servicios", "Alineación Molecular, Reposición de Aminoácidos, BRAVATOX, "
+                        "The Ritual Menu y Lab Essentials.")],
+   pie="@@P_FIBER@@ protocolos, de la alineación molecular a los servicios esenciales "
+       "que sostienen el resultado entre una cita y la siguiente.",
+   titulo="BRAVA Fiber: tratamientos para la fibra capilar en Bogotá · BRAVA Hair Lab",
    desc="Los @@N_FIBER@@ protocolos de BRAVA Hair Lab para la fibra capilar, en Bogotá: "
-        "alineación molecular sin formol, Bravatox, rituales de reparación y complementos."),
+        "alineación molecular sin formol, Bravatox, rituales de reparación y Lab Essentials."),
+ # Libro, págs. 116 y 117: la descripción de BRAVA SCALP vive solo aquí.
  "scalp": dict(
    ruta="/servicios/scalp/", et="BRAVA SCALP",
    titular="Tratamientos del cuero cabelludo.<br><em>La raíz y su entorno.</em>",
-   entrada="El cabello nace en el folículo, y de lo que pase ahí depende con qué fuerza "
-           "sale. Trabajamos el cuero cabelludo con bioestimulación no invasiva: "
-           "limpieza profunda, equilibrio y descanso. Sin agujas y sin tiempo de "
-           "recuperación.",
-   pie="Siete protocolos, entre las experiencias largas de El Santuario y las "
-       "tecnologías del Root Lounge. Enfoque exclusivamente estético y preventivo: "
-       "no diagnosticamos ni tratamos patologías médicas.",
-   titulo="Tratamientos del cuero cabelludo en Bogotá · BRAVA Hair Lab",
-   desc="Los 7 protocolos de BRAVA Hair Lab para el cuero cabelludo, en Bogotá: spa "
-        "capilar, detox, bioestimulación y diagnóstico. Cosmético y preventivo."),
+   entrada=["Tu cabello no necesita promesas. Necesita un entorno biológico óptimo para "
+            "expresar todo su potencial.",
+            "En BRAVA Hair Lab entendemos que una melena extraordinaria comienza desde la "
+            "raíz. La salud, la fuerza y la calidad del cabello nacen en el folículo, y es "
+            "allí donde centramos nuestra innovación. Nuestro Sistema de Cuidado del Cuero "
+            "Cabelludo es una selección de protocolos de alta tecnología, gimnasia capilar "
+            "y activos profesionales que combinan skinification (el cuidado minucioso de la "
+            "piel cabelluda y el folículo piloso) y bioestimulación no invasiva, para "
+            "optimizar el ecosistema capilar, favorecer la actividad natural del folículo y "
+            "potenciar un cabello visiblemente más fuerte, denso y saludable."],
+   destacado="Nuestro enfoque es exclusivamente estético y preventivo. No realizamos "
+             "diagnóstico ni tratamiento de patologías médicas. Si identificamos signos "
+             "que requieran valoración clínica, te recomendamos acudir a una clínica "
+             "capilar, dermatólogo o tricólogo.",
+   ficha=[("Enfoque", "Cuero cabelludo y folículo piloso."),
+          ("Objetivo", "Optimizar el ecosistema capilar con bioestimulación no invasiva "
+                       "para favorecer la actividad del folículo, con un foco estético y "
+                       "preventivo."),
+          ("Servicios", "Root Lounge, Protocolos en cabina y Scalp-ons.")],
+   pie="@@P_SCALP@@ protocolos en tres grupos: las tecnologías del Root Lounge, los "
+       "protocolos completos en cabina y los scalp-ons, que suman a tu cita o van solos.",
+   titulo="BRAVA Scalp: tratamientos del cuero cabelludo en Bogotá · BRAVA Hair Lab",
+   desc="Los @@N_SCALP@@ protocolos de BRAVA Hair Lab para el cuero cabelludo, en Bogotá: "
+        "bioestimulación, head spa, diagnóstico con IA y scalp-ons. Cosmético y preventivo."),
 }
 
 ABORDAJES = [
@@ -863,7 +911,7 @@ ABORDAJES = [
     dict(ancla="scalp", marca="BRAVA SCALP", titulo="El cuero cabelludo",
          bajada="La raíz y el entorno donde nace el cabello. Cuidado cosmético "
                 "avanzado, nunca médico.",
-         slugs=["head-spa", "caida"]),
+         slugs=["caida", "head-spa", "scalp-ons"]),
 ]
 
 
@@ -904,8 +952,17 @@ def pagina_eje(ancla, protos):
     <header class="seccion-cab">
       <p class="eyebrow reveal">%s</p>
       <h1 class="titulo titulo-c" data-split="lines">%s</h1>
-      <p class="parrafo centro reveal">%s</p>
     </header>
+
+    <div class="eje-intro">
+      <div class="eje-texto">
+%s
+        <p class="parrafo destacado reveal">%s</p>
+      </div>
+      <dl class="eje-ficha reveal">
+%s
+      </dl>
+    </div>
 
     <section class="serv-grupo">
       <header class="serv-grupo-cab">
@@ -922,7 +979,10 @@ def pagina_eje(ancla, protos):
 </section>
 
 %s
-''' % (esc(e["et"]), esc(e["et"]), e["titular"], esc(e["entrada"]),
+''' % (esc(e["et"]), esc(e["et"]), e["titular"],
+       "\n".join('        <p class="parrafo reveal">%s</p>' % esc(x) for x in e["entrada"]),
+       esc(e["destacado"]),
+       "\n".join('        <div><dt>%s</dt><dd>%s</dd></div>' % (esc(k), esc(v)) for k, v in e["ficha"]),
        esc(ab["titulo"]), total, esc(e["pie"]), filas,
        enlace(EJES["scalp" if ancla == "fiber" else "fiber"]["ruta"]),
        "Ver el cuero cabelludo →" if ancla == "fiber" else "Ver la fibra capilar →",
@@ -972,7 +1032,7 @@ def pagina_servicios(protos):
        sum(len([p for p in protos if p["familia"] == por_slug[sl]["familia"]])
             for sl in ABORDAJES[1]["slugs"]),
        banda_reserva("Cuál es el tuyo se decide en el diagnóstico."))
-    return pagina("Tratamientos capilares en Bogotá: los @@N_TOTAL@@ protocolos · BRAVA Hair Lab",
+    return pagina("Los @@N_TOTAL@@ protocolos capilares de BRAVA en Bogotá · BRAVA Hair Lab",
                   "Los @@N_TOTAL@@ protocolos de BRAVA Hair Lab en Bogotá, agrupados por fibra "
                   "capilar y cuero cabelludo, más los complementarios.",
                   cuerpo, "/servicios/")
@@ -1488,7 +1548,7 @@ def main():
         "Laboratorio de salud capilar en Colina Campestre, Bogotá. @@N_TOTAL@@ protocolos en @@p_CATS@@ categorías, diseñados a partir del estado real de tu fibra y tu cuero cabelludo.",
         # El orden manda: tras la banda de sellos, las cinco categorías. "Dos
         # abordajes" va detrás del antes y después, como explicación de fondo.
-        "\n\n".join([T["inicio"], T["apto"], T["quienes"], banda_familias(protos), T["marquesina"],
+        "\n\n".join([T["inicio"], T["apto"], T["quienes"], T["longevidad"], T["metodo-corto"], banda_familias(protos), T["marquesina"],
                      T["resultados"], T["abordajes"], T["faq"]]),
         "/", precarga="@@BASE@@assets/img/banner-1.webp"))
 
